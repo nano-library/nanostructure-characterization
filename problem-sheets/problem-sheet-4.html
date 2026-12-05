@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Problem Sheet 3</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn home" href="../index.html">Contents</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Problem Sheet 3</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <div class="problem">
+            <p class="problem-tag">Problem 9</p>
+            <p><strong>4.</strong> (a) What is the basic principle of cathodoluminescence? Describe how luminescence is generated inside an SEM. <strong>(5 Marks)</strong></p>
+            <p>(b) The scanning electron microscopic image and cathodoluminescence (\(400\text{--}600\text{ nm}\)) of zircon (\(\text{ZrSO}_4\)) from a typical procedure are shown below along with the zonal spectrum. <strong>(5 Marks)</strong></p>
+
+            <figure style="text-align:center;">
+                <img src="../img/sem-cl-zircon-zoning.png" alt="SEM image, cathodoluminescence image showing numbered concentric zones 1 to 7, and normalized CL emission spectra from 400 to 700 nm for zircon" width="460">
+                <figcaption><strong>Fig 1</strong> SEM micrograph, Cathodoluminescence (CL) image (\(400\text{--}600\text{ nm}\)), and normalized zonal CL spectra (zones 1–7) of zircon.</figcaption>
+            </figure>
+
+            <p>(i) Why cathodoluminescence image shows zoning but SEM does not?<br>
+            (ii) Identify crystalline zones from given spectra.</p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>(a) Basic Principle of Cathodoluminescence and Generation Inside an SEM:</strong></p>
+                <p><strong>1. Basic Principle of Cathodoluminescence (CL):</strong></p>
+                <p><strong>Cathodoluminescence (CL)</strong> is an optical and electromagnetic phenomenon in which a luminescent material (such as a semiconductor, wide-band-gap insulator, or mineral) emits photons in the ultraviolet (UV), visible, or near-infrared (NIR) spectrum when bombarded by a beam of high-energy accelerated electrons (cathode rays).</p>
+
+                <p><strong>2. Step-by-Step Mechanism of CL Generation Inside an SEM:</strong></p>
+                <ol>
+                    <li><strong>Primary Electron Bombardment &amp; Interaction Volume:</strong> Inside the evacuated chamber of a Scanning Electron Microscope (SEM), a focused primary electron beam (\(1\text{--}30\text{ keV}\)) strikes the sample surface and penetrates into a teardrop-shaped interaction volume, undergoing inelastic scattering with lattice electrons.</li>
+                    <li><strong>Electron–Hole Pair Excitation:</strong> Each incident high-energy electron transfers kinetic energy to the crystal lattice, promoting thousands of electrons from the valence band (VB) across the forbidden band gap (\(E_g\)) into the conduction band (CB), leaving behind positively charged holes in the VB.</li>
+                    <li><strong>Thermalization &amp; Carrier Trapping:</strong> Excited electrons and holes rapidly lose excess kinetic energy via lattice vibrations (phonons), relaxing to the conduction band minimum and valence band maximum, or getting captured at localized impurity and defect energy levels within the band gap.</li>
+                    <li><strong>Radiative Recombination (Photon Emission):</strong> Electrons recombine with holes either directly across the band gap (<em>intrinsic / near-band-edge emission</em>, \(h\nu \approx E_g\)) or via mid-gap activator ions and structural point defects (<em>extrinsic emission</em>), releasing characteristic UV–visible–NIR photons.</li>
+                    <li><strong>Optical Collection &amp; Detection:</strong> A precision <strong>parabolic mirror</strong> positioned directly above the specimen (with a small central aperture for the primary electron beam) collects the emitted CL photons and focuses them into a light guide/optical fiber connected to an external spectrometer (monochromator + PMT/CCD) to record panchromatic/monochromatic CL images or localized emission spectra.</li>
+                </ol>
+
+                <div style="margin: 14px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 560 215" style="max-width: 100%; height: auto;">
+                        <!-- Left Panel: SEM + Parabolic Mirror CL Collection -->
+                        <text x="135" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">CL Collection Setup in SEM</text>
+
+                        <!-- SEM Pole Piece -->
+                        <polygon points="88,28 182,28 164,52 106,52" fill="rgba(37, 99, 235, 0.15)" stroke="#2563eb" stroke-width="1.4"/>
+                        <text x="135" y="43" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor">SEM Objective Pole</text>
+
+                        <!-- Parabolic Mirror -->
+                        <path d="M 58,122 Q 66,68 126,64 M 144,64 Q 204,68 212,122" fill="none" stroke="#16a34a" stroke-width="2.4"/>
+                        <text x="48" y="88" text-anchor="end" font-size="9" font-weight="bold" fill="#16a34a">Parabolic</text>
+                        <text x="48" y="99" text-anchor="end" font-size="9" font-weight="bold" fill="#16a34a">Mirror</text>
+
+                        <!-- Primary Electron Beam -->
+                        <line x1="135" y1="28" x2="135" y2="148" stroke="#2563eb" stroke-width="2"/>
+                        <polygon points="135,148 131,140 139,140" fill="#2563eb"/>
+                        <text x="142" y="84" text-anchor="start" font-size="8.5" fill="#2563eb">e&#8315; Beam</text>
+
+                        <!-- Sample & Interaction Volume -->
+                        <rect x="45" y="148" width="180" height="32" rx="2" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="1.2"/>
+                        <path d="M 135,148 C 122,158 120,174 135,174 C 150,174 148,158 135,148 Z" fill="rgba(220, 38, 38, 0.35)" stroke="#dc2626" stroke-width="1"/>
+                        <text x="135" y="194" text-anchor="middle" font-size="10" font-weight="bold" fill="currentColor">Luminescent Sample</text>
+
+                        <!-- Emitted CL Photons reflecting off mirror to Spectrometer -->
+                        <polyline points="135,152 80,92 228,92" fill="none" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3,2"/>
+                        <polyline points="135,152 195,98 228,98" fill="none" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="3,2"/>
+                        <polygon points="232,95 225,92 225,98" fill="#dc2626"/>
+                        <rect x="232" y="78" width="44" height="34" rx="4" fill="rgba(220, 38, 38, 0.12)" stroke="#dc2626" stroke-width="1.3"/>
+                        <text x="254" y="93" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#dc2626">PMT /</text>
+                        <text x="254" y="104" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#dc2626">CCD</text>
+
+                        <!-- Divider -->
+                        <line x1="292" y1="12" x2="292" y2="202" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+
+                        <!-- Right Panel: Band Diagram of CL Emission -->
+                        <text x="428" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Electronic Recombination Mechanism</text>
+
+                        <!-- Conduction Band -->
+                        <rect x="325" y="34" width="205" height="22" fill="rgba(37, 99, 235, 0.15)" stroke="#2563eb" stroke-width="1.3"/>
+                        <text x="428" y="49" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Conduction Band (CB)</text>
+
+                        <!-- Valence Band -->
+                        <rect x="325" y="164" width="205" height="22" fill="rgba(37, 99, 235, 0.15)" stroke="#2563eb" stroke-width="1.3"/>
+                        <text x="428" y="179" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Valence Band (VB)</text>
+
+                        <!-- Defect / Activator Trap Level -->
+                        <line x1="445" y1="106" x2="515" y2="106" stroke="#16a34a" stroke-width="1.8" stroke-dasharray="4,2"/>
+                        <text x="480" y="99" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#16a34a">Activator / Defect State</text>
+
+                        <!-- 1. e- Beam Excitation -->
+                        <line x1="350" y1="164" x2="350" y2="60" stroke="#2563eb" stroke-width="1.8"/>
+                        <polygon points="350,56 346,64 354,64" fill="#2563eb"/>
+                        <text x="344" y="114" text-anchor="end" font-size="8.5" font-weight="bold" fill="#2563eb">e&#8315; Excitation</text>
+
+                        <!-- 2. Intrinsic Band-to-Band CL -->
+                        <line x1="405" y1="56" x2="405" y2="160" stroke="#dc2626" stroke-width="1.8"/>
+                        <polygon points="405,164 401,156 409,156" fill="#dc2626"/>
+                        <text x="399" y="114" text-anchor="end" font-size="8.5" font-weight="bold" fill="#dc2626">Intrinsic CL</text>
+                        <text x="399" y="125" text-anchor="end" font-size="8" fill="#dc2626">(h&nu; &approx; E&#8343;)</text>
+
+                        <!-- 3. Extrinsic Defect/REE CL -->
+                        <line x1="475" y1="56" x2="475" y2="102" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2,2"/>
+                        <polygon points="475,105 472,99 478,99" fill="currentColor"/>
+                        <line x1="475" y1="106" x2="475" y2="160" stroke="#16a34a" stroke-width="1.8"/>
+                        <polygon points="475,164 471,156 479,156" fill="#16a34a"/>
+                        <text x="482" y="136" text-anchor="start" font-size="8.5" font-weight="bold" fill="#16a34a">Extrinsic CL</text>
+                        <text x="482" y="147" text-anchor="start" font-size="8" fill="#16a34a">(REE&sup3;&#8314; / Defects)</text>
+                    </svg>
+                </div>
+
+                <hr>
+
+                <p><strong>(b) Analysis of Zircon (\(\text{ZrSiO}_4\), written \(\text{ZrSO}_4\)) SEM and Cathodoluminescence Results:</strong></p>
+
+                <p><strong>(i) Why the Cathodoluminescence Image Shows Zoning While SEM Does Not:</strong></p>
+                <ul>
+                    <li><strong>Insensitivity of Secondary Electron SEM to Trace Impurities:</strong> Conventional Secondary Electron (SE) SEM images depend primarily on <strong>surface topography</strong> (relief, edges, and surface roughness) and bulk average atomic number (\(Z_{\text{avg}}\)). Because the sectioned zircon crystal surface is physically flat and its major stoichiometric composition (\(\text{ZrSiO}_4\)) remains constant across the grain, SE emission is spatially uniform, yielding a featureless grey image.</li>
+                    <li><strong>High Sensitivity of CL to Trace Activators, Quenchers, and Lattice Order:</strong> Cathodoluminescence intensity and wavelength are controlled by ppm-level trace impurities, electronic point defects, and local crystal symmetry:
+                        <ul>
+                            <li>During episodic crystal growth from a melt or fluid, rhythmic variations in temperature and chemical partitioning incorporate fluctuating concentrations of <strong>luminescence activators</strong> (such as trivalent rare-earth elements: \(\text{Dy}^{3+}\), \(\text{Tb}^{3+}\), \(\text{Sm}^{3+}\), \(\text{Eu}^{3+}\)) and <strong>non-radiative quenchers</strong> (\(\text{Fe}^{3+}\) or high \(\text{U}^{4+}/\text{Th}^{4+}\)).</li>
+                            <li>Over geological time, \(\alpha\)-decay from substituted \(\text{U}\) and \(\text{Th}\) damages the crystal structure (<em>metamictization</em>), creating non-radiative recombination centers that appear as dark bands in CL.</li>
+                        </ul>
+                        Because these compositional and structural variations occur at trace concentrations without altering surface relief, only CL resolves the concentric oscillatory growth zoning.
+                    </li>
+                </ul>
+
+                <p><strong>(ii) Identification of Crystalline Zones from the Given Zonal Spectra:</strong></p>
+                <p>In zircon CL spectroscopy, crystal-field splitting of \(4f\text{--}4f\) electronic transitions in substituted <strong>\(\text{Dy}^{3+}\) ions</strong> produces <strong>sharp, narrow emission peaks at \(\sim 480\text{ nm}\) (\(^4F_{9/2} \to {}^6H_{15/2}\)) and \(\sim 575\text{ nm}\) (\(^4F_{9/2} \to {}^6H_{13/2}\))</strong> (along with a minor peak near \(660\text{ nm}\)), superimposed on a broad blue intrinsic defect band (\(\sim 410\text{--}450\text{ nm}\)):</p>
+                <ul>
+                    <li><strong>Well-Crystalline Zircon Zones:</strong> Display <strong>sharp, well-resolved \(\text{Dy}^{3+}\) emission peaks</strong> at \(\sim 480\text{ nm}\) and \(\sim 575\text{ nm}\) because an intact, ordered crystal lattice maintains uniform local symmetry around \(\text{REE}^{3+}\) sites.</li>
+                    <li><strong>Radiation-Damaged (Metamict / Amorphous) Zones:</strong> Self-irradiation destroys long-range crystalline order, broadening and quenching the sharp \(\text{REE}^{3+}\) crystal-field lines into a <strong>smooth, broad, featureless continuum</strong> peaking around \(410\text{--}430\text{ nm}\) (accompanied by dark bands in the CL micrograph).</li>
+                </ul>
+
+                <table style="width:100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94em;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid currentColor; text-align: left;">
+                            <th style="padding: 6px;">Zone</th>
+                            <th style="padding: 6px;">CL Image Appearance</th>
+                            <th style="padding: 6px;">Observed Spectral Features (\(400\text{--}700\text{ nm}\))</th>
+                            <th style="padding: 6px;">Crystallinity Classification</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3); background-color: rgba(22, 163, 74, 0.08);">
+                            <td style="padding: 6px;"><strong>Zone 6</strong></td>
+                            <td style="padding: 6px;">Luminescent outer-middle band</td>
+                            <td style="padding: 6px;"><strong>Sharp, distinct narrow peaks</strong> at \(\sim 480\text{ nm}\) and \(\sim 575\text{ nm}\) (\(\text{Dy}^{3+}\)) plus minor peak near \(660\text{ nm}\).</td>
+                            <td style="padding: 6px;"><strong>Highly Crystalline</strong> (most well-ordered lattice)</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3); background-color: rgba(22, 163, 74, 0.05);">
+                            <td style="padding: 6px;"><strong>Zone 5 &amp; Zone 2</strong></td>
+                            <td style="padding: 6px;">Bright white-blue luminescent bands</td>
+                            <td style="padding: 6px;">Clear, broader emission bands centered at \(\sim 480\text{ nm}\) and \(\sim 575\text{ nm}\) (\(\text{Dy}^{3+}\)).</td>
+                            <td style="padding: 6px;"><strong>Moderately to Well-Crystalline</strong> (minor lattice disorder)</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>Zone 1 &amp; Zone 4</strong></td>
+                            <td style="padding: 6px;">Medium-bright inner core / inner rim</td>
+                            <td style="padding: 6px;">Broad blue band (\(\sim 410\text{--}440\text{ nm}\)) with a weak, heavily broadened shoulder around \(575\text{ nm}\).</td>
+                            <td style="padding: 6px;"><strong>Partially Metamict</strong> (transitional crystallinity)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px;"><strong>Zone 3 &amp; Zone 7</strong></td>
+                            <td style="padding: 6px;">Very dark / non-luminescent bands</td>
+                            <td style="padding: 6px;"><strong>Smooth, broad, featureless continuum</strong> peaking at \(\sim 410\text{--}430\text{ nm}\); sharp \(\text{REE}^{3+}\) peaks are completely absent.</td>
+                            <td style="padding: 6px;"><strong>Amorphous / Metamict</strong> (heavily radiation-damaged)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p class="answer"><strong>Answer:</strong> (a) Cathodoluminescence is light emission triggered by high-energy electron bombardment, generated inside an SEM when primary electrons excite valence electrons across the band gap into the conduction band, followed by thermalization, radiative recombination (band-to-band or via activator/defect traps), and photon collection via a parabolic mirror. (b)(i) CL reveals concentric growth zoning because it is highly sensitive to ppm-level trace activators (\(\text{REE}^{3+}\)) and radiation-induced lattice defects, whereas SE-SEM probes only surface topography and bulk composition. (b)(ii) <strong>Zone 6</strong> is the most distinctly <strong>crystalline zone</strong> (exhibiting sharp \(\text{Dy}^{3+}\) crystal-field peaks at \(\sim 480\text{ nm}\) and \(\sim 575\text{ nm}\)), followed by <strong>Zones 5 and 2</strong> as crystalline/partially ordered zones, whereas <strong>Zones 3 and 7</strong> are amorphous/metamict.</p>
+            </div>
+            </details>
+        </div>
+                
+        <div class="problem">
+            <p class="problem-tag">Problem 2</p>
+            <p>A molecule absorbs light of wavelength \(520\text{ nm}\) and exhibits a fluorescence peak at \(545\text{ nm}\) and a phosphorescence peak at \(700\text{ nm}\). <strong>(6 + 2 + 2 = 10 Marks)</strong></p>
+            <p>(a) Draw a rough photophysical diagram illustrating the excitation and emission processes.<br>
+            (b) Explain the physical reason why the observed fluorescence peak shifts to \(545\text{ nm}\) instead of appearing at the absorption wavelength of \(520\text{ nm}\).<br>
+            (c) Based on the provided data, calculate the true electronic energy gap between the first excited singlet state (\(S_1\)) and the ground state (\(S_0\)).</p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>(a) Photophysical (Jablonski) Diagram of Excitation and Emission Processes:</strong></p>
+                <p>The Jablonski diagram below illustrates the electronic states (\(S_0, S_1, T_1\)), vibrational sublevels (\(v = 0, 1, 2\)), non-radiative relaxation pathways (vibrational relaxation and intersystem crossing), and the observed radiative transitions at \(520\text{ nm}\), \(545\text{ nm}\), and \(700\text{ nm}\):</p>
+
+                <div style="margin: 14px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 540 265" style="max-width: 100%; height: auto;">
+                        <text x="270" y="18" text-anchor="middle" font-size="11.5" font-weight="bold" fill="currentColor">Jablonski Diagram for Absorption (520 nm), Fluorescence (545 nm) &amp; Phosphorescence (700 nm)</text>
+
+                        <!-- Energy Axis -->
+                        <line x1="24" y1="242" x2="24" y2="34" stroke="currentColor" stroke-width="1.3"/>
+                        <polygon points="24,30 20,38 28,38" fill="currentColor"/>
+                        <text x="16" y="140" text-anchor="middle" font-size="10.5" font-weight="bold" fill="currentColor" transform="rotate(-90 16,140)">Potential Energy (E)</text>
+
+                        <!-- Ground Singlet State S0 -->
+                        <line x1="65" y1="235" x2="235" y2="235" stroke="currentColor" stroke-width="2"/>
+                        <text x="58" y="238" text-anchor="end" font-size="11" font-weight="bold" fill="currentColor">S&#8320;</text>
+                        <text x="242" y="238" text-anchor="start" font-size="9" fill="currentColor">v = 0</text>
+
+                        <line x1="65" y1="219" x2="235" y2="219" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+                        <text x="242" y="222" text-anchor="start" font-size="9" fill="currentColor" opacity="0.8">v = 1</text>
+
+                        <line x1="65" y1="203" x2="235" y2="203" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+                        <text x="242" y="206" text-anchor="start" font-size="9" fill="currentColor" opacity="0.8">v = 2</text>
+
+                        <!-- First Excited Singlet State S1 -->
+                        <line x1="125" y1="92" x2="295" y2="92" stroke="currentColor" stroke-width="2"/>
+                        <text x="118" y="95" text-anchor="end" font-size="11" font-weight="bold" fill="currentColor">S&#8321;</text>
+                        <text x="302" y="95" text-anchor="start" font-size="9" fill="currentColor">v = 0</text>
+
+                        <line x1="125" y1="76" x2="295" y2="76" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+                        <text x="302" y="79" text-anchor="start" font-size="9" fill="currentColor" opacity="0.8">v = 1</text>
+
+                        <line x1="125" y1="60" x2="295" y2="60" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+                        <text x="302" y="63" text-anchor="start" font-size="9" fill="currentColor" opacity="0.8">v = 2</text>
+
+                        <line x1="125" y1="44" x2="295" y2="44" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+                        <text x="302" y="47" text-anchor="start" font-size="9" fill="currentColor" opacity="0.8">v = 3</text>
+
+                        <!-- First Excited Triplet State T1 -->
+                        <line x1="365" y1="138" x2="505" y2="138" stroke="currentColor" stroke-width="2"/>
+                        <text x="512" y="141" text-anchor="start" font-size="11" font-weight="bold" fill="currentColor">T&#8321;</text>
+                        <text x="358" y="141" text-anchor="end" font-size="9" fill="currentColor">v = 0</text>
+
+                        <line x1="365" y1="122" x2="505" y2="122" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+                        <text x="358" y="125" text-anchor="end" font-size="9" fill="currentColor" opacity="0.8">v = 1</text>
+
+                        <line x1="365" y1="106" x2="505" y2="106" stroke="currentColor" stroke-width="1" opacity="0.7"/>
+                        <text x="358" y="109" text-anchor="end" font-size="9" fill="currentColor" opacity="0.8">v = 2</text>
+
+                        <!-- 1. Absorption (S0 v=0 -> S1 v=2, 520 nm) -->
+                        <line x1="145" y1="235" x2="145" y2="64" stroke="#2563eb" stroke-width="2"/>
+                        <polygon points="145,60 141,68 149,68" fill="#2563eb"/>
+                        <text x="138" y="144" text-anchor="end" font-size="10" font-weight="bold" fill="#2563eb">Absorption</text>
+                        <text x="138" y="156" text-anchor="end" font-size="9.5" fill="#2563eb">&lambda;&#8336;&#8337;&#8347; = 520 nm</text>
+                        <text x="138" y="168" text-anchor="end" font-size="8.5" fill="currentColor" opacity="0.8">(~10&#8315;&#185;&#8309; s)</text>
+
+                        <!-- 2. Vibrational Relaxation in S1 (v=2 -> v=0) -->
+                        <line x1="185" y1="60" x2="185" y2="88" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3,2"/>
+                        <polygon points="185,92 182,86 188,86" fill="currentColor"/>
+                        <text x="192" y="74" text-anchor="start" font-size="8.5" fill="currentColor">Vibrational</text>
+                        <text x="192" y="84" text-anchor="start" font-size="8.5" fill="currentColor">Relaxation (~10&#8315;&#185;&sup2; s)</text>
+
+                        <!-- 3. Fluorescence (S1 v=0 -> S0 v=1, 545 nm) -->
+                        <line x1="185" y1="92" x2="185" y2="215" stroke="#16a34a" stroke-width="2"/>
+                        <polygon points="185,219 181,211 189,211" fill="#16a34a"/>
+                        <text x="192" y="152" text-anchor="start" font-size="10" font-weight="bold" fill="#16a34a">Fluorescence</text>
+                        <text x="192" y="164" text-anchor="start" font-size="9.5" fill="#16a34a">&lambda;&#8342;&#8343; = 545 nm</text>
+                        <text x="192" y="176" text-anchor="start" font-size="8.5" fill="currentColor" opacity="0.8">(10&#8315;&#8313;&ndash;10&#8315;&#8311; s)</text>
+
+                        <!-- VR in S0 after fluorescence -->
+                        <line x1="185" y1="219" x2="185" y2="232" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2,2"/>
+                        <polygon points="185,235 182,230 188,230" fill="currentColor"/>
+
+                        <!-- 4. Intersystem Crossing (S1 v=0 -> T1 v=2) -->
+                        <line x1="295" y1="92" x2="361" y2="105" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4,3"/>
+                        <polygon points="365,106 357,108 359,102" fill="currentColor"/>
+                        <text x="332" y="88" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">ISC</text>
+
+                        <!-- VR in T1 (v=2 -> v=0) -->
+                        <line x1="405" y1="106" x2="405" y2="134" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3,2"/>
+                        <polygon points="405,138 402,132 408,132" fill="currentColor"/>
+                        <text x="412" y="124" text-anchor="start" font-size="8.5" fill="currentColor">VR</text>
+
+                        <!-- 5. Phosphorescence (T1 v=0 -> S0 v=0, 700 nm) -->
+                        <line x1="405" y1="138" x2="228" y2="233" stroke="#dc2626" stroke-width="2"/>
+                        <polygon points="224,235 230,228 233,234" fill="#dc2626"/>
+                        <text x="355" y="192" text-anchor="start" font-size="10" font-weight="bold" fill="#dc2626">Phosphorescence</text>
+                        <text x="355" y="204" text-anchor="start" font-size="9.5" fill="#dc2626">&lambda;&#8346;&#8334; = 700 nm</text>
+                        <text x="355" y="216" text-anchor="start" font-size="8.5" fill="currentColor" opacity="0.8">(10&#8315;&sup3;&ndash;10&sup2; s)</text>
+                    </svg>
+                </div>
+
+                <ul>
+                    <li><strong>Excitation (Absorption at \(520\text{ nm}\)):</strong> The molecule absorbs a photon and transitions vertically from the ground vibrational level of the ground singlet state \(S_0 (v=0)\) to a higher vibrational level of the first excited singlet state \(S_1 (v &gt; 0)\).</li>
+                    <li><strong>Vibrational Relaxation (VR):</strong> The excited molecule rapidly loses excess vibrational energy non-radiatively to the surrounding medium as heat, relaxing to the lowest vibrational level \(S_1 (v=0)\).</li>
+                    <li><strong>Fluorescence (\(545\text{ nm}\)):</strong> Spin-allowed radiative decay (\(\Delta S = 0\)) from \(S_1 (v=0)\) back to an excited vibrational level of \(S_0\).</li>
+                    <li><strong>Intersystem Crossing (ISC) &amp; Phosphorescence (\(700\text{ nm}\)):</strong> A fraction of molecules in \(S_1 (v=0)\) undergoes a spin-flip transition (ISC) into the lower-energy triplet state \(T_1\), relaxes to \(T_1 (v=0)\), and undergoes slow, spin-forbidden radiative decay (\(\Delta S \neq 0\)) to \(S_0\), emitting at a much longer wavelength (\(700\text{ nm}\)).</li>
+                </ul>
+
+                <hr>
+
+                <p><strong>(b) Physical Reason for the Shift of Fluorescence Peak to \(545\text{ nm}\) (Stokes Shift):</strong></p>
+                <p>The red-shift of the emission maximum (\(\lambda_{\text{fl}} = 545\text{ nm}\)) relative to the absorption maximum (\(\lambda_{\text{abs}} = 520\text{ nm}\)) is called the <strong>Stokes shift</strong> (\(\Delta\lambda = 25\text{ nm}\)), and arises from non-radiative energy losses between photon absorption and emission:</p>
+                <ol>
+                    <li><strong>Franck–Condon Excitation &amp; Rapid Vibrational Relaxation in \(S_1\):</strong> Because electronic transitions (\(\sim 10^{-15}\text{ s}\)) occur far faster than nuclear rearrangement, absorption promotes the molecule from \(S_0 (v=0)\) into a higher vibrational state (\(v &gt; 0\)) of \(S_1\). Before fluorescence occurs (\(\sim 10^{-9}\text{ s}\)), the molecule undergoes rapid <strong>vibrational relaxation</strong> (\(\sim 10^{-12}\text{ s}\)), dissipating excess vibrational energy to neighboring molecules/solvent as heat until it reaches \(S_1 (v=0)\) (<em>Kasha's rule</em>).</li>
+                    <li><strong>Decay to Higher Vibrational Levels of \(S_0\):</strong> Radiative emission originates from \(S_1 (v=0)\) and typically terminates at an excited vibrational level (\(v \ge 1\)) of the ground state \(S_0\), followed by further vibrational relaxation to \(S_0 (v=0)\).</li>
+                    <li><strong>Solvent Reorganization (if in solution):</strong> Solvent dipoles reorient around the altered charge distribution of the excited state \(S_1\), further stabilizing \(S_1\) and lowering its energy prior to emission.</li>
+                </ol>
+                <p>Because a portion of the absorbed energy is lost as thermal energy, the emitted fluorescence photon carries less energy (\(E_{\text{fl}} &lt; E_{\text{abs}}\)) and therefore appears at a longer wavelength (\(545\text{ nm} &gt; 520\text{ nm}\)).</p>
+
+                <hr>
+
+                <p><strong>(c) Calculation of the True Electronic Energy Gap Between \(S_1\) and \(S_0\):</strong></p>
+                <p>In molecular photophysics, the <strong>true electronic energy gap</strong> (\(\Delta E_{0\text{--}0}\)) corresponds to the pure electronic \(0\text{--}0\) transition between the lowest vibrational level of \(S_1\) (\(v' = 0\)) and the lowest vibrational level of \(S_0\) (\(v'' = 0\)). Assuming mirror-image symmetry between absorption (\(S_0(v=0) \to S_1(v &gt; 0)\)) and fluorescence (\(S_1(v=0) \to S_0(v &gt; 0)\)), \(\Delta E_{0\text{--}0}\) lies midway between the absorption and fluorescence photon energies:</p>
+
+                <p><strong>Step 1 — Calculate the absorbed photon energy (\(E_{\text{abs}}\) at \(\lambda_{\text{abs}} = 520\text{ nm}\)):</strong></p>
+                \[
+                E_{\text{abs}} = \frac{hc}{\lambda_{\text{abs}}} = \frac{6.626 \times 10^{-34}\text{ J}\cdot\text{s} \times 3.0 \times 10^8\text{ m/s}}{520 \times 10^{-9}\text{ m}} = 3.823 \times 10^{-19}\text{ J} = 2.386\text{ eV}
+                \]
+
+                <p><strong>Step 2 — Calculate the fluorescence photon energy (\(E_{\text{fl}}\) at \(\lambda_{\text{fl}} = 545\text{ nm}\)):</strong></p>
+                \[
+                E_{\text{fl}} = \frac{hc}{\lambda_{\text{fl}}} = \frac{6.626 \times 10^{-34}\text{ J}\cdot\text{s} \times 3.0 \times 10^8\text{ m/s}}{545 \times 10^{-9}\text{ m}} = 3.647 \times 10^{-19}\text{ J} = 2.277\text{ eV}
+                \]
+
+                <p><strong>Step 3 — Compute the true \(0\text{--}0\) electronic energy gap (\(\Delta E_{0\text{--}0}\)):</strong></p>
+                \[
+                \Delta E_{0\text{--}0} = \frac{E_{\text{abs}} + E_{\text{fl}}}{2} = \frac{3.823 \times 10^{-19}\text{ J} + 3.647 \times 10^{-19}\text{ J}}{2} = 3.735 \times 10^{-19}\text{ J}
+                \]
+                <p>Converting to electron-volts (\(1\text{ eV} = 1.602 \times 10^{-19}\text{ J}\)):</p>
+                \[
+                \Delta E_{0\text{--}0} = \frac{2.386\text{ eV} + 2.277\text{ eV}}{2} = 2.332\text{ eV} \approx 2.33\text{ eV}
+                \]
+                <p><em>(Note: This corresponds to a \(0\text{--}0\) transition wavelength of \(\lambda_{0\text{--}0} \approx 532.2\text{ nm}\) and wavenumber \(\tilde{\nu}_{0\text{--}0} \approx 18\,790\text{ cm}^{-1}\).)</em></p>
+
+                <p class="answer"><strong>Answer:</strong> (a) The Jablonski diagram shows vertical excitation at \(520\text{ nm}\) (\(S_0 \to S_1\)), vibrational relaxation to \(S_1(v=0)\), fluorescence at \(545\text{ nm}\) (\(S_1 \to S_0\)), and intersystem crossing to \(T_1\) followed by phosphorescence at \(700\text{ nm}\) (\(T_1 \to S_0\)). (b) The fluorescence peak shifts to \(545\text{ nm}\) (Stokes shift) due to rapid non-radiative vibrational relaxation in \(S_1\), emission into excited vibrational levels of \(S_0\), and solvent relaxation. (c) The true electronic energy gap (\(0\text{--}0\) transition) between \(S_1\) and \(S_0\) is <strong>\(2.33\text{ eV}\)</strong> (or <strong>\(3.74 \times 10^{-19}\text{ J}\)</strong>).</p>
+            </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 3</p>
+            <p>(a) Both differential thermal analysis (DTA) and differential scanning calorimetry (DSC) use a sample and a reference material. If the experimental setup is similar, what are the fundamental differences between DTA and DSC? Explain in terms of what is measured, the output curves, and the information obtained. <strong>(5 Marks)</strong></p>
+            <p>(b) Below are the results from a post TGA measurement. Based on the observations, answer the below questions.<br>
+            \(1.20\text{ g}\) sample of calcium oxalate monohydrate (\(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}\)) is partially decomposed on heating to give a residue of \(0.62\text{ g}\). After further heating to complete decomposition, the final residue (\(\text{CaO}\)) weighs \(0.46\text{ g}\).<br>
+            (i) Calculate the theoretical weight of the final residue \(\text{CaO}\) after complete decomposition.<br>
+            (ii) Calculate the degree of decomposition (\(X\)) corresponding to the \(0.62\text{ g}\) intermediate stage.<br>
+            (c) The percentage weight loss at the intermediate stage.<br>
+            <em>Hint:</em> Given: \(M(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}) = 146.1\text{ g mol}^{-1}\), \(M(\text{CaO}) = 56.1\text{ g mol}^{-1}\). <strong>(5 Marks)</strong></p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>(a) Fundamental Differences Between DTA and DSC:</strong></p>
+                <p>Although both Differential Thermal Analysis (DTA) and Differential Scanning Calorimetry (DSC) subject a sample and a thermally inert reference material (such as \(\alpha\text{-Al}_2\text{O}_3\)) to an identical, controlled temperature program, they operate on fundamentally different measurement principles:</p>
+
+                <div style="margin: 14px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 560 195" style="max-width: 100%; height: auto;">
+                        <!-- Left: DTA Setup -->
+                        <text x="135" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">DTA (Measures &Delta;T)</text>
+                        <rect x="35" y="28" width="200" height="105" rx="6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4,3"/>
+                        <text x="135" y="43" text-anchor="middle" font-size="9.5" fill="currentColor" opacity="0.85">Single Shared Furnace</text>
+                        <!-- Sample & Reference Pans -->
+                        <rect x="62" y="65" width="48" height="24" rx="2" fill="rgba(37, 99, 235, 0.18)" stroke="#2563eb" stroke-width="1.4"/>
+                        <text x="86" y="81" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Sample</text>
+                        <rect x="160" y="65" width="48" height="24" rx="2" fill="rgba(22, 163, 74, 0.18)" stroke="#16a34a" stroke-width="1.4"/>
+                        <text x="184" y="81" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Ref</text>
+                        <!-- Differential Thermocouples -->
+                        <polyline points="86,89 86,114 114,114" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+                        <polyline points="184,89 184,114 156,114" fill="none" stroke="#dc2626" stroke-width="1.4"/>
+                        <circle cx="135" cy="114" r="14" fill="rgba(220, 38, 38, 0.12)" stroke="#dc2626" stroke-width="1.3"/>
+                        <text x="135" y="117" text-anchor="middle" font-size="9" font-weight="bold" fill="#dc2626">&Delta;T</text>
+                        <text x="135" y="152" text-anchor="middle" font-size="9.5" fill="currentColor">Output: &Delta;T = T&#8347; &minus; T&#7523; vs. T</text>
+                        <text x="135" y="166" text-anchor="middle" font-size="8.5" fill="currentColor" opacity="0.8">(Semi-quantitative enthalpy)</text>
+
+                        <!-- Divider -->
+                        <line x1="280" y1="12" x2="280" y2="180" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+
+                        <!-- Right: Power-Compensation DSC Setup -->
+                        <text x="422" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">DSC (Measures &Delta;P = dH/dt)</text>
+                        <!-- Individual Micro-furnaces -->
+                        <rect x="315" y="48" width="90" height="68" rx="5" fill="none" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="3,2"/>
+                        <rect x="336" y="62" width="48" height="22" rx="2" fill="rgba(37, 99, 235, 0.18)" stroke="#2563eb" stroke-width="1.4"/>
+                        <text x="360" y="77" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Sample</text>
+                        <line x1="336" y1="95" x2="384" y2="95" stroke="#dc2626" stroke-width="2"/>
+                        <text x="360" y="107" text-anchor="middle" font-size="8" fill="#dc2626">Heater 1</text>
+
+                        <rect x="440" y="48" width="90" height="68" rx="5" fill="none" stroke="#16a34a" stroke-width="1.3" stroke-dasharray="3,2"/>
+                        <rect x="461" y="62" width="48" height="22" rx="2" fill="rgba(22, 163, 74, 0.18)" stroke="#16a34a" stroke-width="1.4"/>
+                        <text x="485" y="77" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Ref</text>
+                        <line x1="461" y1="95" x2="509" y2="95" stroke="#dc2626" stroke-width="2"/>
+                        <text x="485" y="107" text-anchor="middle" font-size="8" fill="#dc2626">Heater 2</text>
+
+                        <!-- Feedback Control Loop -->
+                        <polyline points="360,116 360,132 485,132 485,116" fill="none" stroke="currentColor" stroke-width="1.3"/>
+                        <rect x="392" y="122" width="62" height="18" rx="3" fill="rgba(37, 99, 235, 0.15)" stroke="#2563eb" stroke-width="1.2"/>
+                        <text x="423" y="134" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#2563eb">&Delta;T = 0 Loop</text>
+                        <text x="422" y="155" text-anchor="middle" font-size="9.5" fill="currentColor">Output: Heat Flow dH/dt (mW) vs. T</text>
+                        <text x="422" y="169" text-anchor="middle" font-size="8.5" fill="currentColor" opacity="0.8">(Directly quantitative &Delta;H and C&#8346;)</text>
+                    </svg>
+                </div>
+
+                <table style="width:100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94em;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid currentColor; text-align: left;">
+                            <th style="padding: 7px; width: 22%;">Criterion</th>
+                            <th style="padding: 7px; width: 39%;">Differential Thermal Analysis (DTA)</th>
+                            <th style="padding: 7px; width: 39%;">Differential Scanning Calorimetry (DSC)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>1. Quantity Measured</strong></td>
+                            <td style="padding: 7px;">Measures the <strong>temperature difference (\(\Delta T = T_s - T_r\))</strong> developed between the sample and reference while both are heated in a single furnace.</td>
+                            <td style="padding: 7px;">Maintains \(\Delta T = 0\) (power-compensation DSC via individual micro-heaters) or uses calibrated thermal resistance (heat-flux DSC) to directly measure <strong>differential heat flow rate (\(\Delta P = \frac{dH}{dt}\))</strong>.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>2. Output Curves</strong></td>
+                            <td style="padding: 7px;">Plots <strong>\(\Delta T\) (in \(\mu\text{V}\) or \(^\circ\text{C}\)) vs. Temperature \(T\) (or time \(t\))</strong>. Endothermic transitions appear as downward troughs (\(\Delta T &lt; 0\)) and exothermic events as upward peaks (\(\Delta T &gt; 0\)). Peak area is only semi-quantitative because the calibration factor varies with temperature and sample thermal conductivity.</td>
+                            <td style="padding: 7px;">Plots <strong>differential heat flow rate \(\frac{dH}{dt}\) (in \(\text{mW}\) or \(\text{W g}^{-1}\)) vs. Temperature \(T\) (or time \(t\))</strong>. The integrated area under any peak is directly equal to the exact enthalpy change (\(\Delta H = \int \frac{dH}{dt}\,dt\)), and baseline shifts directly reflect heat capacity changes.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 7px;"><strong>3. Information Obtained</strong></td>
+                            <td style="padding: 7px;"><strong>Qualitative &amp; semi-quantitative:</strong> Accurate transition temperatures (\(T_m, T_c, T_g\), phase changes, dehydration/decomposition) and reaction sign (endothermic vs. exothermic); preferred for ultra-high temperatures (\(&gt; 1000\text{--}1600\,^\circ\text{C}\)).</td>
+                            <td style="padding: 7px;"><strong>Fully quantitative thermodynamic data:</strong> Transition temperatures (\(T_g, T_m, T_c\)), exact <strong>enthalpies (\(\Delta H_{\text{fusion}}, \Delta H_{\text{cryst}}, \Delta H_{\text{rxn}}\))</strong>, <strong>specific heat capacity (\(C_p\))</strong>, degree of crystallinity, purity, and reaction kinetics.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <hr>
+
+                <p><strong>(b) &amp; (c) Post-TGA Calculations for Calcium Oxalate Monohydrate:</strong></p>
+                <p><strong>Given Data:</strong></p>
+                <ul>
+                    <li>Initial mass of \(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}\), \(w_0 = 1.20\text{ g}\)</li>
+                    <li>Mass of residue at the intermediate stage, \(w_t = 0.62\text{ g}\)</li>
+                    <li>Observed mass of final \(\text{CaO}\) residue, \(w_{f,\text{obs}} = 0.46\text{ g}\)</li>
+                    <li>Molar mass of \(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}\), \(M_{\text{initial}} = 146.1\text{ g mol}^{-1}\)</li>
+                    <li>Molar mass of \(\text{CaO}\), \(M_{\text{CaO}} = 56.1\text{ g mol}^{-1}\)</li>
+                </ul>
+
+                <p><strong>Overall Complete Thermal Decomposition Reaction:</strong></p>
+                \[
+                \text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}(s) \xrightarrow{\Delta} \text{CaO}(s) + \text{H}_2\text{O}(g)\uparrow + \text{CO}(g)\uparrow + \text{CO}_2(g)\uparrow
+                \]
+                <p>Stoichiometrically, \(1\text{ mol}\) of \(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}\) (\(146.1\text{ g}\)) yields \(1\text{ mol}\) of \(\text{CaO}\) (\(56.1\text{ g}\)).</p>
+
+                <p><strong>(i) Theoretical Weight of Final Residue \(\text{CaO}\) After Complete Decomposition:</strong></p>
+                \[
+                w_{f,\text{theo}} = w_0 \times \frac{M(\text{CaO})}{M(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O})}
+                \]
+                \[
+                w_{f,\text{theo}} = 1.20\text{ g} \times \frac{56.1\text{ g mol}^{-1}}{146.1\text{ g mol}^{-1}} = \frac{67.32}{146.1}\text{ g} = 0.4608\text{ g} \approx 0.461\text{ g}
+                \]
+                <p><em>(This closely matches the experimentally observed final residue mass of \(0.46\text{ g}\).)</em></p>
+
+                <p><strong>(ii) Degree of Decomposition (\(X\)) Corresponding to the \(0.62\text{ g}\) Intermediate Stage:</strong></p>
+                <p>In thermogravimetric analysis, the degree of decomposition (fractional conversion, \(X\)) is defined as the ratio of the weight lost up to the intermediate stage to the total weight lost upon complete decomposition:</p>
+                \[
+                X = \frac{w_0 - w_t}{w_0 - w_f}
+                \]
+                <p>Using \(w_0 = 1.20\text{ g}\), \(w_t = 0.62\text{ g}\), and \(w_f = 0.46\text{ g}\):</p>
+                \[
+                X = \frac{1.20\text{ g} - 0.62\text{ g}}{1.20\text{ g} - 0.46\text{ g}} = \frac{0.58\text{ g}}{0.74\text{ g}} = 0.7838 \approx 0.784 \quad (\text{or } 78.38\%)
+                \]
+                <p><em>(Note: Using the theoretical final weight \(w_{f,\text{theo}} = 0.4608\text{ g}\) gives \(X = \frac{0.58}{0.7392} = 0.7846 \approx 0.785\).)</em></p>
+
+                <p><strong>(c) Percentage Weight Loss at the Intermediate Stage:</strong></p>
+                \[
+                \text{Percentage Weight Loss (\%)} = \left(\frac{w_0 - w_t}{w_0}\right) \times 100\%
+                \]
+                \[
+                \text{Percentage Weight Loss (\%)} = \left(\frac{1.20\text{ g} - 0.62\text{ g}}{1.20\text{ g}}\right) \times 100\% = \left(\frac{0.58}{1.20}\right) \times 100\% = 48.33\%
+                \]
+
+                <p class="answer"><strong>Answer:</strong> (a) DTA measures temperature difference (\(\Delta T\)) between sample and reference to provide qualitative/semi-quantitative transition temperatures, whereas DSC measures differential heat flow rate (\(\frac{dH}{dt}\)) to provide fully quantitative enthalpies (\(\Delta H\)) and heat capacities (\(C_p\)). (b)(i) Theoretical weight of \(\text{CaO}\) = <strong>\(0.461\text{ g}\)</strong>; (b)(ii) Degree of decomposition \(X\) = <strong>\(0.784\)</strong> (or <strong>\(78.38\%\)</strong>); (c) Percentage weight loss at the intermediate stage = <strong>\(48.33\%\)</strong>.</p>
+            </div>
+            </details>
+        </div>
+
+
+        <div class="problem">
+            <p class="problem-tag">Problem 4</p>
+            <p>(a) Draw a force vs. tip-sample distance curve for AFM. Clearly label the attractive region, the repulsive region, and indicate the approximate region where tapping mode operates. <strong>(5 Marks)</strong><br>
+            (b) Explain the working principle of tapping-mode AFM with schematic diagram. Why tapping mode is more advantageous than contact mode if measurement is done in air. Why AFM is considered better methods than SEM for biological samples? <strong>(5 Marks)</strong></p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>(a) Force vs. Tip–Sample Distance Curve for AFM:</strong></p>
+                <p>The net interaction force \(F(z)\) between an Atomic Force Microscope (AFM) tip and a sample surface as a function of separation distance \(z\) follows a Lennard-Jones-type profile comprising long-range attractive forces and short-range repulsive forces:</p>
+
+                <div style="margin: 14px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 550 265" style="max-width: 100%; height: auto;">
+                        <text x="275" y="16" text-anchor="middle" font-size="11.5" font-weight="bold" fill="currentColor">AFM Tip–Sample Interaction Force vs. Distance Curve</text>
+
+                        <!-- Shaded Repulsive Region (F > 0) -->
+                        <rect x="92" y="26" width="428" height="104" fill="rgba(220, 38, 38, 0.06)"/>
+                        <!-- Shaded Attractive Region (F < 0) -->
+                        <rect x="92" y="130" width="428" height="106" fill="rgba(37, 99, 235, 0.06)"/>
+
+                        <!-- Tapping Mode Operating Band -->
+                        <rect x="135" y="42" width="125" height="178" rx="4" fill="rgba(22, 163, 74, 0.13)" stroke="#16a34a" stroke-width="1.3" stroke-dasharray="4,3"/>
+
+                        <!-- Axes -->
+                        <!-- Vertical Force Axis -->
+                        <line x1="92" y1="238" x2="92" y2="24" stroke="currentColor" stroke-width="1.5"/>
+                        <polygon points="92,20 88,28 96,28" fill="currentColor"/>
+                        <text x="84" y="40" text-anchor="end" font-size="10" font-weight="bold" fill="#dc2626">+F</text>
+                        <text x="84" y="133" text-anchor="end" font-size="10" font-weight="bold" fill="currentColor">0</text>
+                        <text x="84" y="228" text-anchor="end" font-size="10" font-weight="bold" fill="#2563eb">&minus;F</text>
+                        <text x="32" y="130" text-anchor="middle" font-size="10.5" font-weight="bold" fill="currentColor" transform="rotate(-90 32,130)">Interaction Force (F)</text>
+
+                        <!-- Horizontal Distance Axis (F = 0) -->
+                        <line x1="92" y1="130" x2="522" y2="130" stroke="currentColor" stroke-width="1.4"/>
+                        <polygon points="526,130 518,126 518,134" fill="currentColor"/>
+                        <text x="455" y="145" text-anchor="middle" font-size="10.5" font-weight="bold" fill="currentColor">Tip–Sample Distance (z)</text>
+
+                        <!-- Region Labels -->
+                        <text x="512" y="44" text-anchor="end" font-size="10.5" font-weight="bold" fill="#dc2626">REPULSIVE REGION (F &gt; 0)</text>
+                        <text x="512" y="57" text-anchor="end" font-size="9" fill="#dc2626">(Pauli Exclusion / Born Repulsion)</text>
+
+                        <text x="512" y="216" text-anchor="end" font-size="10.5" font-weight="bold" fill="#2563eb">ATTRACTIVE REGION (F &lt; 0)</text>
+                        <text x="512" y="229" text-anchor="end" font-size="9" fill="#2563eb">(van der Waals, Capillary &amp; Electrostatic Forces)</text>
+
+                        <!-- Force vs Distance Curve -->
+                        <path d="M 122,28 C 132,75 141,112 148,130 C 162,168 180,196 198,196 C 222,196 248,158 295,141 C 350,132 425,131 508,130.5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+
+                        <!-- Contact Mode Marker -->
+                        <circle cx="132" cy="72" r="4" fill="#dc2626"/>
+                        <line x1="132" y1="72" x2="168" y2="62" stroke="#dc2626" stroke-width="1.1"/>
+                        <text x="172" y="65" text-anchor="start" font-size="9.5" font-weight="bold" fill="#dc2626">Contact Mode</text>
+
+                        <!-- Non-Contact Mode Marker -->
+                        <circle cx="315" cy="139" r="4" fill="#2563eb"/>
+                        <line x1="315" y1="139" x2="335" y2="164" stroke="#2563eb" stroke-width="1.1"/>
+                        <text x="338" y="168" text-anchor="start" font-size="9.5" font-weight="bold" fill="#2563eb">Non-Contact Mode</text>
+
+                        <!-- Tapping Mode Oscillation Arrow & Label -->
+                        <line x1="142" y1="104" x2="253" y2="104" stroke="#16a34a" stroke-width="1.8"/>
+                        <polygon points="138,104 145,100 145,108" fill="#16a34a"/>
+                        <polygon points="257,104 250,100 250,108" fill="#16a34a"/>
+                        <text x="198" y="236" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#16a34a">Tapping Mode Region</text>
+                        <text x="198" y="248" text-anchor="middle" font-size="8.5" fill="#16a34a">(Oscillates across Attractive &amp; Shallow Repulsive)</text>
+                    </svg>
+                </div>
+
+                <ul>
+                    <li><strong>Attractive Region (\(F &lt; 0\), Intermediate-to-Long Distance):</strong> At separations of a few nanometers to tens of nanometers, long-range <strong>van der Waals</strong> attractions (together with capillary meniscus forces in air and electrostatic forces) pull the tip downward toward the surface (\(F &lt; 0\)). <em>Non-contact AFM</em> operates strictly within this attractive tail.</li>
+                    <li><strong>Repulsive Region (\(F &gt; 0\), Very Short Distance):</strong> When the tip approaches within a few angstroms of the sample, the electron orbitals of tip and surface atoms overlap, generating steep short-range <strong>Pauli exclusion (Born) repulsion</strong> (\(F &gt; 0\)) that bends the cantilever upward. <em>Contact-mode AFM</em> operates continuously in this repulsive regime.</li>
+                    <li><strong>Tapping Mode (Intermittent Contact) Operating Region:</strong> The cantilever oscillates at large amplitude (\(20\text{--}100\text{ nm}\)), spending most of its cycle in the free-air/attractive region and briefly dipping into the <strong>shallow repulsive region</strong> at the lowest point of each oscillation cycle to lightly tap the surface.</li>
+                </ul>
+
+                <hr>
+
+                <p><strong>(b) Working Principle of Tapping-Mode AFM and Comparative Advantages:</strong></p>
+                <p><strong>1. Working Principle of Tapping-Mode AFM:</strong></p>
+
+                <div style="margin: 14px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 560 245" style="max-width: 100%; height: auto;">
+                        <text x="280" y="16" text-anchor="middle" font-size="11.5" font-weight="bold" fill="currentColor">Schematic Diagram of Tapping-Mode AFM</text>
+
+                        <!-- Laser Source -->
+                        <rect x="92" y="28" width="68" height="24" rx="4" fill="rgba(220, 38, 38, 0.15)" stroke="#dc2626" stroke-width="1.4"/>
+                        <text x="126" y="44" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#dc2626">Laser Diode</text>
+
+                        <!-- Quadrant Photodiode (PSPD) -->
+                        <rect x="242" y="34" width="64" height="32" rx="4" fill="rgba(37, 99, 235, 0.15)" stroke="#2563eb" stroke-width="1.4"/>
+                        <line x1="274" y1="34" x2="274" y2="66" stroke="#2563eb" stroke-width="1"/>
+                        <line x1="242" y1="50" x2="306" y2="50" stroke="#2563eb" stroke-width="1"/>
+                        <text x="274" y="27" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">Photodiode (PSPD)</text>
+
+                        <!-- Laser Beam Path -->
+                        <polyline points="145,52 192,126 258,66" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+                        <polygon points="259,65 251,67 256,72" fill="#dc2626"/>
+
+                        <!-- Dither Piezo & Cantilever Holder -->
+                        <rect x="24" y="96" width="44" height="34" rx="3" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="1.2"/>
+                        <text x="46" y="116" text-anchor="middle" font-size="8.5" font-weight="bold" fill="currentColor">Holder</text>
+
+                        <rect x="68" y="101" width="26" height="24" rx="2" fill="rgba(22, 163, 74, 0.2)" stroke="#16a34a" stroke-width="1.4"/>
+                        <text x="81" y="94" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#16a34a">Dither Piezo</text>
+                        <text x="81" y="136" text-anchor="middle" font-size="8" fill="#16a34a">(f &approx; f&#8320;)</text>
+
+                        <!-- Cantilever & Sharp Tip -->
+                        <polygon points="94,108 198,124 198,130 94,118" fill="#2563eb"/>
+                        <polygon points="186,128 198,130 192,162" fill="#2563eb"/>
+                        <text x="144" y="108" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor">Cantilever</text>
+
+                        <!-- Oscillation Arrow at Tip -->
+                        <line x1="208" y1="126" x2="208" y2="164" stroke="#16a34a" stroke-width="1.5"/>
+                        <polygon points="208,122 205,128 211,128" fill="#16a34a"/>
+                        <polygon points="208,168 205,162 211,162" fill="#16a34a"/>
+                        <text x="215" y="148" text-anchor="start" font-size="8.5" font-weight="bold" fill="#16a34a">Oscillation (A)</text>
+
+                        <!-- Sample Surface with Feature -->
+                        <path d="M 105,184 L 105,168 L 165,168 Q 178,158 192,168 L 245,168 L 245,184 Z" fill="rgba(22, 163, 74, 0.22)" stroke="#16a34a" stroke-width="1.4"/>
+                        <text x="175" y="180" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor">Sample</text>
+
+                        <!-- XYZ Piezo Tube Scanner -->
+                        <rect x="95" y="184" width="160" height="44" rx="4" fill="rgba(37, 99, 235, 0.14)" stroke="#2563eb" stroke-width="1.5"/>
+                        <text x="175" y="204" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">X-Y-Z Piezo Scanner</text>
+                        <text x="175" y="217" text-anchor="middle" font-size="8.5" fill="currentColor">(Adjusts Z-height)</text>
+
+                        <!-- Feedback Electronics Loop on Right -->
+                        <!-- PSPD to RMS Detector -->
+                        <line x1="306" y1="50" x2="365" y2="50" stroke="currentColor" stroke-width="1.4"/>
+                        <polygon points="369,50 362,47 362,53" fill="currentColor"/>
+
+                        <rect x="369" y="34" width="155" height="32" rx="4" fill="rgba(37, 99, 235, 0.12)" stroke="#2563eb" stroke-width="1.3"/>
+                        <text x="446" y="48" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor">RMS Amplitude &amp;</text>
+                        <text x="446" y="60" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor">Phase Detector</text>
+
+                        <!-- RMS to Comparator / PID Controller -->
+                        <line x1="446" y1="66" x2="446" y2="104" stroke="currentColor" stroke-width="1.4"/>
+                        <polygon points="446,108 443,101 449,101" fill="currentColor"/>
+                        <text x="454" y="88" text-anchor="start" font-size="8.5" fill="currentColor">Measured A</text>
+
+                        <rect x="369" y="108" width="155" height="36" rx="4" fill="rgba(220, 38, 38, 0.12)" stroke="#dc2626" stroke-width="1.3"/>
+                        <text x="446" y="124" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor">Feedback Controller</text>
+                        <text x="446" y="136" text-anchor="middle" font-size="8.5" fill="#dc2626">(Maintains A = A&#8347;&#8337;&#8348;)</text>
+
+                        <!-- Setpoint Input -->
+                        <line x1="316" y1="126" x2="365" y2="126" stroke="#dc2626" stroke-width="1.3"/>
+                        <polygon points="369,126 362,123 362,129" fill="#dc2626"/>
+                        <text x="312" y="129" text-anchor="end" font-size="8.5" font-weight="bold" fill="#dc2626">A&#8347;&#8337;&#8348;</text>
+
+                        <!-- Controller to Display & Z-Piezo -->
+                        <line x1="446" y1="144" x2="446" y2="174" stroke="currentColor" stroke-width="1.4"/>
+                        <polygon points="446,178 443,171 449,171" fill="currentColor"/>
+
+                        <rect x="369" y="178" width="155" height="32" rx="4" fill="rgba(22, 163, 74, 0.14)" stroke="#16a34a" stroke-width="1.3"/>
+                        <text x="446" y="193" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor">Computer / Image</text>
+                        <text x="446" y="204" text-anchor="middle" font-size="8.5" fill="currentColor">(3D Topography &amp; Phase)</text>
+
+                        <!-- Z-drive feedback line back to Piezo Scanner -->
+                        <polyline points="369,198 259,198" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+                        <polygon points="255,198 262,195 262,201" fill="#2563eb"/>
+                        <text x="312" y="192" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#2563eb">Z-Height Signal</text>
+                    </svg>
+                </div>
+
+                <ol>
+                    <li><strong>Resonant Cantilever Excitation:</strong> A small piezoelectric actuator (dither piezo) oscillates the cantilever vertically near its natural resonance frequency (\(f_0 \approx 50\text{--}500\text{ kHz}\)) with a free-air amplitude \(A_0\) (\(20\text{--}100\text{ nm}\)).</li>
+                    <li><strong>Intermittent Tip–Sample Contact:</strong> As the oscillating tip approaches the sample, it lightly taps the surface at the bottom of each swing. Tip–sample interaction forces damp the oscillation, reducing the amplitude from \(A_0\) to a working amplitude \(A\).</li>
+                    <li><strong>Optical Lever Detection:</strong> A laser beam reflected off the back of the cantilever onto a four-quadrant Position-Sensitive Photodetector (PSPD) measures the sinusoidal deflection signal, which is converted into an RMS amplitude voltage.</li>
+                    <li><strong>Constant-Amplitude Feedback Loop:</strong> As the \(x\text{--}y\) scanner rasters the sample beneath the tip, elevated features decrease \(A\) while depressions allow \(A\) to increase. A PID feedback controller compares \(A\) against a constant setpoint \(A_{\text{set}}\) and adjusts the vertical \(z\)-piezo scanner height to maintain \(A = A_{\text{set}}\). Recording the \(z\)-piezo drive signal generates the 3D surface topography, while the phase lag between drive and cantilever response yields a simultaneous <em>phase image</em> sensitive to surface stiffness and adhesion.</li>
+                </ol>
+
+                <p><strong>2. Why Tapping Mode is More Advantageous Than Contact Mode in Air:</strong></p>
+                <ul>
+                    <li><strong>Elimination of Damaging Lateral (Shear) Forces:</strong> In contact mode, the tip remains pressed into the surface throughout scanning, generating strong lateral frictional drag that scratches soft samples (polymers, thin films) and sweeps loosely bound nanoparticles out of the scan area. In tapping mode, the tip contacts the surface only momentarily on each cycle, virtually eliminating lateral shear forces.</li>
+                    <li><strong>Overcoming Capillary Meniscus Forces in Ambient Air:</strong> Under ambient laboratory humidity, a \(1\text{--}5\text{ nm}\) thick adsorbed water film coats all surfaces. In contact mode, capillary meniscus forces pull the tip tightly into the water layer, increasing normal load and causing tip sticking. In tapping mode, the oscillating cantilever stores sufficient elastic restoring energy (\(\frac{1}{2}kA^2\)) to cleanly snap out of the capillary meniscus layer on every upward oscillation cycle.</li>
+                </ul>
+
+                <p><strong>3. Why AFM is Considered Better Than SEM for Biological Samples:</strong></p>
+                <ul>
+                    <li><strong>Imaging in Native Physiological Liquid Environments (No Vacuum Needed):</strong> SEM requires a high-vacuum chamber (\(10^{-3}\text{--}10^{-7}\text{ Pa}\)), which dehydrates, collapses, and kills biological specimens. AFM operates in ambient air or directly inside aqueous physiological buffers, enabling real-time imaging of living cells, proteins, membranes, and DNA in their native hydrated conformation.</li>
+                    <li><strong>No Conductive Metal Coating or Chemical Fixation:</strong> Insulating biological samples suffer severe electron-beam charging in SEM unless chemically fixed, critical-point dried, and sputter-coated with gold/carbon—a process that masks nanometer-scale surface biomolecules. AFM requires zero conductive coating or staining.</li>
+                    <li><strong>Absence of High-Energy Electron Radiation Damage:</strong> Energetic electrons (\(1\text{--}30\text{ keV}\)) in SEM induce radiolysis, bond cleavage, and thermal deformation in delicate organic structures, whereas AFM probes surfaces gently using pico- to nanonewton mechanical forces.</li>
+                    <li><strong>True 3D Topographic &amp; Nanomechanical Measurements:</strong> SEM provides 2D projections without quantitative vertical height data, whereas AFM directly measures true sub-nanometer 3D height profiles and simultaneously maps local elasticity (Young's modulus) and biomolecular adhesion forces.</li>
+                </ul>
+
+                <p class="answer"><strong>Answer:</strong> (a) The AFM force–distance curve transitions from the long-range attractive region (\(F &lt; 0\)) to the short-range repulsive region (\(F &gt; 0\)), with tapping mode oscillating across the attractive regime into the shallow repulsive regime. (b) Tapping-mode AFM maintains a constant resonant oscillation amplitude via optical-lever PSPD feedback; it outperforms contact mode in air by eliminating lateral shear forces and overcoming capillary water-meniscus adhesion, and surpasses SEM for biological specimens by imaging hydrated, uncoated living samples in physiological liquids without vacuum dehydration or electron-beam damage.</p>
+            </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 5</p>
+            <p>(a) Write down the principle of X-ray photoelectron spectroscopy (XPS). What is the condition required to eject an electron from an atom when X-rays are used? <strong>(5 Marks)</strong><br>
+            (b) In an XPS experiment, the \(\text{Au } 4f\) region of a gold sample shows two different sets of peaks corresponding to metallic gold (\(\text{Au}^0\)) and oxidized gold (\(\text{Au}^+\)). The binding energy values are \(83.9\) and \(87.7\text{ eV}\) (for \(\text{Au}^0\)) and \(88.6\text{ eV}\) and \(88.3\text{ eV}\) (for \(\text{Au}^+\)). Explain why the \(\text{Au}^+\) peaks appear at higher binding energy compared to \(\text{Au}^0\). The spectrum usually shows two peaks for each chemical state (\(\text{Au } 4f_{7/2}\) and \(\text{Au } 4f_{5/2}\)). What is the physical reason for this splitting?</p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>(a) Principle of X-ray Photoelectron Spectroscopy (XPS) and Photoemission Condition:</strong></p>
+                <p><strong>1. Working Principle:</strong></p>
+                <p><strong>X-ray Photoelectron Spectroscopy (XPS)</strong>—also known as Electron Spectroscopy for Chemical Analysis (ESCA)—is a surface-sensitive (\(1\text{--}10\text{ nm}\) probing depth) quantitative technique based on Einstein's <strong>photoelectric effect</strong>.</p>
+                <p>When a solid sample in an Ultra-High Vacuum (UHV, \(\sim 10^{-8}\text{--}10^{-10}\text{ mbar}\)) chamber is irradiated with monochromatic soft X-rays of known photon energy \(h\nu\) (commonly \(\text{Al } K_\alpha = 1486.6\text{ eV}\) or \(\text{Mg } K_\alpha = 1253.6\text{ eV}\)), core-level electrons absorb the photon energy and are ejected from the atom into vacuum as <strong>photoelectrons</strong>. A hemispherical electron energy analyzer measures the kinetic energy (\(E_k\)) of these emitted electrons, allowing their characteristic <strong>Binding Energy (\(E_b\))</strong> to be calculated via conservation of energy:</p>
+                \[
+                E_b = h\nu - E_k - \phi_{\text{spec}}
+                \]
+                <p>where \(\phi_{\text{spec}}\) is the spectrometer work function. Because every element possesses a unique set of core-level binding energies that also shift slightly with oxidation state and chemical bonding, XPS determines elemental composition (for all elements except \(\text{H}\) and \(\text{He}\)) and chemical states.</p>
+
+                <p><strong>2. Condition Required to Eject an Electron:</strong></p>
+                <ul>
+                    <li><strong>Energetic Threshold Condition:</strong> The incident X-ray photon energy (\(h\nu\)) must exceed the sum of the electron's core-level binding energy (\(E_b\), referenced to the Fermi level) and the work function (\(\phi\)) required to overcome the surface potential barrier into vacuum:
+                        \[
+                        h\nu &gt; E_b + \phi \quad \left(\text{ensuring } E_k &gt; 0\right)
+                        \]
+                    </li>
+                    <li><strong>Escape Depth Condition:</strong> Photoemission must occur within the top few nanometers of the surface (within \(\sim 3\lambda_{\text{IMFP}}\), where \(\lambda_{\text{IMFP}}\) is the electron inelastic mean free path) so that the ejected electron escapes into the vacuum analyzer without losing energy through inelastic collisions.</li>
+                </ul>
+
+                <div style="margin: 14px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 560 225" style="max-width: 100%; height: auto;">
+                        <!-- Left Panel: XPS Photoemission Energy Diagram -->
+                        <text x="135" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">XPS Photoemission Process</text>
+
+                        <!-- Vacuum Level -->
+                        <line x1="45" y1="38" x2="235" y2="38" stroke="currentColor" stroke-width="1.3" stroke-dasharray="4,3"/>
+                        <text x="235" y="33" text-anchor="end" font-size="9" font-weight="bold" fill="currentColor">Vacuum Level (E&#7525;&#8336;&#8339;)</text>
+
+                        <!-- Fermi Level -->
+                        <line x1="45" y1="74" x2="235" y2="74" stroke="#16a34a" stroke-width="1.5"/>
+                        <text x="235" y="69" text-anchor="end" font-size="9" font-weight="bold" fill="#16a34a">Fermi Level (E&#7473;)</text>
+
+                        <!-- Core Level (Au 4f) -->
+                        <line x1="45" y1="178" x2="235" y2="178" stroke="#2563eb" stroke-width="2"/>
+                        <text x="235" y="172" text-anchor="end" font-size="9.5" font-weight="bold" fill="#2563eb">Core Level (e.g., Au 4f)</text>
+                        <circle cx="88" cy="178" r="4.5" fill="#2563eb"/>
+
+                        <!-- Incident X-ray Photon -->
+                        <path d="M 32,140 Q 44,132 54,145 T 76,158 L 85,172" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+                        <polygon points="86,174 80,169 85,166" fill="#dc2626"/>
+                        <text x="32" y="132" text-anchor="start" font-size="9.5" font-weight="bold" fill="#dc2626">X-ray (h&nu;)</text>
+
+                        <!-- Total Excitation Arrow (h*nu) -->
+                        <line x1="88" y1="173" x2="88" y2="24" stroke="#dc2626" stroke-width="1.8"/>
+                        <polygon points="88,20 84,28 92,28" fill="#dc2626"/>
+                        <text x="82" y="124" text-anchor="end" font-size="9.5" font-weight="bold" fill="#dc2626">h&nu;</text>
+
+                        <!-- Energy Breakdown Brackets/Arrows on Right -->
+                        <!-- E_b -->
+                        <line x1="132" y1="178" x2="132" y2="76" stroke="#2563eb" stroke-width="1.4"/>
+                        <polygon points="132,74 129,80 135,80" fill="#2563eb"/>
+                        <polygon points="132,178 129,172 135,172" fill="#2563eb"/>
+                        <text x="138" y="130" text-anchor="start" font-size="9.5" font-weight="bold" fill="#2563eb">E&#8337; (Binding)</text>
+
+                        <!-- phi -->
+                        <line x1="132" y1="74" x2="132" y2="40" stroke="#16a34a" stroke-width="1.4"/>
+                        <polygon points="132,38 129,44 135,44" fill="#16a34a"/>
+                        <text x="138" y="59" text-anchor="start" font-size="9.5" font-weight="bold" fill="#16a34a">&phi;&#8347;&#8346;&#8337;&#8338;</text>
+
+                        <!-- E_k -->
+                        <line x1="132" y1="38" x2="132" y2="22" stroke="#dc2626" stroke-width="1.4"/>
+                        <text x="138" y="29" text-anchor="start" font-size="9.5" font-weight="bold" fill="#dc2626">E&#8342; (Kinetic)</text>
+
+                        <text x="135" y="206" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Condition: h&nu; &gt; E&#8337; + &phi;</text>
+
+                        <!-- Divider -->
+                        <line x1="272" y1="12" x2="272" y2="212" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+
+                        <!-- Right Panel: Au 4f Doublet & Chemical Shift -->
+                        <text x="416" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Au 4f Spin–Orbit Doublet &amp; Chemical Shift</text>
+
+                        <!-- Axes -->
+                        <line x1="300" y1="184" x2="536" y2="184" stroke="currentColor" stroke-width="1.4"/>
+                        <line x1="536" y1="184" x2="536" y2="34" stroke="currentColor" stroke-width="1.3"/>
+                        <text x="418" y="208" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">&larr; Higher Binding Energy E&#8337; (eV)</text>
+                        <text x="292" y="110" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor" transform="rotate(-90 292,110)">Intensity (a.u.)</text>
+
+                        <!-- Au^0 Doublet (Blue: 4f_7/2 at 83.9 eV [right], 4f_5/2 at 87.7 eV [left]) -->
+                        <path d="M 355,184 Q 382,184 392,102 Q 402,184 425,184 Q 452,184 466,68 Q 480,184 515,184" fill="rgba(37, 99, 235, 0.16)" stroke="#2563eb" stroke-width="2"/>
+                        <text x="466" y="54" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">Au&#8304; 4f&#8327;/&#8322;</text>
+                        <text x="466" y="64" text-anchor="middle" font-size="8.5" fill="#2563eb">(83.9 eV)</text>
+                        <text x="392" y="88" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">Au&#8304; 4f&#8325;/&#8322;</text>
+                        <text x="392" y="98" text-anchor="middle" font-size="8.5" fill="#2563eb">(87.7 eV)</text>
+
+                        <!-- Au^+ Shifted Doublet (Red, dashed, shifted left toward higher BE) -->
+                        <path d="M 315,184 Q 340,184 352,126 Q 364,184 395,184 Q 418,184 430,104 Q 442,184 475,184" fill="rgba(220, 38, 38, 0.12)" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,2"/>
+                        <text x="424" y="90" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#dc2626">Au&#8314; (Shifted &uarr; E&#8337;)</text>
+
+                        <!-- Chemical Shift Arrow -->
+                        <line x1="464" y1="138" x2="432" y2="138" stroke="#dc2626" stroke-width="1.5"/>
+                        <polygon points="428,138 434,135 434,141" fill="#dc2626"/>
+                        <text x="448" y="150" text-anchor="middle" font-size="8" font-weight="bold" fill="#dc2626">&Delta;E&#8337; Shift</text>
+                    </svg>
+                </div>
+
+                <hr>
+
+                <p><strong>(b) Chemical Shift of \(\text{Au}^+\) and Spin–Orbit Splitting of \(\text{Au } 4f\):</strong></p>
+
+                <p><strong>1. Why \(\text{Au}^+\) Peaks Appear at Higher Binding Energy Compared to \(\text{Au}^0\) (Chemical Shift):</strong></p>
+                <ul>
+                    <li><strong>Loss of Valence Electron Density &amp; Reduced Electrostatic Screening:</strong> Metallic gold (\(\text{Au}^0\), configuration \([\text{Xe}]\,4f^{14}5d^{10}6s^1\)) loses its outer \(6s^1\) valence electron (or transfers electron density to electronegative ligands such as \(\text{O}\) or \(\text{Cl}\)) upon oxidation to \(\text{Au}^+\) (\([\text{Xe}]\,4f^{14}5d^{10}6s^0\)). With fewer valence electrons surrounding the core, the repulsive Coulombic shielding (screening) of the nuclear charge decreases.</li>
+                    <li><strong>Stronger Effective Nuclear Attraction (\(Z_{\text{eff}}\)):</strong> Because screening is reduced, the remaining \(4f\) core electrons experience a stronger net electrostatic pull from the positively charged nucleus.</li>
+                    <li><strong>Reduced Final-State Relaxation:</strong> In metallic \(\text{Au}^0\), mobile conduction electrons rapidly screen the positive core hole left behind after photoemission, lowering the measured binding energy. In oxidized \(\text{Au}^+\), this extra-atomic metallic relaxation is diminished.</li>
+                    <li><strong>Resulting Shift to Higher \(E_b\):</strong> More energy is required to remove a \(4f\) electron from \(\text{Au}^+\) than from \(\text{Au}^0\), lowering the photoelectron kinetic energy (\(E_k\)) and shifting the \(\text{Au}^+\) peaks to <strong>higher binding energy</strong>. <em>(Note: In standard XPS spectra, \(\text{Au}^0\) appears at \(83.9\text{ eV}\) [\(\text{Au } 4f_{7/2}\)] and \(87.7\text{ eV}\) [\(\text{Au } 4f_{5/2}\)], while \(\text{Au}^+\) shifts upward by \(\sim 0.7\text{--}1.0\text{ eV}\) to \(\sim 84.6\text{--}84.9\text{ eV}\) and \(\sim 88.3\text{--}88.6\text{ eV}\), preserving the \(\sim 3.7\text{ eV}\) doublet spacing.)</em></li>
+                </ul>
+
+                <p><strong>2. Physical Reason for Splitting into Two Peaks (\(\text{Au } 4f_{7/2}\) and \(\text{Au } 4f_{5/2}\)) — Spin–Orbit Coupling:</strong></p>
+                <ul>
+                    <li><strong>Magnetic Coupling of Spin and Orbital Angular Momenta (\(j\text{--}j\) Coupling):</strong> Any core subshell with orbital angular momentum quantum number <strong>\(l &gt; 0\)</strong> (i.e., \(p, d, f\) orbitals; here \(l = 3\) for an \(f\)-orbital) exhibits <strong>spin–orbit splitting</strong> upon ionization. When an X-ray ejects one electron from the filled \(4f\) subshell, the remaining unpaired core electron possesses both an intrinsic <strong>spin angular momentum (\(s = \frac{1}{2}\))</strong> and an <strong>orbital angular momentum (\(l = 3\))</strong>.</li>
+                    <li><strong>Two Non-Degenerate Total Angular Momentum States (\(j = l \pm s\)):</strong> The magnetic interaction between the electron's spin magnetic moment and the internal magnetic field generated by its orbital motion splits the \(4f\) core-hole state into two distinct energy levels characterized by the total angular momentum quantum number \(j\):
+                        \[
+                        j = l \pm s = 3 \pm \frac{1}{2} \implies j = \frac{7}{2} \quad \text{and} \quad j = \frac{5}{2}
+                        \]
+                        <ul>
+                            <li><strong>\(\text{Au } 4f_{7/2}\) (\(j = \frac{7}{2}\), parallel spin–orbit alignment):</strong> Lower energy state, appearing at lower binding energy (\(83.9\text{ eV}\) for \(\text{Au}^0\)).</li>
+                            <li><strong>\(\text{Au } 4f_{5/2}\) (\(j = \frac{5}{2}\), antiparallel spin–orbit alignment):</strong> Higher energy state, appearing at higher binding energy (\(87.7\text{ eV}\) for \(\text{Au}^0\)), separated by \(\Delta E_{\text{SO}} \approx 3.7\text{--}3.8\text{ eV}\).</li>
+                        </ul>
+                    </li>
+                    <li><strong>Fixed Area Ratio (\(4:3\)):</strong> The relative integrated intensities of the two doublet peaks are determined by their quantum-mechanical state degeneracies \((2j + 1)\):
+                        \[
+                        \frac{I(4f_{7/2})}{I(4f_{5/2})} = \frac{2\left(\frac{7}{2}\right) + 1}{2\left(\frac{5}{2}\right) + 1} = \frac{8}{6} = \frac{4}{3}
+                        \]
+                    </li>
+                </ul>
+
+                <p class="answer"><strong>Answer:</strong> (a) XPS operates on the photoelectric effect, measuring the kinetic energy \(E_k\) of core electrons ejected by monochromatic X-rays (\(E_b = h\nu - E_k - \phi_{\text{spec}}\)), which requires the threshold condition <strong>\(h\nu &gt; E_b + \phi\)</strong> within the surface escape depth. (b) \(\text{Au}^+\) peaks shift to higher binding energy than \(\text{Au}^0\) because the loss of valence electron density reduces electrostatic screening and increases the effective nuclear attraction experienced by core \(4f\) electrons; each chemical state splits into a \(\text{Au } 4f_{7/2}\) and \(\text{Au } 4f_{5/2}\) doublet (\(4:3\) area ratio) due to <strong>spin–orbit coupling</strong> (\(j = l \pm s = 3 \pm \frac{1}{2}\)) of the core hole.</p>
+            </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 6</p>
+            <p>Why is XPS considered a surface-sensitive characterization technique? Pristine graphene exhibits a \(\text{C } 1s\) XPS peak at approximately \(284.5\text{ eV}\). How can XPS be used to identify oxygen-containing functional groups in graphene oxide (GO) and distinguish it from pristine graphene?</p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>1. Why XPS is Considered a Surface-Sensitive Characterization Technique:</strong></p>
+                <p>Although incident soft X-rays (\(\text{Al } K_\alpha = 1486.6\text{ eV}\) or \(\text{Mg } K_\alpha = 1253.6\text{ eV}\)) penetrate several micrometers into a solid and generate photoelectrons throughout that entire depth, <strong>XPS probes only the outermost \(1\text{--}10\text{ nm}\) (\(5\text{--}30\) atomic layers)</strong> because of the limited escape depth of low-energy electrons in solids:</p>
+                <ul>
+                    <li><strong>Short Inelastic Mean Free Path (\(\lambda_{\text{IMFP}}\)):</strong> Ejected core-level photoelectrons possess kinetic energies in the \(100\text{--}1500\text{ eV}\) range, where electrons interact strongly with matter via plasmon excitations, valence/core electron ionization, and phonon scattering. Consequently, their <strong>inelastic mean free path (\(\lambda_{\text{IMFP}}\))</strong>—the average distance an electron travels before suffering an energy-loss collision—is extremely short, typically <strong>\(0.5\text{--}3.0\text{ nm}\)</strong>.</li>
+                    <li><strong>Exponential Attenuation (Beer–Lambert Law):</strong> The intensity \(I(z)\) of unscattered (elastic) photoelectrons escaping from a depth \(z\) below the surface at take-off angle \(\theta\) (measured from the surface normal) decays exponentially:
+                        \[
+                        I(z) = I_0 \exp\left(-\frac{z}{\lambda_{\text{IMFP}}\cos\theta}\right)
+                        \]
+                        Integrating from the surface shows that <strong>\(95\%\) of the detected peak intensity originates within a sampling depth of \(d = 3\lambda_{\text{IMFP}}\cos\theta \approx 1\text{--}10\text{ nm}\)</strong>.</li>
+                    <li><strong>Bulk Signal Loss to Background:</strong> Photoelectrons generated deeper than \(\sim 10\text{ nm}\) undergo multiple inelastic collisions before reaching the surface, losing random fractions of their kinetic energy. They therefore fail to appear in the sharp characteristic core-level peaks and instead merge into the continuous, stepped inelastic background.</li>
+                    <li><strong>Angle-Resolved Enhancement:</strong> Tilting the sample to a grazing take-off angle (\(\theta \to 70^\circ\text{--}80^\circ\)) reduces the effective vertical sampling depth (\(3\lambda_{\text{IMFP}}\cos\theta\)) down to \(\sim 1\text{--}2\text{ nm}\), making XPS sensitive to the topmost atomic monolayers.</li>
+                </ul>
+
+                <div style="margin: 14px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 580 235" style="max-width: 100%; height: auto;">
+                        <!-- Left Panel: XPS Surface Sensitivity & Escape Depth -->
+                        <text x="135" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">XPS Surface Escape Depth (3&lambda;&#7522;&#7504;&#7486;&#7484;)</text>
+
+                        <!-- Sample Block -->
+                        <rect x="28" y="68" width="214" height="145" fill="currentColor" opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+                        <!-- Top Surface Escape Zone (1-10 nm) -->
+                        <rect x="28" y="68" width="214" height="32" fill="rgba(22, 163, 74, 0.22)" stroke="#16a34a" stroke-width="1.3"/>
+                        <text x="236" y="82" text-anchor="end" font-size="8.5" font-weight="bold" fill="#16a34a">Escape Zone</text>
+                        <text x="236" y="93" text-anchor="end" font-size="8" fill="#16a34a">(1&ndash;10 nm, 95% signal)</text>
+                        <text x="236" y="204" text-anchor="end" font-size="8.5" fill="currentColor" opacity="0.75">Bulk (&gt;10 nm: Inelastic Background)</text>
+
+                        <!-- Incident X-rays penetrating deep -->
+                        <line x1="48" y1="26" x2="108" y2="188" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,2"/>
+                        <polygon points="109,191 103,185 109,183" fill="#2563eb"/>
+                        <text x="44" y="42" text-anchor="start" font-size="9" font-weight="bold" fill="#2563eb">X-rays (&mu;m depth)</text>
+
+                        <!-- Surface Photoelectron Escaping Cleanly -->
+                        <circle cx="86" cy="84" r="3.5" fill="#16a34a"/>
+                        <line x1="86" y1="84" x2="128" y2="30" stroke="#16a34a" stroke-width="2"/>
+                        <polygon points="130,27 123,31 128,35" fill="#16a34a"/>
+                        <text x="134" y="34" text-anchor="start" font-size="8.5" font-weight="bold" fill="#16a34a">Unscattered e&#8315;</text>
+                        <text x="134" y="44" text-anchor="start" font-size="8" fill="#16a34a">(Sharp XPS Peak)</text>
+
+                        <!-- Deep Bulk Photoelectron Scattered & Trapped -->
+                        <circle cx="98" cy="154" r="3.5" fill="#dc2626"/>
+                        <polyline points="98,154 114,138 104,122 124,112" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+                        <text x="128" y="122" text-anchor="start" font-size="8.5" font-weight="bold" fill="#dc2626">Inelastic Scattering</text>
+                        <text x="128" y="132" text-anchor="start" font-size="8" fill="#dc2626">(Energy Lost)</text>
+
+                        <!-- Divider -->
+                        <line x1="266" y1="12" x2="266" y2="222" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+
+                        <!-- Right Panel: C 1s XPS Comparison (Pristine Graphene vs. GO) -->
+                        <text x="424" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">High-Resolution C 1s XPS Spectra</text>
+
+                        <!-- Axes -->
+                        <line x1="292" y1="196" x2="556" y2="196" stroke="currentColor" stroke-width="1.4"/>
+                        <line x1="556" y1="196" x2="556" y2="30" stroke="currentColor" stroke-width="1.2"/>
+                        <text x="424" y="218" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">&larr; Higher Binding Energy (eV)</text>
+                        <text x="284" y="114" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor" transform="rotate(-90 284,114)">Intensity (a.u.)</text>
+
+                        <!-- Top Curve: Pristine Graphene (Sharp sp2 peak at 284.5 eV + pi-pi* satellite) -->
+                        <line x1="302" y1="96" x2="546" y2="96" stroke="currentColor" stroke-width="0.8" opacity="0.3"/>
+                        <path d="M 312,96 Q 345,96 355,89 Q 365,96 445,96 Q 474,96 486,38 Q 498,96 535,96" fill="rgba(37, 99, 235, 0.16)" stroke="#2563eb" stroke-width="2"/>
+                        <text x="486" y="32" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#2563eb">C=C sp&sup2; (284.5 eV)</text>
+                        <text x="355" y="83" text-anchor="middle" font-size="8" fill="#2563eb">&pi;&ndash;&pi;* (~291 eV)</text>
+                        <text x="546" y="54" text-anchor="end" font-size="9" font-weight="bold" fill="#2563eb">Pristine Graphene</text>
+
+                        <!-- Bottom Curve: Graphene Oxide (GO) Deconvoluted Envelope -->
+                        <!-- Envelope -->
+                        <path d="M 312,196 Q 350,196 368,176 Q 388,166 404,162 Q 422,126 436,126 Q 452,136 468,148 Q 484,122 496,122 Q 512,196 544,196" fill="rgba(220, 38, 38, 0.12)" stroke="#dc2626" stroke-width="2"/>
+                        <!-- Sub-peaks (dashed) -->
+                        <path d="M 468,196 Q 484,125 496,125 Q 508,196 524,196" fill="none" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="3,2"/>
+                        <path d="M 412,196 Q 426,128 438,128 Q 450,196 464,196" fill="none" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="3,2"/>
+                        <path d="M 382,196 Q 396,166 406,166 Q 416,196 428,196" fill="none" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="3,2"/>
+                        <path d="M 350,196 Q 366,178 374,178 Q 382,196 396,196" fill="none" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="3,2"/>
+
+                        <!-- Labels for GO sub-peaks -->
+                        <text x="518" y="116" text-anchor="start" font-size="8" font-weight="bold" fill="#2563eb">C=C / C&ndash;C</text>
+                        <text x="434" y="118" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#16a34a">C&ndash;O (286.7 eV)</text>
+                        <text x="396" y="156" text-anchor="end" font-size="8" font-weight="bold" fill="#dc2626">C=O (288.0 eV)</text>
+                        <text x="358" y="172" text-anchor="end" font-size="8" font-weight="bold" fill="#dc2626">O&ndash;C=O (289.0 eV)</text>
+                        <text x="312" y="132" text-anchor="start" font-size="9" font-weight="bold" fill="#dc2626">Graphene Oxide (GO)</text>
+                    </svg>
+                </div>
+
+                <hr>
+
+                <p><strong>2. Identifying Oxygen-Containing Functional Groups in Graphene Oxide (GO) via XPS:</strong></p>
+                <p>XPS identifies oxygen functional groups in GO using both wide-scan elemental quantification and high-resolution core-level peak deconvolution:</p>
+
+                <p><strong>A. Chemical Shift Mechanism in the \(\text{C } 1s\) Region:</strong></p>
+                <p>Oxygen (\(\chi = 3.44\)) is much more electronegative than carbon (\(\chi = 2.55\)). When oxygen-containing groups are covalently attached to the graphene basal plane or sheet edges, oxygen withdraws valence electron density from the bonded carbon atom. This reduces electrostatic shielding of the carbon nucleus, increasing the effective nuclear attraction experienced by \(\text{C } 1s\) core electrons and shifting their binding energy upward by <strong>\(+1.5\text{ to }+4.5\text{ eV}\)</strong> above the \(284.5\text{ eV}\) graphitic peak, proportional to the oxidation state of the carbon atom.</p>
+
+                <p><strong>B. Deconvolution of High-Resolution \(\text{C } 1s\) and \(\text{O } 1s\) Spectra:</strong></p>
+                <table style="width:100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94em;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid currentColor; text-align: left;">
+                            <th style="padding: 6px;">Core Level</th>
+                            <th style="padding: 6px;">Binding Energy (\(\text{eV}\))</th>
+                            <th style="padding: 6px;">Chemical Bond / Functional Group</th>
+                            <th style="padding: 6px;">Structural Location &amp; Significance in GO</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;">\(\text{C } 1s\)</td>
+                            <td style="padding: 6px;">\(\sim 284.5\)</td>
+                            <td style="padding: 6px;"><strong>\(\text{C=C}\) (\(sp^2\) carbon)</strong></td>
+                            <td style="padding: 6px;">Unoxidized conjugated aromatic graphitic domains.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;">\(\text{C } 1s\)</td>
+                            <td style="padding: 6px;">\(\sim 285.0\text{--}285.5\)</td>
+                            <td style="padding: 6px;"><strong>\(\text{C–C}\) / \(\text{C–H}\) (\(sp^3\) carbon)</strong></td>
+                            <td style="padding: 6px;">\(sp^3\)-hybridized structural defects and vacancy edges.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;">\(\text{C } 1s\)</td>
+                            <td style="padding: 6px;">\(\sim 286.5\text{--}287.0\)</td>
+                            <td style="padding: 6px;"><strong>\(\text{C–O}\) (Hydroxyl \(\text{C–OH}\) &amp; Epoxy \(\text{C–O–C}\))</strong></td>
+                            <td style="padding: 6px;"><strong>Dominant oxygenated peak in GO</strong>; located abundantly on the basal plane.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;">\(\text{C } 1s\)</td>
+                            <td style="padding: 6px;">\(\sim 287.8\text{--}288.2\)</td>
+                            <td style="padding: 6px;"><strong>\(\text{C=O}\) (Carbonyl / Quinone)</strong></td>
+                            <td style="padding: 6px;">Double-bonded oxygen at sheet edges and defect sites.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;">\(\text{C } 1s\)</td>
+                            <td style="padding: 6px;">\(\sim 288.8\text{--}289.5\)</td>
+                            <td style="padding: 6px;"><strong>\(\text{O–C=O}\) (Carboxyl \(\text{–COOH}\) / Ester)</strong></td>
+                            <td style="padding: 6px;">Highly oxidized carbon at the periphery/edges of GO sheets.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px;">\(\text{O } 1s\)</td>
+                            <td style="padding: 6px;">\(\sim 531.2\text{--}533.5\)</td>
+                            <td style="padding: 6px;">\(\text{C=O}\) (\(\sim 531.3\text{ eV}\)), \(\text{C–O–C}\)/\(\text{C–OH}\) (\(\sim 532.6\text{ eV}\)), \(\text{H}_2\text{O}\) (\(\sim 533.5\text{ eV}\))</td>
+                            <td style="padding: 6px;">Confirms oxygen speciation and allows calculation of the atomic \(\text{C/O}\) ratio.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <hr>
+
+                <p><strong>3. How XPS Distinguishes Graphene Oxide (GO) from Pristine Graphene:</strong></p>
+                <table style="width:100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94em;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid currentColor; text-align: left;">
+                            <th style="padding: 7px; width: 24%;">Diagnostic Feature</th>
+                            <th style="padding: 7px; width: 38%;">Pristine Graphene</th>
+                            <th style="padding: 7px; width: 38%;">Graphene Oxide (GO)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>1. \(\text{C } 1s\) Peak Profile</strong></td>
+                            <td style="padding: 7px;">Single, sharp, slightly asymmetric peak centered at <strong>\(284.5\text{ eV}\)</strong> (\(sp^2\) \(\text{C=C}\)) with narrow FWHM (\(\sim 0.6\text{--}0.9\text{ eV}\)).</td>
+                            <td style="padding: 7px;">Broad, multi-component ("saddle-like" doublet) envelope featuring a strong secondary peak/shoulder at <strong>\(286.5\text{--}289.2\text{ eV}\)</strong> from \(\text{C–O}\), \(\text{C=O}\), and \(\text{O–C=O}\) groups.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>2. \(\text{O } 1s\) Peak &amp; \(\text{C/O}\) Ratio</strong></td>
+                            <td style="padding: 7px;">Negligible or absent \(\text{O } 1s\) signal (\(&lt; 2\text{--}5\text{ at.}\%\) adventitious oxygen); \(\text{C/O}\) ratio \(\gg 20\).</td>
+                            <td style="padding: 7px;">Intense \(\text{O } 1s\) peak at \(\sim 532.5\text{ eV}\) (\(25\text{--}35\text{ at.}\%\) oxygen); \(\text{C/O}\) atomic ratio drops to <strong>\(\sim 2:1\text{ to }3:1\)</strong>.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>3. Hybridization State (\(sp^2\) vs. \(sp^3\))</strong></td>
+                            <td style="padding: 7px;">Nearly \(100\%\) \(sp^2\)-hybridized carbon network.</td>
+                            <td style="padding: 7px;">Large fraction (\(40\text{--}60\%\)) of carbon converted to \(sp^3\) hybridization due to epoxy and hydroxyl functionalization.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 7px;"><strong>4. \(\pi \to \pi^*\) Shake-Up Satellite</strong></td>
+                            <td style="padding: 7px;">Displays a characteristic broad \(\pi \to \pi^*\) plasmon/shake-up satellite peak around <strong>\(290.5\text{--}291.5\text{ eV}\)</strong> due to extended delocalized \(\pi\)-conjugation.</td>
+                            <td style="padding: 7px;">The \(\pi \to \pi^*\) satellite is <strong>strongly suppressed or absent</strong> because covalent oxygenation disrupts the extended \(\pi\)-conjugated aromatic system.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p class="answer"><strong>Answer:</strong> XPS is surface-sensitive (\(1\text{--}10\text{ nm}\)) because ejected photoelectrons have a very short inelastic mean free path (\(\lambda_{\text{IMFP}} \approx 0.5\text{--}3\text{ nm}\)), so only electrons within \(3\lambda_{\text{IMFP}}\) escape without energy loss. In graphene oxide (GO), electronegative oxygen atoms withdraw electron density from carbon and shift \(\text{C } 1s\) binding energies upward, allowing deconvolution into \(\text{C=C}\) (\(284.5\text{ eV}\)), \(\text{C–O}\) epoxy/hydroxyl (\(286.5\text{--}287.0\text{ eV}\)), \(\text{C=O}\) carbonyl (\(287.8\text{--}288.2\text{ eV}\)), and \(\text{O–C=O}\) carboxyl (\(288.8\text{--}289.5\text{ eV}\)) peaks—distinguishing GO from pristine graphene via these higher-BE \(\text{C } 1s\) shoulders, an intense \(\text{O } 1s\) peak (\(\text{C/O} \approx 2\text{--}3\)), and loss of the \(\pi \to \pi^*\) shake-up satellite.</p>
+            </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 7</p>
+            <p>(a) When a high-energy electron beam bombards a sample surface, what possible events can occur? List them. <strong>(3 Marks)</strong><br>
+            (b) Describe the basic principle of thermogravimetric analysis (TGA). Explain how it is useful and how it differs from other thermal analysis techniques. <strong>(4 Marks)</strong><br>
+            (c) Quantum dots show size-dependent optical properties. Using \(\text{CdS}\) as an example, explain why reducing the particle size leads to an emission peak at a shorter wavelength. <strong>(3 Marks)</strong></p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>(a) Events Occurring When a High-Energy Electron Beam Bombards a Sample Surface:</strong></p>
+                <p>When an accelerated primary electron beam (\(1\text{--}300\text{ keV}\)) strikes a solid specimen, the incident electrons penetrate into a teardrop-shaped <strong>interaction volume</strong> and undergo both <em>elastic</em> (direction change without energy loss) and <em>inelastic</em> (energy transfer to sample atoms) scattering, producing the following signals and events:</p>
+
+                <div style="margin: 12px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 490 210" style="max-width: 100%; height: auto;">
+                        <text x="245" y="15" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Electron Beam–Sample Interaction Volume &amp; Signals</text>
+
+                        <!-- Sample Surface & Bulk -->
+                        <rect x="145" y="78" width="200" height="106" fill="currentColor" opacity="0.12" stroke="currentColor" stroke-width="1.2"/>
+                        <text x="245" y="178" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor" opacity="0.8">Specimen (Interaction Volume)</text>
+
+                        <!-- Teardrop Interaction Volume -->
+                        <path d="M 245,78 C 216,94 202,136 245,164 C 288,136 274,94 245,78 Z" fill="rgba(37, 99, 235, 0.18)" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="3,2"/>
+
+                        <!-- Primary Incident Electron Beam -->
+                        <line x1="245" y1="22" x2="245" y2="75" stroke="#2563eb" stroke-width="2.2"/>
+                        <polygon points="245,78 241,70 249,70" fill="#2563eb"/>
+                        <text x="252" y="34" text-anchor="start" font-size="9.5" font-weight="bold" fill="#2563eb">Primary e&#8315; Beam</text>
+
+                        <!-- Left Outgoing Signals (Auger, SE, BSE) -->
+                        <!-- Auger Electrons (1-5 nm) -->
+                        <line x1="238" y1="79" x2="152" y2="30" stroke="#16a34a" stroke-width="1.5"/>
+                        <polygon points="149,28 156,29 153,34" fill="#16a34a"/>
+                        <text x="144" y="32" text-anchor="end" font-size="9" font-weight="bold" fill="#16a34a">Auger Electrons (1&ndash;5 nm)</text>
+
+                        <!-- Secondary Electrons (SE) -->
+                        <line x1="228" y1="86" x2="152" y2="52" stroke="#dc2626" stroke-width="1.5"/>
+                        <polygon points="149,51 156,51 154,56" fill="#dc2626"/>
+                        <text x="144" y="54" text-anchor="end" font-size="9" font-weight="bold" fill="#dc2626">Secondary Electrons (SE)</text>
+
+                        <!-- Backscattered Electrons (BSE) -->
+                        <line x1="216" y1="104" x2="152" y2="73" stroke="#2563eb" stroke-width="1.5"/>
+                        <polygon points="149,72 156,72 154,77" fill="#2563eb"/>
+                        <text x="144" y="75" text-anchor="end" font-size="9" font-weight="bold" fill="#2563eb">Backscattered e&#8315; (BSE)</text>
+
+                        <!-- Right Outgoing Signals (Characteristic X-rays, CL, Heat/Current) -->
+                        <!-- Characteristic X-rays & Bremsstrahlung -->
+                        <line x1="262" y1="112" x2="338" y2="48" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+                        <polygon points="341,46 333,48 337,53" fill="#dc2626"/>
+                        <text x="346" y="48" text-anchor="start" font-size="9" font-weight="bold" fill="#dc2626">Characteristic X-rays</text>
+                        <text x="346" y="59" text-anchor="start" font-size="8" fill="#dc2626">&amp; Bremsstrahlung (EDS)</text>
+
+                        <!-- Cathodoluminescence (CL) -->
+                        <line x1="268" y1="134" x2="338" y2="74" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,2"/>
+                        <polygon points="341,72 333,74 337,79" fill="#16a34a"/>
+                        <text x="346" y="76" text-anchor="start" font-size="9" font-weight="bold" fill="#16a34a">Cathodoluminescence (CL)</text>
+
+                        <!-- Heat & Specimen Current -->
+                        <text x="352" y="128" text-anchor="start" font-size="8.5" fill="currentColor">&bull; Lattice Heating (Phonons)</text>
+                        <text x="352" y="142" text-anchor="start" font-size="8.5" fill="currentColor">&bull; Absorbed Specimen Current</text>
+
+                        <!-- Bottom: Transmitted / Diffracted Electrons (if thin) -->
+                        <line x1="245" y1="184" x2="245" y2="198" stroke="#2563eb" stroke-width="1.5"/>
+                        <polygon points="245,202 241,195 249,195" fill="#2563eb"/>
+                        <text x="252" y="198" text-anchor="start" font-size="8.5" font-weight="bold" fill="#2563eb">Transmitted / Diffracted e&#8315; (if thin film)</text>
+                    </svg>
+                </div>
+
+                <ol>
+                    <li><strong>Secondary Electron (SE) Emission:</strong> Low-energy electrons (\(&lt; 50\text{ eV}\)) knocked out of weakly bound valence/conduction orbitals within the top \(5\text{--}10\text{ nm}\) of the surface via inelastic collisions; used for high-resolution surface topography imaging in SEM.</li>
+                    <li><strong>Backscattered Electron (BSE) Emission:</strong> High-energy incident electrons (\(&gt; 50\text{ eV}\), up to primary beam energy) elastically scattered through large angles (\(&gt; 90^\circ\)) by atomic nuclei; yield increases strongly with atomic number (\(Z\)), providing compositional (\(Z\)-contrast) imaging.</li>
+                    <li><strong>Characteristic X-ray &amp; Bremsstrahlung Emission:</strong> Ejection of an inner-shell core electron creates a vacancy that is filled by an outer-shell electron, emitting an element-specific X-ray photon (used in EDS/EDX elemental analysis), accompanied by continuous Bremsstrahlung X-ray background produced as primary electrons decelerate in nuclear Coulomb fields.</li>
+                    <li><strong>Auger Electron Emission:</strong> A competing non-radiative relaxation process in which the energy released when an outer electron fills a core hole is transferred to a third outer-shell electron, ejecting it with element-characteristic kinetic energy from the top \(1\text{--}5\text{ nm}\) (used in Auger Electron Spectroscopy, AES).</li>
+                    <li><strong>Cathodoluminescence (CL):</strong> Emission of ultraviolet, visible, or near-infrared photons when beam-generated electron–hole pairs in semiconductors or insulators recombine radiatively across the band gap or via defect/activator levels.</li>
+                    <li><strong>Transmitted, Elastically Diffracted, and Energy-Loss Electrons (for thin specimens):</strong> Unscattered transmitted electrons (Bright-Field TEM), Bragg-diffracted electrons (SAED / Dark-Field TEM), and inelastically scattered electrons that excite plasmons or inner-shell transitions (EELS).</li>
+                    <li><strong>Absorbed Specimen Current &amp; Lattice Heating (Phonon Excitation):</strong> Electrons retained in the sample flow to ground as specimen current (used in EBIC), while the majority of dissipated beam energy converts into lattice vibrations (heat).</li>
+                </ol>
+
+                <hr>
+
+                <p><strong>(b) Basic Principle of Thermogravimetric Analysis (TGA), Usefulness, and Comparison:</strong></p>
+                <p><strong>1. Basic Principle of TGA:</strong></p>
+                <p><strong>Thermogravimetric Analysis (TGA)</strong> is a thermal analysis technique in which the <strong>mass (weight) of a sample is continuously monitored as a function of temperature or time</strong> while the specimen is subjected to a controlled temperature program (linear heating, cooling, or isothermal hold) inside a strictly controlled purge gas atmosphere (inert \(\text{N}_2/\text{Ar}\), oxidizing air/\(\text{O}_2\), or reducing gas). A high-sensitivity microbalance (thermobalance) coupled to a programmable furnace records a thermogravimetric curve (\(\text{mass}\) or \(\text{mass \%}\) vs. \(T\)), alongside its first derivative (\(\text{DTG}\), \(dm/dT\)) to pinpoint exact reaction temperatures.</p>
+
+                <p><strong>2. Usefulness and Applications of TGA:</strong></p>
+                <ul>
+                    <li><strong>Thermal Stability &amp; Decomposition Temperatures:</strong> Determines degradation onset temperatures (\(T_{\text{onset}}\)) and maximum decomposition rates of polymers, catalysts, and nanomaterials.</li>
+                    <li><strong>Quantitative Compositional Analysis:</strong> Measures moisture content, residual solvents, surface capping-ligand/surfactant grafting density on nanoparticles, filler/ash fractions in polymer nanocomposites, and carbon nanotube purity.</li>
+                    <li><strong>Stoichiometry &amp; Multi-Step Reaction Pathways:</strong> Tracks sequential dehydration, decarboxylation, and oxidation steps (e.g., thermal decomposition of \(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}\) to \(\text{CaCO}_3\) and \(\text{CaO}\)).</li>
+                    <li><strong>Solid-State Kinetics &amp; Oxidation Resistance:</strong> Evaluates oxidative stability in air/\(\text{O}_2\) and determines activation energies (\(E_a\)) of thermal decomposition via multi-heating-rate kinetic models.</li>
+                </ul>
+
+                <p><strong>3. How TGA Differs from Other Thermal Analysis Techniques:</strong></p>
+                <p>The defining distinction is that <strong>TGA detects only physical or chemical processes accompanied by a net change in mass</strong> (such as dehydration, volatilization, decomposition, or oxidation) and is completely insensitive to mass-invariant phase transitions:</p>
+
+                <table style="width:100%; border-collapse: collapse; margin: 12px 0; font-size: 0.93em;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid currentColor; text-align: left;">
+                            <th style="padding: 6px;">Technique</th>
+                            <th style="padding: 6px;">Measured Parameter</th>
+                            <th style="padding: 6px;">Key Difference from TGA</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>TGA</strong></td>
+                            <td style="padding: 6px;">Mass change (\(\Delta m\)) vs. \(T\) or \(t\)</td>
+                            <td style="padding: 6px;">Quantifies mass loss/gain; <strong>cannot detect</strong> melting (\(T_m\)), glass transition (\(T_g\)), crystallization (\(T_c\)), or solid-state polymorph changes.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>DSC</strong></td>
+                            <td style="padding: 6px;">Differential heat flow rate (\(\frac{dH}{dt}\)) vs. \(T\)</td>
+                            <td style="padding: 6px;">Measures enthalpy changes (\(\Delta H\)) and heat capacity (\(C_p\)); detects both mass-invariant phase transitions (\(T_g, T_m, T_c\)) and chemical reactions.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>DTA</strong></td>
+                            <td style="padding: 6px;">Temperature difference (\(\Delta T = T_s - T_r\)) vs. \(T\)</td>
+                            <td style="padding: 6px;">Identifies endothermic/exothermic transition temperatures relative to an inert reference without measuring sample weight.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px;"><strong>TMA / DMA</strong></td>
+                            <td style="padding: 6px;">Dimensional change (\(\Delta L\)) or viscoelastic moduli (\(E', E''\))</td>
+                            <td style="padding: 6px;">Measures mechanical expansion/shrinkage (CTE) or stiffness/damping under mechanical stress rather than mass or heat.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <hr>
+
+                <p><strong>(c) Size-Dependent Emission in \(\text{CdS}\) Quantum Dots (Blue Shift with Decreasing Size):</strong></p>
+                <p>Bulk cadmium sulfide (\(\text{CdS}\)) is a direct-band-gap II–VI semiconductor with a bulk band gap \(E_{g,\text{bulk}} \approx 2.42\text{ eV}\) (emitting green light near \(\lambda \approx 512\text{ nm}\)) and an intrinsic <strong>exciton Bohr radius</strong> of \(a_B \approx 2.8\text{--}3.0\text{ nm}\).</p>
+
+                <div style="margin: 12px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 490 205" style="max-width: 100%; height: auto;">
+                        <text x="245" y="15" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Quantum Confinement Effect in CdS Quantum Dots</text>
+
+                        <!-- 1. Bulk CdS (R >> a_B) -->
+                        <text x="85" y="34" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Bulk CdS (R &gg; a&#8320;)</text>
+                        <rect x="45" y="64" width="80" height="24" fill="rgba(37, 99, 235, 0.16)" stroke="#2563eb" stroke-width="1.3"/>
+                        <text x="85" y="79" text-anchor="middle" font-size="8.5" font-weight="bold" fill="currentColor">Conduction Band</text>
+                        <rect x="45" y="138" width="80" height="24" fill="rgba(37, 99, 235, 0.16)" stroke="#2563eb" stroke-width="1.3"/>
+                        <text x="85" y="153" text-anchor="middle" font-size="8.5" font-weight="bold" fill="currentColor">Valence Band</text>
+                        <!-- Green Emission -->
+                        <line x1="85" y1="88" x2="85" y2="134" stroke="#16a34a" stroke-width="2"/>
+                        <polygon points="85,138 81,130 89,130" fill="#16a34a"/>
+                        <text x="92" y="112" text-anchor="start" font-size="8.5" font-weight="bold" fill="#16a34a">E&#8343; = 2.42 eV</text>
+                        <text x="92" y="123" text-anchor="start" font-size="8.5" fill="#16a34a">(&lambda; &approx; 512 nm)</text>
+
+                        <!-- 2. Larger CdS QD (R ~ a_B) -->
+                        <text x="245" y="34" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Medium CdS QD (R &approx; a&#8320;)</text>
+                        <!-- Discrete CB levels -->
+                        <line x1="210" y1="46" x2="280" y2="46" stroke="#2563eb" stroke-width="1.3"/>
+                        <line x1="210" y1="56" x2="280" y2="56" stroke="#2563eb" stroke-width="1.8"/>
+                        <!-- Discrete VB levels -->
+                        <line x1="210" y1="146" x2="280" y2="146" stroke="#2563eb" stroke-width="1.8"/>
+                        <line x1="210" y1="156" x2="280" y2="156" stroke="#2563eb" stroke-width="1.3"/>
+                        <!-- Cyan Emission -->
+                        <line x1="245" y1="56" x2="245" y2="142" stroke="#0284c7" stroke-width="2"/>
+                        <polygon points="245,146 241,138 249,138" fill="#0284c7"/>
+                        <text x="252" y="98" text-anchor="start" font-size="8.5" font-weight="bold" fill="#0284c7">&uarr; E&#8343;(R)</text>
+                        <text x="252" y="109" text-anchor="start" font-size="8.5" fill="#0284c7">(&lambda; &approx; 475 nm)</text>
+
+                        <!-- 3. Smaller CdS QD (R < a_B) -->
+                        <text x="405" y="34" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Small CdS QD (R &lt; a&#8320;)</text>
+                        <!-- Wider Discrete CB levels -->
+                        <line x1="370" y1="38" x2="440" y2="38" stroke="#2563eb" stroke-width="1.3"/>
+                        <line x1="370" y1="47" x2="440" y2="47" stroke="#2563eb" stroke-width="1.8"/>
+                        <!-- Wider Discrete VB levels -->
+                        <line x1="370" y1="155" x2="440" y2="155" stroke="#2563eb" stroke-width="1.8"/>
+                        <line x1="370" y1="164" x2="440" y2="164" stroke="#2563eb" stroke-width="1.3"/>
+                        <!-- Blue-Violet Emission -->
+                        <line x1="405" y1="47" x2="405" y2="151" stroke="#4f46e5" stroke-width="2"/>
+                        <polygon points="405,155 401,147 409,147" fill="#4f46e5"/>
+                        <text x="412" y="98" text-anchor="start" font-size="8.5" font-weight="bold" fill="#4f46e5">&uarr;&uarr; E&#8343;(R)</text>
+                        <text x="412" y="109" text-anchor="start" font-size="8.5" fill="#4f46e5">(&lambda; &approx; 435 nm)</text>
+
+                        <!-- Bottom Trend Arrow -->
+                        <line x1="55" y1="184" x2="430" y2="184" stroke="#dc2626" stroke-width="1.6"/>
+                        <polygon points="435,184 427,180 427,188" fill="#dc2626"/>
+                        <text x="245" y="198" text-anchor="middle" font-size="9" font-weight="bold" fill="#dc2626">Decreasing Radius (R) &rarr; Wider Band Gap E&#8343;(R) &rarr; Shorter &lambda; (Blue Shift)</text>
+                    </svg>
+                </div>
+
+                <ul>
+                    <li><strong>Quantum Confinement Effect:</strong> When the radius \(R\) of a \(\text{CdS}\) nanoparticle is reduced to become comparable to or smaller than its exciton Bohr radius (\(R \lesssim 3\text{ nm}\)), the photoexcited electron and hole are spatially restricted within a three-dimensional nanoscale potential well (analogous to a quantum particle in a box).</li>
+                    <li><strong>Band Gap Widening (Brus Equation):</strong> Spatial confinement splits the continuous bulk energy bands into discrete, atomic-like quantized levels and adds a confinement kinetic energy that increases inversely with the square of the particle radius (\(1/R^2\)), as described by the <strong>Brus equation</strong>:
+                        \[
+                        E_g(R) \approx E_{g,\text{bulk}} + \frac{h^2}{8R^2}\left(\frac{1}{m_e^*} + \frac{1}{m_h^*}\right) - \frac{1.8e^2}{4\pi\varepsilon_0\varepsilon_r R}
+                        \]
+                        where \(m_e^*\) and \(m_h^*\) are the effective masses of the electron and hole, and \(\varepsilon_r\) is the dielectric constant of \(\text{CdS}\). Because the positive \(1/R^2\) confinement term grows much faster than the negative \(1/R\) Coulombic term as \(R\) decreases, the effective band gap \(E_g(R)\) widens significantly.</li>
+                    <li><strong>Shift to Shorter Emission Wavelength (Blue Shift):</strong> When a confined electron–hole pair recombines radiatively across this widened band gap, the emitted photon carries higher energy (\(E_{\text{em}} \approx E_g(R)\)). Since photon wavelength is inversely proportional to energy (\(\lambda_{\text{em}} = \frac{hc}{E_{\text{em}}}\)), a smaller \(\text{CdS}\) quantum dot emits at a <strong>shorter wavelength</strong>—shifting from green (\(\sim 512\text{ nm}\)) in bulk \(\text{CdS}\) to blue/violet (\(\sim 420\text{--}460\text{ nm}\)) in ultra-small \(\text{CdS}\) nanocrystals.</li>
+                </ul>
+
+                <p class="answer"><strong>Answer:</strong> (a) Electron-beam bombardment produces secondary electrons (SE), backscattered electrons (BSE), characteristic and Bremsstrahlung X-rays, Auger electrons, cathodoluminescence, transmitted/diffracted electrons (in thin samples), absorbed specimen current, and lattice heating. (b) TGA continuously measures sample mass against temperature/time in a controlled atmosphere to determine thermal stability, composition, and reaction kinetics, differing from DSC, DTA, and TMA because it detects only processes involving net mass change. (c) Reducing \(\text{CdS}\) particle size below its exciton Bohr radius (\(\sim 3\text{ nm}\)) induces 3D quantum confinement, widening the effective band gap (\(E_g(R) \propto 1/R^2\)) and increasing emitted photon energy so that \(\lambda_{\text{em}} = hc/E_{\text{em}}\) shifts to shorter wavelengths (blue shift).</p>
+            </div>
+            </details>
+        </div>
+
+        <hr>  
+    </div>
+</body>
+</html>

@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Absorption, Infrared and Raman Spectroscopy</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="15.html" rel="prev">\(\leftarrow\) SPR</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Absorption, Infrared and Raman Spectroscopy</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>ABSORPTION SPECTROSCOPY</h3>
+
+        <p>UV-Vis absorption spectroscopy probes electronic transitions from the valence band (or HOMO) to the conduction band (or LUMO) to evaluate optical properties and electronic structure:</p>
+
+        <ul>
+        <li>
+            <strong>Peak broadening:</strong> Broadening of optical absorption bands in nanomaterials and solutions arises from particle size distribution (polydispersity), variations in local chemical environments, surface defect states, and coupling between electronic and vibrational transitions.
+        </li>
+        <li>
+            <strong>Bandgap estimation — Tauc plot:</strong> The optical bandgap (\(E_g\)) of a semiconductor is determined by plotting \((\alpha h\nu)^{n}\) against photon energy (\(h\nu\)) and extrapolating the linear region of the absorption edge to the x-axis intercept (\(\alpha = 0\)):
+            \[
+            (\alpha h\nu)^{n} = A(h\nu - E_g)
+            \]
+            where \(\alpha\) is the absorption coefficient, \(A\) is a proportionality constant, and \(n = 2\) for a direct allowed transition (or \(n = \tfrac{1}{2}\) for an indirect allowed transition).
+        </li>
+        </ul>
+
+        <h3>FT-IR (FOURIER-TRANSFORM INFRARED SPECTROSCOPY)</h3>
+
+        <p>FT-IR spectroscopy measures the absorption of infrared radiation caused by quantized molecular vibrations (bond stretching and bending), providing a direct chemical fingerprint of a sample:</p>
+
+        <ul>
+        <li>
+            <strong>Identification of common characteristic functional groups:</strong> Specific chemical bonds absorb IR light at well-defined wavenumber regions (\(\text{cm}^{-1}\))—such as broad \(\text{O-H}\) stretching (\(\sim 3200\text{-}3600\text{ cm}^{-1}\)), \(\text{C-H}\) stretching (\(\sim 2850\text{-}3000\text{ cm}^{-1}\)), \(\text{C=O}\) carbonyl stretching (\(\sim 1700\text{-}1750\text{ cm}^{-1}\)), and \(\text{C-O}\) stretching (\(\sim 1000\text{-}1300\text{ cm}^{-1}\))—allowing rapid verification of molecular structure, surface functionalization, and capping ligands.
+        </li>
+        </ul>
+
+        <h3>RAMAN SPECTROSCOPY</h3>
+
+        <p>Raman spectroscopy detects inelastic scattering of monochromatic laser light by lattice phonons and molecular vibrations, making it highly sensitive to carbon bonding hybridization and structural disorder:</p>
+
+        <ul>
+        <li>
+            <strong>Characterization of graphite and graphene oxide:</strong> Carbon materials exhibit two primary signature peaks—the <strong>G band</strong> (\(\sim 1580\text{ cm}^{-1}\)), arising from in-plane \(E_{2g}\) stretching of ordered \(sp^2\)-hybridized carbon rings, and the <strong>D band</strong> (\(\sim 1350\text{ cm}^{-1}\)), a breathing mode activated by structural defects and \(sp^3\)-hybridized carbon sites (alongside the second-order <strong>2D band</strong> at \(\sim 2700\text{ cm}^{-1}\)).
+        </li>
+        <li>
+            <strong>Graphite vs. Graphene Oxide (GO):</strong> Pristine graphite displays a sharp, intense G peak and a very weak D peak (low \(I_D/I_G\) ratio). Upon oxidation to graphene oxide, oxygen-containing functional groups (hydroxyl, epoxy, carboxyl) disrupt the \(sp^2\) network into \(sp^3\) defects, broadening the G peak and strongly increasing the D peak intensity (high \(I_D/I_G\) ratio).
+        </li>
+        </ul>
+
+        <h3>ABSORPTION SPECTROSCOPY: BASICS</h3>
+
+        <p>In electronic absorption spectroscopy, a molecule or solid absorbs an incident photon when the photon energy matches the energy gap (\(\Delta E\)) between a lower-energy <strong>ground state</strong> and a higher-energy <strong>excited state</strong>, promoting an electron across that transition[cite: 38]:</p>
+
+        \[
+        \Delta E = h\nu = \frac{hc}{\lambda}
+        \]
+
+        <p>Quantitatively, the attenuation of monochromatic light passing through an absorbing medium of optical path length \(L\) and molar concentration \(C\) is governed by the <strong>Beer–Lambert Law</strong>[cite: 38]:</p>
+
+        \[
+        T = \frac{I}{I_0}, \qquad A = -\log_{10}(T) = -\log_{10}\!\left(\frac{I}{I_0}\right) = \varepsilon L C
+        \]
+
+        <ul>
+        <li>
+        <strong>Instrumental optical path:</strong> Broadband radiation from a <strong>light source</strong> passes through a <strong>monochromator</strong> to select a single wavelength; the incident light beam enters a sample <strong>cuvette</strong> of path length \(L\), and the transmitted light emerging from the sample is measured at the detector/screen.
+        </li>
+        <li>
+        <strong>Transmittance (\(T\)):</strong> Defined as the ratio of transmitted light intensity (\(I\)) leaving the sample to incident light intensity (\(I_0\)) entering the sample (\(T = I / I_0\)).
+        </li>
+        <li>
+        <strong>Absorbance (\(A\)) and molar absorptivity (\(\varepsilon\)):</strong> Absorbance scales logarithmically with transmittance (\(A = -\log T\)) and linearly with both cuvette path length (\(L\)) and analyte concentration (\(C\)), where \(\varepsilon\) is the wavelength-dependent molar absorptivity (extinction coefficient) characteristic of the absorbing species[cite: 38].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/absorption-spectroscopy-beer-lambert.png" alt="Electronic transition energy diagram and Beer-Lambert law spectrophotometer setup showing light source, monochromator, cuvette, and detector" width="500">
+        <figcaption><strong>Fig.</strong> Electronic excitation between ground and excited states (\(\Delta E = h\nu = hc/\lambda\)) and schematic representation of the Beer–Lambert law (\(A = \varepsilon L C\))[cite: 38].</figcaption>
+        </figure>
+
+        <h4>EVOLUTION OF ELECTRONIC STRUCTURE AND ABSORPTION SPECTRA: MOLECULES TO BULK</h4>
+
+        <p>As the number of atoms or monomer units increases from an isolated small molecule to a nanoscale cluster, quantum dot, and bulk crystal, orbital hybridization transforms discrete molecular orbitals into continuous energy bands, reshaping the UV–Vis absorption spectrum[cite: 39]:</p>
+
+        <ul>
+        <li>
+        <strong>Small molecule:</strong> Possesses discrete, well-separated Highest Occupied Molecular Orbital (HOMO) and Lowest Unoccupied Molecular Orbital (LUMO) energy levels, producing sharp, narrow absorption peaks corresponding to specific electronic transitions.
+        </li>
+        <li>
+        <strong>Cluster and Quantum dot (Q-size particles):</strong> Spatial confinement in nanometer-scale semiconductor particles discretizes the band edges into quantized sub-levels while widening the effective band gap relative to the bulk (\(E_{g,\text{QD}} &gt; E_{g,\text{bulk}}\)), yielding distinct, blue-shifted excitonic absorption peaks.
+        </li>
+        <li>
+        <strong>Nanocrystal:</strong> In larger nanocrystals approaching the weak-confinement regime, discrete energy levels merge closer together, broadening the excitonic peaks into a smooth shoulder near the absorption onset.
+        </li>
+        <li>
+        <strong>Bulk semiconductor:</strong> Extensive orbital overlap creates continuous <strong>valence</strong> and <strong>conduction bands</strong> separated by a fixed bulk band gap (\(E_g\)), resulting in a broad, featureless step-like absorption edge with no discrete excitonic peaks[cite: 39].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/absorption-spectrum-molecule-to-bulk.png" alt="Energy level evolution from small molecules to clusters, quantum dots, and bulk semiconductors alongside their corresponding UV-Vis absorption spectra" width="500">
+        <figcaption><strong>Fig.</strong> Transition from discrete HOMO–LUMO levels in small molecules to continuous valence and conduction bands in bulk semiconductors (left) and the resulting changes in UV–Vis absorption spectra (right).</figcaption>
+        </figure>
+
+        <h4>SIZE DEPENDENCE (QUANTUM CONFINEMENT)</h4>
+
+        <p>When the physical radius (\(R\)) of a semiconductor nanoparticle becomes comparable to or smaller than its material-specific exciton Bohr radius, charge carriers experience <strong>quantum confinement</strong>, making the optical band gap and absorption profile strongly dependent on particle size[cite: 40]:</p>
+
+        <ul>
+        <li>
+        <strong>Electronic regime comparison:</strong> Small molecules exhibit discrete energy levels (\(h\nu\) between HOMO and LUMO), nanomaterials occupy an intermediate regime with discrete quantized states near the band edges and a size-dependent \(E_g\), and bulk semiconductors possess continuous valence and conduction bands with no discrete levels.
+        </li>
+        <li>
+        <strong>Blue shift with decreasing radius (\(R = 8\text{ nm} \rightarrow 4\text{ nm} \rightarrow 2\text{ nm}\)):</strong> Reducing nanoparticle radius increases quantum confinement energy (\(\Delta E \propto 1/R^2\)), widening the effective band gap and shifting both the absorption edge and excitonic peaks toward shorter wavelengths (higher photon energy).
+        </li>
+        <li>
+        <strong>Sharpening of excitonic peaks:</strong> Smaller nanoparticles (such as \(R = 2\text{ nm}\)) display well-resolved discrete excitonic absorption peaks, whereas larger nanoparticles (\(R = 8\text{ nm}\)) exhibit a red-shifted, broader absorption plateau closer to bulk semiconductor behavior[cite: 40].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/quantum-confinement-size-dependence.png" alt="Comparison of energy bands in small molecules, nanomaterials, and bulk semiconductors and UV-Vis absorption spectra for nanoparticles of radius 2 nm, 4 nm, and 8 nm" width="500">
+        <figcaption><strong>Fig.</strong> Electronic energy-level diagrams across size regimes (top) and size-dependent UV–Vis absorption spectra for semiconductor nanoparticles with \(R = 2\text{ nm}\), \(4\text{ nm}\), and \(8\text{ nm}\) illustrating the quantum-confinement blue shift (bottom)[cite: 40].</figcaption>
+        </figure>
+
+        <h4>BAND GAP ESTIMATION FROM PHOTOLUMINESCENCE (PL) SPECTRUM</h4>
+
+        <p>In a photoluminescence (PL) measurement, photoexcited electrons relax to the bottom of the conduction band and recombine radiatively with holes at the top of the valence band. For intrinsic <strong>band-edge emission</strong>, the energy of the emitted photon at the PL peak maximum (\(\lambda_{\max}\)) approximates the semiconductor optical band gap (\(E_g \approx E_{\text{PL}}\))[cite: 41]:</p>
+
+        \[
+        E_{\text{photon}} = \frac{hc}{\lambda}\ (\text{J}), \qquad E(\text{eV}) = \frac{hc}{e\lambda}, \qquad E_g \approx E_{\text{PL}}(\text{eV}) = \frac{1240}{\lambda_{\max}\ (\text{nm})}
+        \]
+
+        <ul>
+        <li>
+        <strong>Energy–wavelength conversion:</strong> Using Planck's constant (\(h\)), the speed of light (\(c\)), and the elementary charge (\(e\)), dividing \(1240\text{ eV}\cdot\text{nm}\) by the PL emission peak wavelength \(\lambda_{\max}\) (in \(\text{nm}\)) directly gives the transition energy in electron-volts (for example, \(\lambda_{\max} = 600\text{ nm}\) corresponds to \(E_{\text{PL}} \approx 1240 / 600 \approx 2.07\text{ eV}\)).
+        </li>
+        <li>
+        <strong>Limitation in defective samples:</strong> If crystal defects, vacancies, or surface trap states lie within the forbidden gap, excited carriers can relax non-radiatively into those mid-gap levels and emit lower-energy (longer-wavelength) defect luminescence, preventing PL from accurately determining the true intrinsic band gap[cite: 41].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/band-gap-estimation-pl-spectrum.png" alt="Conduction-to-valence band emission diagram, PL intensity spectrum peaking at lambda max, and energy-wavelength conversion equations" width="500">
+        <figcaption><strong>Fig 16.</strong> Band-to-band radiative recombination schematic, photoluminescence (PL) emission spectrum centered at \(\lambda_{\max}\), and energy–wavelength formulas used to estimate \(E_g \approx E_{\text{PL}}\)[cite: 41].</figcaption>
+        </figure>
+
+        <h4>BAND GAP ESTIMATION FROM UV–VIS SPECTRUM (TAUC PLOT)</h4>
+
+        <p>To determine the optical band gap (\(E_g\)) of a semiconductor accurately from its UV–Vis absorption spectrum, the absorption edge is analyzed using the <strong>Tauc relation</strong>[cite: 42]:</p>
+
+        \[
+        (\alpha h\nu)^{\gamma} = A(h\nu - E_g)
+        \]
+
+        <ul>
+        <li>
+            <strong>\(\alpha\) (Absorption coefficient):</strong> Quantifies how strongly light is attenuated per unit path length through the sample, calculated from measured UV–Vis absorbance and sample thickness (\(t\)) via:
+            \[
+            \alpha = \frac{2.303 \times \text{Absorbance}}{\text{Thickness}}
+            \]
+        </li>
+        <li>
+            <strong>\(h\nu\) (Photon energy):</strong> The incident photon energy in electron-volts (\(\text{eV}\)), converted from wavelength via \(h\nu = hc / \lambda \approx 1240 / \lambda\,(\text{nm})\).
+        </li>
+        <li>
+            <strong>\(E_g\) (Optical band gap):</strong> The minimum energy required to excite an electron from the valence band to the conduction band.
+        </li>
+        <li>
+            <strong>\(A\) (Proportionality / band-tailing constant):</strong> An energy-independent constant related to the material's electronic transition probability (distinct from measured optical absorbance).
+        </li>
+        <li>
+            <strong>\(\gamma\) (Electronic transition exponent):</strong> Depends on the nature of the electronic transition—typically \(\gamma = 2\) for <em>direct allowed</em> transitions and \(\gamma = 1/2\) for <em>indirect allowed</em> transitions.
+        </li>
+        <li>
+            <strong>Graphical extrapolation condition:</strong> Plotting \((\alpha h\nu)^{\gamma}\) against photon energy (\(h\nu\)) yields a linear region near the fundamental absorption edge; extrapolating this linear tangent down to the energy axis where \((\alpha h\nu)^{\gamma} = 0\) gives \(h\nu = E_g\)[cite: 42].
+        </li>
+        </ul>
+
+        <h4>TAUC PLOT FOR BAND GAP CALCULATIONS</h4>
+
+        <p>In practice, converting a raw UV–Vis absorbance spectrum into a Tauc plot isolates the fundamental interband transition edge from background scattering and Urbach tail states[cite: 43]:</p>
+
+        <ul>
+        <li>
+            <strong>UV–Vis absorption spectrum:</strong> Displays strong ultraviolet absorption below \(\sim 350\text{ nm}\) (peaking near \(\lambda = 322\text{ nm}\)) followed by a sharp drop in absorbance as photon energy falls below the semiconductor band gap.
+        </li>
+        <li>
+            <strong>Tauc plot construction (\((\alpha h\nu)^2\) vs. \(h\nu\)):</strong> Assuming a direct allowed transition (\(\gamma = 2\)), \((\alpha h\nu)^2\) is plotted against photon energy \(h\nu\) (in \(\text{eV}\)).
+        </li>
+        <li>
+            <strong>Intercept determination:</strong> Extending the steep linear portion of the absorption edge to the horizontal axis where \((\alpha h\nu)^{\gamma} = 0\) yields the optical band gap at the \(x\)-intercept (\(E_g = h\nu \approx 3.6\text{–}3.72\text{ eV}\))[cite: 43].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/tauc-plot-band-gap-calculation.png" alt="UV-Vis absorbance spectrum peaking at 322 nm with an inset Tauc plot extrapolating the linear edge to Eg around 3.6 to 3.72 eV" width="500">
+        <figcaption><strong>Fig.</strong> UV–Vis absorption spectrum and corresponding direct-transition Tauc plot (\(\gamma = 2\)), where extrapolating the linear region to \((\alpha h\nu)^{\gamma} = 0\) gives \(E_g \approx 3.6\text{–}3.72\text{ eV}\) (<em>Ref: DOI:10.1007/s10904-020-01797-y</em>)[cite: 43].</figcaption>
+        </figure>
+
+        <h4>BAND GAP NARROWING IN DOPED TiO<sub>2</sub> AND OPAQUE SAMPLES (KUBELKA–MUNK)</h4>
+
+        <p>UV–Vis absorption spectra and corresponding direct Tauc plots for pristine \(\text{TiO}_2\), nitrogen-doped \(\text{TiO}_2\) (\(\text{N.TiO}_2\)), and copper/nitrogen co-doped \(\text{TiO}_2\) (\(\text{Cu/N.TiO}_2\)) demonstrate how elemental doping tunes semiconductor band structure[cite: 44]:</p>
+
+        <ul>
+        <li>
+            <strong>Red shift in absorption edge (Panel a):</strong> Pristine \(\text{TiO}_2\) absorbs primarily in the UV region (\(&lt; 400\text{ nm}\)), whereas \(\text{N.TiO}_2\) and \(\text{Cu/N.TiO}_2\) shift their absorption onset into the visible region (\(&gt; 400\text{ nm}\)), with \(\text{Cu/N.TiO}_2\) exhibiting broad visible-light harvesting across \(400\text{–}800\text{ nm}\).
+        </li>
+        <li>
+            <strong>Progressive band-gap narrowing (Panel b):</strong> Linear extrapolation of the Tauc plots (\((\alpha h\nu)^2\) vs. \(h\nu\)) reveals a systematic decrease in the apparent optical band gap from pristine \(\text{TiO}_2\) (\(\sim 3.05\text{–}3.1\text{ eV}\)) to \(\text{N.TiO}_2\) (\(\sim 2.9\text{ eV}\)) and \(\text{Cu/N.TiO}_2\) (\(\sim 2.65\text{ eV}\)) due to dopant-induced mid-gap states above the valence band.
+        </li>
+        <li>
+            <strong>Measuring opaque samples (Diffuse Reflectance &amp; Kubelka–Munk function):</strong> When analyzing opaque solids, powders, or thick coatings through which light cannot transmit, standard transmission absorbance and thickness-dependent \(\alpha\) cannot be measured. Instead, <strong>Diffuse Reflectance Spectroscopy (DRS)</strong> is used, replacing \(\alpha\) with the <strong>Kubelka–Munk remission function</strong> \(F(R)\):
+            \[
+            F(R) = \frac{(1 - R)^2}{2R}, \qquad \bigl(F(R)h\nu\bigr)^{\gamma} = A(h\nu - E_g)
+            \]
+            where \(R\) is the absolute diffuse reflectance of the opaque sample[cite: 44].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/doped-tio2-uv-vis-and-tauc-plots.png" alt="UV-Vis absorption spectra (a) and Tauc plots (b) comparing pure TiO2, N-doped TiO2, and Cu/N co-doped TiO2" width="500">
+        <figcaption><strong>Fig.</strong> (<strong>a</strong>) UV–Vis absorption spectra and (<strong>b</strong>) Tauc plots of pristine \(\text{TiO}_2\), \(\text{N.TiO}_2\), and \(\text{Cu/N.TiO}_2\), illustrating band-gap narrowing upon doping (<em>Ref: DOI:10.1007/s11356-019-05787-7</em>)[cite: 44].</figcaption>
+        </figure>
+
+        <h4>TAUC PLOT ANALYSIS OF PLASMONIC TiO<sub>2</sub>–Au NANOCOMPOSITES</h4>
+
+        <p>When plasmonic gold nanoparticles (\(\text{AuNPs}\)) are deposited onto \(\text{TiO}_2\) at varying weight loadings (\(0\%\) to \(12\%\)), the composite optical spectrum combines semiconductor band-gap absorption with metallic localized surface plasmon resonance[cite: 45]:</p>
+
+        <ul>
+        <li>
+            <strong>Emergence of visible-light LSPR band (Panel a):</strong> Pure \(\text{TiO}_2\) (\(0\%\) and commercial P25) absorbs strictly in the UV below \(400\text{ nm}\). Increasing \(\text{Au}\) loading from \(3\%\) to \(12\%\) produces a strong, broad visible absorption peak centered near \(\sim 550\text{–}650\text{ nm}\) arising from the LSPR of \(\text{Au}\) nanoparticles.
+        </li>
+        <li>
+            <strong>Indirect band-gap narrowing (Panel b):</strong> Plotting \((\alpha h\nu)^{1/2}\) vs. \(h\nu\) (indirect transition, \(\gamma = 1/2\)) and extrapolating the fundamental semiconductor absorption edge shows an apparent band-gap reduction from \(3.15\text{ eV}\) for bare \(\text{TiO}_2\) to \(2.75\text{ eV}\) for \(\text{TiO}_2\text{–Au}\) due to interfacial Schottky junction states and surface modification.
+        </li>
+        <li>
+            <strong>Distinguishing plasmonic peaks from the band edge:</strong> In the \(\text{TiO}_2\text{–Au}\) Tauc plot, the broad sub-bandgap peak around \(h\nu \approx 2.0\text{–}2.2\text{ eV}\) corresponds to the \(\text{Au}\) LSPR absorption rather than an electronic band-to-band transition; linear extrapolation must always be performed strictly along the high-energy semiconductor absorption edge[cite: 45].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/tio2-au-uv-vis-and-indirect-tauc-plot.png" alt="UV-Vis absorption spectra for TiO2 with 0% to 12% Au loading (a) and indirect Tauc plots comparing TiO2 (3.15 eV) and TiO2-Au (2.75 eV) (b)" width="500">
+        <figcaption><strong>Fig.</strong> (<strong>a</strong>) UV–Vis absorption spectra of P25 and \(\text{TiO}_2\) loaded with \(0\%\text{–}12\%\ \text{Au}\) showing the visible \(\text{Au}\) LSPR band, and (<strong>b</strong>) indirect Tauc plots (\((\alpha h\nu)^{1/2}\) vs. \(h\nu\)) comparing \(\text{TiO}_2\) (\(3.15\text{ eV}\)) and \(\text{TiO}_2\text{–Au}\) (\(2.75\text{ eV}\)) (<em>Ref: DOI:10.1039/C9RA05113A</em>)[cite: 45].</figcaption>
+        </figure>
+
+
+        <h4>COMMON IR STRETCHING FREQUENCIES</h4>
+
+        <p>Infrared stretching frequencies (\(\tilde{\nu}\)) depend on bond strength (force constant \(k\)) and atomic masses (reduced mass \(\mu\)) according to Hooke's law (\(\tilde{\nu} \propto \sqrt{k/\mu}\)). Stronger bonds and lighter atoms (such as hydrogen) vibrate at higher wavenumbers, whereas peak intensity (<strong><em>s</em></strong> = strong, <strong><em>w</em></strong> = weak) depends on the magnitude of the dipole-moment change during vibration:</p>
+
+        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%; text-align:left;">
+        <thead>
+            <tr>
+            <th>Bond</th>
+            <th>Functional Groups Containing the Bond</th>
+            <th>Absorption Range (\(\text{cm}^{-1}\))</th>
+            <th>Appearance of Peak<br>(<em>s</em> = strong, <em>w</em> = weak)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td><strong>C-O</strong></td>
+            <td>alcohols, ethers, esters</td>
+            <td>\(1040\text{-}1300\)</td>
+            <td><strong><em>s</em></strong></td>
+            </tr>
+            <tr>
+            <td><strong>C=C</strong></td>
+            <td>aromatic compounds, alkenes</td>
+            <td>\(1500\text{-}1680\)</td>
+            <td><strong><em>w</em></strong> unless conjugated</td>
+            </tr>
+            <tr>
+            <td><strong>C=O</strong></td>
+            <td>
+                amides<br>
+                ketones and aldehydes<br>
+                esters
+            </td>
+            <td>
+                \(1640\text{-}1690\)<br>
+                \(1670\text{-}1740\)<br>
+                \(1710\text{-}1750\)
+            </td>
+            <td>
+                <strong><em>s</em></strong><br>
+                <strong><em>s</em></strong><br>
+                <strong><em>s</em></strong>
+            </td>
+            </tr>
+            <tr>
+            <td><strong>C&equiv;C</strong></td>
+            <td>alkynes</td>
+            <td>\(2150\text{-}2250\)</td>
+            <td><strong><em>w</em></strong> unless conjugated</td>
+            </tr>
+            <tr>
+            <td><strong>C&equiv;N</strong></td>
+            <td>nitriles</td>
+            <td>\(2200\text{-}2250\)</td>
+            <td><strong><em>w</em></strong></td>
+            </tr>
+            <tr>
+            <td><strong>C-H</strong></td>
+            <td>
+                alkanes, \(\text{CH}_2\text{-H}\)<br>
+                alkenes/arenes, \(\text{=C-H}\)
+            </td>
+            <td>
+                \(2850\text{-}2950\)<br>
+                \(3000\text{-}3100\)
+            </td>
+            <td>
+                <strong><em>s</em></strong><br>
+                <strong><em>w</em></strong>
+            </td>
+            </tr>
+            <tr>
+            <td><strong>N-H</strong></td>
+            <td>amines, amides</td>
+            <td>\(3300\text{-}3500\)</td>
+            <td><strong><em>w</em></strong></td>
+            </tr>
+            <tr>
+            <td><strong>O-H</strong></td>
+            <td>
+                carboxylic acids, \(\text{RCO}_2\text{-H}\)<br>
+                H-bonded alcohol, \(\text{RO-H}\)<br>
+                free alcohol, \(\text{RO-H}\)
+            </td>
+            <td>
+                \(2500\text{-}3000\)<br>
+                \(3200\text{-}3600\)<br>
+                \(3580\text{-}3650\)
+            </td>
+            <td>
+                <strong><em>s</em></strong> and very broad<br>
+                <strong><em>s</em></strong><br>
+                <strong><em>s</em></strong> and sharp
+            </td>
+            </tr>
+        </tbody>
+        </table>
+
+        <ul>
+        <li>
+            <strong>Bond order trend (\(\text{C-O} &lt; \text{C=C} &lt; \text{C&equiv;C}\)):</strong> Increasing bond multiplicity increases bond stiffness (\(k\)), shifting stretching absorptions from \(\sim 1040\text{-}1300\text{ cm}^{-1}\) (single) to \(\sim 1500\text{-}1680\text{ cm}^{-1}\) (double) and \(\sim 2150\text{-}2250\text{ cm}^{-1}\) (triple).
+        </li>
+        <li>
+            <strong>High-frequency \(\text{X-H}\) region (\(2500\text{-}3650\text{ cm}^{-1}\)):</strong> Bonds to hydrogen (\(\text{C-H}\), \(\text{N-H}\), \(\text{O-H}\)) appear at the highest wavenumbers because hydrogen's low atomic mass produces a very small reduced mass (\(\mu\)).
+        </li>
+        <li>
+            <strong>Effect of hydrogen bonding on \(\text{O-H}\) bands:</strong> Intermolecular hydrogen bonding weakens the \(\text{O-H}\) covalent bond and creates a distribution of bond strengths, shifting the sharp free-alcohol peak (\(3580\text{-}3650\text{ cm}^{-1}\)) down to a broad band in H-bonded alcohols (\(3200\text{-}3600\text{ cm}^{-1}\)) and a very broad band in carboxylic acids (\(2500\text{-}3000\text{ cm}^{-1}\)).
+        </li>
+        </ul>
+
+        <h4>METAL-OXYGEN VIBRATIONS (FT-IR)</h4>
+
+        <p>In metal oxide nanoparticles and ceramics, FT-IR spectra distinguish between the bulk crystal framework, surface-terminated hydroxyls, and physisorbed water across the low-wavenumber lattice region and high-wavenumber \(\text{O-H}\) stretching region:</p>
+
+        <ul>
+        <li>
+            <strong>M-O-M (Lattice / bulk network):</strong> Absorbs in the low-wavenumber fingerprint region at \(400\text{-}800\text{ cm}^{-1}\), arising from metal-oxygen stretching and collective crystal lattice vibrations (shifted to lower wavenumbers than organic bonds due to the larger atomic mass of metal cations).
+        </li>
+        <li>
+            <strong>M-O-H (Surface hydroxyls):</strong> Chemisorbed hydroxyl groups terminating the metal oxide surface exhibit \(\text{O-H}\) stretching bands between \(3200\text{-}3750\text{ cm}^{-1}\) (sharp at the upper end for isolated hydroxyls, broader when hydrogen-bonded), while their corresponding \(\text{M-O}\) stretching modes overlap with the bulk lattice region at \(400\text{-}800\text{ cm}^{-1}\).
+        </li>
+        <li>
+            <strong>H-O-H (Adsorbed moisture):</strong> Physisorbed water molecules produce a broad \(\text{O-H}\) stretching band at \(3200\text{-}3600\text{ cm}^{-1}\) together with a diagnostic \(\text{H-O-H}\) bending (scissoring) peak near \(\sim 1630\text{ cm}^{-1}\), which distinguishes molecular water from surface \(\text{M-O-H}\) groups.
+        </li>
+        </ul>
+
+        <p><em>Effect of Coordination Geometry:</em> The exact \(\text{M-O}\) stretching frequency varies with local metal coordination—such as tetrahedral (\(\text{AlO}_4\)) versus octahedral (\(\text{AlO}_6\)) environments—because shorter, stiffer metal-oxygen bonds in lower-coordination tetrahedral sites vibrate at higher wavenumbers than longer bonds in octahedral sites.</p>
+
+        <h4>FT-IR OF Fe<sub>3</sub>O<sub>4</sub>: Fe-O STRETCHING</h4>
+
+        <p>FT-IR spectra of as-prepared and washed magnetite (\(\text{Fe}_3\text{O}_4\)) nanoparticles confirm the spinel iron-oxide crystal framework along with surface-adsorbed water:</p>
+
+        <ul>
+        <li>
+            <strong>\(\text{Fe-O}\) stretching vibration (\(587\text{-}671\text{ cm}^{-1}\)):</strong> Intense low-wavenumber absorption bands at \(587\text{ cm}^{-1}\) and \(627\text{-}631\text{ cm}^{-1}\) (with a shoulder near \(671\text{ cm}^{-1}\)) correspond to intrinsic metal-oxygen stretching vibrations of \(\text{Fe}^{3+}\) and \(\text{Fe}^{2+}\) ions in tetrahedral and octahedral spinel lattice sites.
+        </li>
+        <li>
+            <strong>\(\text{O-H}\) bending vibration (\(1624\text{ cm}^{-1}\)):</strong> A weak band at \(1624\text{ cm}^{-1}\) arises from the \(\text{H-O-H}\) scissoring/bending mode of physisorbed moisture.
+        </li>
+        <li>
+            <strong>\(\text{O-H}\) stretching vibration (\(3405\text{-}3425\text{ cm}^{-1}\)):</strong> A broad absorption band centered near \(3405\text{ cm}^{-1}\) (shifting slightly to \(3425\text{ cm}^{-1}\) after washing) indicates hydrogen-bonded surface hydroxyl groups (\(\text{Fe-OH}\)) and adsorbed water[cite: 32].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/ftir-fe3o4.png" alt="FT-IR spectra of Fe3O4 and washed Fe3O4 showing Fe-O stretching and O-H bands" width="420">
+        <figcaption><strong>Fig.</strong> FT-IR spectra of \(\text{Fe}_3\text{O}_4\) and washed \(\text{Fe}_3\text{O}_4\) nanoparticles highlighting the characteristic \(\text{Fe-O}\) stretching region (<em>Ref: doi:10.1007/s00396-025-05477-6</em>).</figcaption>
+        </figure>
+
+        <h4>FT-IR OF ZnO: Zn-O STRETCHING</h4>
+
+        <p>The FT-IR spectrum of zinc oxide (\(\text{ZnO}\)) nanoparticles identifies both the inorganic metal-oxide lattice and residual organic capping/stabilizing ligands used during synthesis:</p>
+
+        <ul>
+        <li>
+            <strong>\(\text{Zn-O}\) stretching (\(436\text{ cm}^{-1}\)):</strong> The sharp absorption peak in the far/mid-IR boundary at \(436\text{ cm}^{-1}\) is the signature stretching vibration of the \(\text{Zn-O}\) bond in the wurtzite crystal lattice.
+        </li>
+        <li>
+            <strong>\(\text{C-O}\) and \(\text{C=O}\) bands (\(\sim 1380\text{-}1650\text{ cm}^{-1}\)):</strong> Strong absorptions from \(\text{C-O}\) stretching (near \(\sim 1380\text{ cm}^{-1}\)) and \(\text{C=O}\) stretching (overlapping near \(\sim 1630\text{ cm}^{-1}\)) originate from the <em>organic stabilizer</em> coating the nanoparticle surface.
+        </li>
+        <li>
+            <strong>\(\text{O-H}\) bending and stretching (\(\sim 1630\text{ cm}^{-1}\) and \(3466\text{ cm}^{-1}\)):</strong> The peak near \(1630\text{ cm}^{-1}\) and the broad band at \(3466\text{ cm}^{-1}\) correspond to bending and stretching vibrations of surface-bound hydroxyl groups and adsorbed moisture[cite: 33].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/ftir-zno-stabilizer.png" alt="FT-IR spectrum of ZnO nanoparticles showing Zn-O stretching and organic stabilizer bands" width="420">
+        <figcaption><strong>Fig.</strong> FT-IR spectrum of \(\text{ZnO}\) nanoparticles showing \(\text{Zn-O}\) lattice stretching alongside \(\text{C-O}\) and \(\text{C=O}\) bands from the organic stabilizer (<em>Ref: DOI:10.15761/FNN.1000105</em>).</figcaption>
+        </figure>
+
+        <h4>FT-IR OF DOPED ZnO: EFFECT OF Mg DOPING ON Zn-O STRETCHING</h4>
+
+        <p>Comparing pure \(\text{ZnO}\) with magnesium-doped \(\text{ZnO}\) (\(\text{Mg-ZnO}\)) demonstrates how substitutional cation doping alters metal-oxygen lattice vibrations:</p>
+
+        <ul>
+        <li>
+            <strong>Shift in \(\text{Zn-O}\) stretching frequency:</strong> Pure \(\text{ZnO}\) exhibits a strong \(\text{Zn-O}\) stretching band at \(439.77\text{ cm}^{-1}\), which shifts to \(466.77\text{ cm}^{-1}\) for \(5\%\ \text{Mg-ZnO}\) and \(451.34\text{ cm}^{-1}\) for \(10\%\ \text{Mg-ZnO}\).
+        </li>
+        <li>
+            <strong>Lattice substitution effect:</strong> Incorporating \(\text{Mg}^{2+}\) ions into \(\text{Zn}^{2+}\) lattice sites changes the local bond length, reduced mass, and bond force constant, confirming successful doping within the host crystal structure[cite: 34].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/ftir-mg-doped-zno.png" alt="FT-IR spectra comparing pure ZnO, 5% Mg-ZnO, and 10% Mg-ZnO" width="420">
+        <figcaption><strong>Fig.</strong> FT-IR spectra of (a) pure \(\text{ZnO}\), (b) \(5\%\ \text{Mg-ZnO}\), and (c) \(10\%\ \text{Mg-ZnO}\) showing peak shifts in the \(\text{Zn-O}\) stretching band (<em>Ref: doi:10.1088/1742-6596/1317/1/012051</em>).</figcaption>
+        </figure>
+
+        <h4>FT-IR OF TiO<sub>2</sub>: Ti-O STRETCHING</h4>
+
+        <p>The FT-IR spectrum of titanium dioxide (\(\text{TiO}_2\)) nanoparticles exhibits three primary diagnostic regions:</p>
+
+        <ul>
+        <li>
+            <strong>\(\text{Ti-O}\) stretching (\(483\text{ cm}^{-1}\)):</strong> A broad, intense absorption band centered around \(483\text{ cm}^{-1}\) corresponds to \(\text{Ti-O}\) stretching and \(\text{Ti-O-Ti}\) bridging lattice vibrations.
+        </li>
+        <li>
+            <strong>\(\text{Ti-OH}\) bending (\(1623.50\text{ cm}^{-1}\)):</strong> A well-defined peak at \(1623.50\text{ cm}^{-1}\) is attributed to the bending vibration of coordinated water and surface \(\text{Ti-OH}\) groups.
+        </li>
+        <li>
+            <strong>Surface \(-\text{OH}\) stretching (\(3404.82\text{ cm}^{-1}\)):</strong> A broad band at \(3404.82\text{ cm}^{-1}\) reflects stretching vibrations of hydrogen-bonded hydroxyl groups on the \(\text{TiO}_2\) surface[cite: 35].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/ftir-tio2.png" alt="FT-IR spectrum of TiO2 nanoparticles showing Ti-O stretching at 483 cm-1" width="420">
+        <figcaption><strong>Fig.</strong> FT-IR spectrum of \(\text{TiO}_2\) nanoparticles showing \(\text{Ti-O}\) lattice stretching (\(483\text{ cm}^{-1}\)) and surface hydroxyl bands (<em>Ref: DOI:10.15761/FNN.1000105</em>).</figcaption>
+        </figure>
+
+        <h4>FT-IR OF Al(OH)<sub>3</sub> AND CORE-SHELL Fe<sub>3</sub>O<sub>4</sub>@Al(OH)<sub>3</sub></h4>
+
+        <p>Sequential FT-IR spectra track the surface modification of magnetic \(\text{Fe}_3\text{O}_4\) cores from a poly(acrylic acid) (\(\text{PAA}\)) intermediate to an inorganic \(\text{Al(OH)}_3\) shell:</p>
+
+        <ul>
+        <li>
+            <strong>\(\text{Fe}_3\text{O}_4@\text{PAA}\) intermediate:</strong> Displays organic \(\text{C-H}\) stretching (\(\sim 2900\text{ cm}^{-1}\) and \(\sim 1400\text{ cm}^{-1}\)) and \(\text{C=O}\) carbonyl stretching (\(\sim 1700\text{ cm}^{-1}\)) from the polymer coating alongside the \(\text{Fe-O}\) core band near \(\sim 550\text{ cm}^{-1}\).
+        </li>
+        <li>
+            <strong>\(\text{Fe}_3\text{O}_4@\text{Al(OH)}_3\) core-shell structure:</strong> Disappearance of the organic \(\text{C=O}\) and \(\text{C-H}\) peaks together with the emergence of a strong \(\text{Al-O}\) stretching band (\(\sim 1050\text{-}1100\text{ cm}^{-1}\)), \(\text{Al-O-H}\) bending (\(\sim 1550\text{-}1630\text{ cm}^{-1}\)), broad \(\text{O-H}\) stretching (\(\sim 3400\text{ cm}^{-1}\)), and preserved \(\text{Fe-O}\) stretching (\(\sim 550\text{ cm}^{-1}\)) confirms formation of the \(\text{Al(OH)}_3\) shell[cite: 36].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/ftir-aloh3-core-shell.png" alt="FT-IR spectra of Al(OH)3, Fe3O4@PAA, and Fe3O4@Al(OH)3" width="420">
+        <figcaption><strong>Fig.</strong> Comparative FT-IR spectra of pure \(\text{Al(OH)}_3\), \(\text{Fe}_3\text{O}_4@\text{PAA}\), and \(\text{Fe}_3\text{O}_4@\text{Al(OH)}_3\) confirming shell deposition (<em>Ref: doi:10.3390/nano9111626</em>).</figcaption>
+        </figure>
+
+        <h4>FT-IR OF GOLD NANOPARTICLES (AuNPs)</h4>
+
+        <p>Unlike metal oxides, pure metallic gold nanoparticles have no permanent dipole moment and exhibit no IR-active metal-metal stretching bands in the mid-IR region. Consequently, FT-IR of AuNPs detects <strong>only the organic capping agent</strong> (such as trisodium citrate) bound to the nanoparticle surface:</p>
+
+        <ul>
+        <li>
+            <strong>Asymmetric carboxylate stretching, \(\nu_{\text{as}}(\text{COO}^-)\):</strong> Shifts from \(1580\text{ cm}^{-1}\) in free trisodium citrate to \(1571\text{ cm}^{-1}\) in citrate-capped AuNPs.
+        </li>
+        <li>
+            <strong>Symmetric carboxylate stretching, \(\nu_{\text{s}}(\text{COO}^-)\):</strong> Shifts slightly from \(1387\text{ cm}^{-1}\) to \(1390\text{ cm}^{-1}\) upon adsorption onto the gold surface.
+        </li>
+        <li>
+            <strong>\(\text{O-H}\) stretching (\(3000\text{-}3600\text{ cm}^{-1}\)):</strong> Broadens and shifts from \(3446\text{ cm}^{-1}\) to \(3344\text{ cm}^{-1}\) due to hydrogen bonding among surface-coordinated citrate ligands and hydration water, verifying successful surface passivation[cite: 37].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/ftir-aunp-citrate.png" alt="FT-IR spectra comparing trisodium citrate and citrate-capped gold nanoparticles" width="450">
+        <figcaption><strong>Fig.</strong> FT-IR spectra of free trisodium citrate and citrate-capped AuNPs showing characteristic \(\text{COO}^-\) and \(\text{O-H}\) bands of the surface capping layer (<em>Ref: doi:10.3390/polym16060829</em>).</figcaption>
+        </figure>
+
+        <h3>RAMAN SPECTROSCOPY: BASICS</h3>
+
+        <p>Raman spectroscopy probes molecular vibrations and lattice phonons through <strong>light-matter interaction</strong>. When monochromatic laser light strikes a sample, incident photons polarize the molecule's electron cloud and excite it to a short-lived <strong>virtual energy state</strong>, from which photons are immediately re-emitted via either elastic or inelastic scattering[cite: 38].</p>
+
+        <ul>
+        <li>
+            <strong>Rayleigh Scattering (Elastic scattering — No energy exchange):</strong> The vast majority of photons scatter elastically, returning the molecule to its original ground vibrational state. Because no net vibrational energy is exchanged, the scattered photons have the exact same frequency and energy as the incident laser (\(\Delta\nu = 0\)), producing the dominant central peak.
+        </li>
+        <li>
+            <strong>Stokes Raman Scattering (Inelastic scattering — Energy exchange):</strong> A small fraction of photons transfer a quantum of vibrational energy to ground-state molecules, promoting them to an excited vibrational level. Consequently, the scattered photons lose energy and emerge at a lower frequency (longer wavelength), appearing at positive Raman shifts (\(+\Delta\nu\)).
+        </li>
+        <li>
+            <strong>Anti-Stokes Raman Scattering (Inelastic scattering — Energy exchange):</strong> Photons interact with molecules that are already in a thermally populated excited vibrational state, absorbing that vibrational energy as the molecules relax to the ground state. The scattered photons gain energy and emerge at a higher frequency (shorter wavelength) at negative Raman shifts (\(-\Delta\nu\)). At room temperature, fewer molecules occupy excited vibrational levels (governed by the Boltzmann distribution), making Anti-Stokes peaks significantly weaker than Stokes peaks[cite: 38].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/raman-scattering-basics.png" alt="Schematic of Rayleigh, Stokes, and Anti-Stokes light scattering, Raman shift spectrum, and virtual energy state diagram" width="500">
+        <figcaption><strong>Fig.</strong> Light-matter interaction schematic, Raman shift intensity spectrum (\(-\Delta\nu\), \(0\), \(+\Delta\nu\)), and energy-level diagram comparing elastic (Rayleigh) and inelastic (Stokes and Anti-Stokes) scattering[cite: 38].</figcaption>
+        </figure>
+
+        <h4>FT-IR VS RAMAN SPECTROSCOPY</h4>
+
+        <p>Although both FT-IR and Raman spectroscopy probe molecular and lattice vibrational modes, they rely on fundamentally different light-matter interactions and selection rules, making them <strong>complementary characterization techniques</strong>:</p>
+
+        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%; text-align:left;">
+        <thead>
+            <tr>
+            <th>Parameter</th>
+            <th>FTIR Spectroscopy</th>
+            <th>Raman Spectroscopy</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td><strong>Principle</strong></td>
+            <td>Absorption of IR radiation</td>
+            <td>Inelastic scattering of light</td>
+            </tr>
+            <tr>
+            <td><strong>Interaction</strong></td>
+            <td>IR radiation interacts with molecular vibrations</td>
+            <td>Laser light interacts with molecular vibrations</td>
+            </tr>
+            <tr>
+            <td><strong>Selection rule</strong></td>
+            <td>Change in dipole moment</td>
+            <td>Change in polarizability</td>
+            </tr>
+            <tr>
+            <td><strong>Active vibrations</strong></td>
+            <td>Polar bonds/vibrations are generally strong</td>
+            <td>Symmetric vibrations are often strong</td>
+            </tr>
+            <tr>
+            <td><strong>Water interference</strong></td>
+            <td>Water absorption can interfere significantly</td>
+            <td>Water generally gives weak Raman signals</td>
+            </tr>
+            <tr>
+            <td><strong>Source</strong></td>
+            <td>Broadband IR source</td>
+            <td>Monochromatic laser</td>
+            </tr>
+            <tr>
+            <td><strong>Detector</strong></td>
+            <td>IR detector</td>
+            <td>CCD or other light detector</td>
+            </tr>
+            <tr>
+            <td><strong>Applications</strong></td>
+            <td>Functional group identification, chemical bonding</td>
+            <td>Molecular structure, crystallinity, carbon materials</td>
+            </tr>
+        </tbody>
+        </table>
+
+        <ul>
+        <li>
+            <strong>Complementary Selection Rules (Dipole Moment vs. Polarizability):</strong> Asymmetric vibrations of polar bonds (such as \(\text{O-H}\), \(\text{N-H}\), and \(\text{C=O}\)) produce large changes in net dipole moment and yield strong FT-IR peaks. Conversely, symmetric stretching of homonuclear or non-polar bonds (such as \(\text{C=C}\), \(\text{C-C}\), and \(\text{S-S}\)) strongly deforms the electron cloud (changing polarizability) and produces intense Raman bands.
+        </li>
+        <li>
+            <strong>Aqueous Sample Compatibility:</strong> Because water possesses a large permanent dipole moment, it strongly absorbs mid-IR radiation and obscures analyte bands in FT-IR. Water has very low polarizability change during vibration, making it a weak Raman scatterer and allowing Raman spectroscopy to measure aqueous solutions and biological specimens directly.
+        </li>
+        <li>
+            <strong>Instrumentation &amp; Materials Focus:</strong> FT-IR uses a broadband polychromatic IR emitter (e.g., Globar) and an IR detector to identify surface functional groups and capping agents, whereas Raman uses a monochromatic UV/Vis/NIR laser and a sensitive CCD detector to resolve crystal symmetry, phase transitions, and \(sp^2/sp^3\) carbon structures.
+        </li>
+        </ul>
+
+        <h4>STRUCTURAL COMPARISON OF GRAPHITIC CARBON MATERIALS</h4>
+
+        <p>Graphitic carbon nanomaterials share a hexagonal carbon framework but differ dramatically in interlayer stacking, hybridization (\(sp^2\) vs. \(sp^3\)), and oxygen functionalization:</p>
+
+        <ul>
+        <li>
+            <strong>Graphite:</strong> A three-dimensional layered bulk crystal composed of stacked planar \(sp^2\)-hybridized carbon sheets held together by weak van der Waals forces.
+        </li>
+        <li>
+            <strong>Graphene:</strong> A single, isolated two-dimensional monolayer of \(sp^2\)-bonded carbon atoms arranged in an uninterrupted honeycomb lattice with delocalized \(\pi\) electrons.
+        </li>
+        <li>
+            <strong>Graphene oxide (GO):</strong> An oxidized graphene derivative heavily decorated with oxygen-containing functional groups—hydroxyl (\(-\text{OH}\)) and epoxy (\(-\text{O}-\)) groups on the basal plane, and carboxyl (\(-\text{COOH}\)) and carbonyl (\(\text{C=O}\)) groups along the sheet edges—which convert \(sp^2\) carbons into \(sp^3\)-hybridized defect sites.
+        </li>
+        <li>
+            <strong>Reduced graphene oxide (rGO):</strong> Produced by chemically or thermally removing most oxygen functional groups from GO to partially restore the conjugated \(sp^2\) carbon network, though residual oxygen groups (\(-\text{OH}\), \(-\text{O}-\), \(-\text{COOH}\)) and structural vacancies remain.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/graphite-graphene-go-rgo-structures.png" alt="Chemical structures of graphite, graphene, graphene oxide, and reduced graphene oxide" width="500">
+        <figcaption><strong>Fig.</strong> Structural comparison of graphite, single-layer graphene, graphene oxide (GO), and reduced graphene oxide (rGO).</figcaption>
+        </figure>
+
+        <h4>VIBRATIONAL MODES IN GRAPHENE: D BAND AND G BAND</h4>
+
+        <p>Graphene is a two-dimensional sheet of \(sp^2\)-hybridized carbon atoms arranged in a hexagonal (honeycomb) lattice with strong in-plane \(\text{C-C}\) covalent bonds (\(\sigma + \pi\)). Two primary lattice vibrational modes govern its Raman signature:</p>
+
+        <ul>
+        <li>
+            <strong>D band (\(\sim 1350\text{ cm}^{-1}\) — \(A_{1g}\) mode):</strong> Associated with structural defects and out-of-plane / lattice symmetry breaking, involving symmetric radial breathing of the six-membered carbon ring. In a defect-free crystal, this mode is forbidden by momentum conservation and becomes Raman-active only near edges, vacancies, or \(sp^3\) functional groups.
+        </li>
+        <li>
+            <strong>G band (\(\sim 1580\text{ cm}^{-1}\) — \(E_{2g}\) mode):</strong> An in-plane, graphite-like stretching vibration of adjacent \(sp^2\)-bonded carbon atom pairs within the hexagonal rings, characteristic of all ordered graphitic carbon networks.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/graphene-d-and-g-band-vibrations.png" alt="Honeycomb lattice of graphene and atomic displacement diagrams for the D band (A1g) and G band (E2g)" width="480">
+        <figcaption><strong>Fig.</strong> Hexagonal \(sp^2\) carbon lattice of graphene and atomic vibration vectors for the defect-activated D band (\(A_{1g}\), \(\sim 1350\text{ cm}^{-1}\)) and in-plane G band (\(E_{2g}\), \(\sim 1580\text{ cm}^{-1}\)).</figcaption>
+        </figure>
+
+        <h4>RAMAN SPECTRUM OF GRAPHENE</h4>
+
+        <p>The Raman spectrum of graphene exhibits three principal bands—<strong>D</strong>, <strong>G</strong>, and <strong>2D</strong>—that serve as a non-destructive fingerprint of crystallinity, defect density, and layer number:</p>
+
+        <ul>
+        <li>
+            <strong>D band (\(\sim 1350\text{ cm}^{-1}\)):</strong> A <em>defect-activated, one-phonon process</em> in which an excited electron scatters inelastically by emitting one phonon and elastically off a lattice defect to conserve momentum. The intensity ratio \(I_D / I_G\) quantifies defect density (very low in pristine graphene, high in graphene oxide).
+        </li>
+        <li>
+            <strong>G band (\(\sim 1580\text{ cm}^{-1}\)):</strong> A first-order, <em>in-plane \(sp^2\) carbon stretching</em> vibration (\(E_{2g}\) phonon mode) reflecting the intact graphitic \(sp^2\) lattice.
+        </li>
+        <li>
+            <strong>2D band (\(\sim 2700\text{ cm}^{-1}\)):</strong> A <em>second-order, two-phonon process</em> (the overtone of the D-band phonon). Because two phonons with equal and opposite momenta satisfy momentum conservation intrinsically, <em>no defect is required</em>—making the 2D band sharp and intense even in pristine, defect-free monolayer graphene (where \(I_{2D} &gt; I_G\)).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/raman-spectrum-of-graphene.png" alt="Raman spectrum of graphene showing D, G, and 2D bands" width="500">
+        <figcaption><strong>Fig.</strong> Typical Raman spectrum of graphene showing the defect-activated D band (\(\sim 1350\text{ cm}^{-1}\)), in-plane G band (\(\sim 1580\text{ cm}^{-1}\)), and two-phonon 2D band (\(\sim 2700\text{ cm}^{-1}\)).</figcaption>
+        </figure>
+
+        <h4>ESTIMATION OF THE DEGREE OF DISORDER</h4>
+
+        <p>In Raman spectroscopy of graphitic carbon nanomaterials, the relative intensity ratio of the defect-activated <strong>D band</strong> to the graphitic <strong>G band</strong> (\(I_D / I_G\)) is used as a quantitative measure of structural disorder and defect density:</p>
+
+        \[
+        \frac{I_D}{I_G} = \frac{\text{Intensity of D band}}{\text{Intensity of G band}}
+        \]
+
+        <ul>
+        <li>
+            <strong>Lower \(I_D / I_G\):</strong> Indicates fewer lattice defects and higher crystalline \(sp^2\) structural order (characteristic of pristine graphene or well-ordered graphite).
+        </li>
+        <li>
+            <strong>Higher \(I_D / I_G\):</strong> Indicates greater structural disorder and a higher concentration of lattice defects, \(sp^3\)-hybridized carbon sites, edges, or vacancies.
+        </li>
+        </ul>
+
+        <p><strong>Peak Changes from Graphene to Graphene Oxide (GO):</strong></p>
+
+        <ul>
+        <li>
+            <strong>D band (\(\sim 1350\text{ cm}^{-1}\)):</strong> Increases markedly in intensity due to extensive \(sp^3\) defect formation and symmetry breaking caused by covalently attached oxygen functional groups (hydroxyl, epoxy, and carboxyl groups).
+        </li>
+        <li>
+            <strong>G band (\(\sim 1580\text{ cm}^{-1}\)):</strong> Broadens significantly because oxidation introduces local lattice strain and fragments the continuous \(sp^2\) carbon sheet into smaller \(sp^2\) domains.
+        </li>
+        <li>
+            <strong>2D band (\(\sim 2700\text{ cm}^{-1}\)):</strong> Decreases sharply in intensity and broadens into a weak feature due to the loss of long-range \(sp^2\) crystalline order.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/raman-graphene-vs-go-disorder.png" alt="Comparison of Raman spectra between pristine graphene and graphene oxide showing changes in D, G, and 2D bands" width="500">
+        <figcaption><strong>Fig.</strong> Comparative Raman spectra of pristine graphene and graphene oxide (GO), illustrating the rise in \(I_D / I_G\), G-band broadening, and 2D-band suppression upon oxidation.</figcaption>
+        </figure>
+
+        <h4>EFFECT OF NUMBER OF LAYERS IN GRAPHENE</h4>
+
+        <p>Raman spectroscopy (shown here with \(532\text{ nm}\) laser excitation) determines the thickness of graphene flakes—from a single atomic sheet to multilayer graphene and bulk graphite—by tracking the relative intensity ratio (\(I_G / I_{2D}\)) and peak profile of the <strong>G band</strong> and <strong>2D band</strong>:</p>
+
+        <ul>
+        <li>
+            <strong>Intensity Ratio (\(I_G / I_{2D}\)):</strong> Provides a direct indicator of layer count:
+            <ul>
+            <li>
+                <em>Low \(I_G / I_{2D}\) (Fewer layers / Monolayer):</em> In single-layer graphene, the two-phonon 2D band is significantly taller than the G band (\(I_{2D} &gt; I_G\)).
+            </li>
+            <li>
+                <em>High \(I_G / I_{2D}\) (More layers / Multilayer &amp; Graphite):</em> As additional layers stack together, the G-band intensity grows proportionally with the number of \(sp^2\) carbon planes while the 2D band diminishes in relative height, inverting the ratio (\(I_G &gt; I_{2D}\)).
+            </li>
+            </ul>
+        </li>
+        <li>
+            <strong>2D Band Shape and Shift (\(\sim 2700\text{ cm}^{-1}\)):</strong> Monolayer graphene displays a single, sharp, symmetric 2D peak. Increasing the thickness from \(2\) to \(5\) layers and into bulk graphite introduces interlayer electronic coupling that splits the electronic band structure, causing the 2D peak to broaden, develop an asymmetric shoulder, and shift slightly toward higher wavenumbers.
+        </li>
+        <li>
+            <strong>G Band Evolution (\(\sim 1580\text{ cm}^{-1}\)):</strong> The in-plane \(E_{2g}\) stretching peak intensifies steadily from \(1\) layer up to bulk graphite as more \(sp^2\)-bonded carbon atoms contribute to the Raman scattering volume.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/raman-graphene-layer-effect.png" alt="Stacked Raman spectra from 1-layer graphene to 5 layers and bulk graphite at 532 nm excitation" width="480">
+        <figcaption><strong>Fig.</strong> Evolution of the G and 2D Raman bands (\(532\text{ nm}\) excitation) from monolayer graphene (\(1\text{ layer}\)) through multilayer graphene (\(2\text{–}5\text{ layers}\)) to bulk graphite, illustrating the increase in \(I_G / I_{2D}\) and 2D-band broadening (<em>Ref: DOI:10.1186/1556-276X-8-335</em>).</figcaption>
+        </figure>
+
+        <hr>
+    </div>
+</body>

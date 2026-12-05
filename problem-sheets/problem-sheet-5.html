@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Problem Sheet 1</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn home" href="../index.html">Contents</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Problem Sheet 1</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <div class="problem">
+            <p class="problem-tag">Problem 1</p>
+            <p>What are main peak positions of single layer graphene in a Raman spectrum? Graphite was mechanically exfoliated to prepare graphene sheets of varying thickness. In the below figure, Raman spectra of graphite, monolayer-, bilayer-, and trilayer-graphene samples are given without labels. Based on the presence of G and 2D bands and their intensity, match the sample to Raman spectrum. Justify your answer with an explanation. <strong>(10 Marks)</strong></p>
+
+            <figure style="text-align:center;">
+                <img src="../img/raman-graphene-layers.png" alt="Unlabelled Raman spectra (a), (b), (c), and (d) from 1200 to 2800 cm^-1 showing G and 2D bands for graphite, monolayer, bilayer, and trilayer graphene" width="420">
+                <figcaption><strong>Fig 1</strong> Raman spectra of samples (a), (b), (c), and (d).</figcaption>
+            </figure>
+
+            <table style="width:100%; max-width:560px; border-collapse: collapse; margin: 12px auto; font-size: 0.94em; text-align: center;">
+                <thead>
+                    <tr style="border-bottom: 2px solid currentColor;">
+                        <th style="padding: 6px; border: 1px solid rgba(128,128,128,0.4);">Sample</th>
+                        <th style="padding: 6px; border: 1px solid rgba(128,128,128,0.4);">\(I_G\) (a.u.)</th>
+                        <th style="padding: 6px; border: 1px solid rgba(128,128,128,0.4);">G Peak Position (\(\text{cm}^{-1}\))</th>
+                        <th style="padding: 6px; border: 1px solid rgba(128,128,128,0.4);">\(I_{2D}\) (a.u.)</th>
+                        <th style="padding: 6px; border: 1px solid rgba(128,128,128,0.4);">2D Peak Position (\(\text{cm}^{-1}\))</th>
+                        <th style="padding: 6px; border: 1px solid rgba(128,128,128,0.4);">\(I_G / I_{2D}\)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);"><strong>(a)</strong></td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(7830\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(1584\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(3471\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(2673\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(2.25\)</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);"><strong>(b)</strong></td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(7604\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(1584\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(5675\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(2678\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(1.34\)</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);"><strong>(c)</strong></td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(4599\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(1584\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(6609\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(2688\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(0.69\)</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);"><strong>(d)</strong></td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(3322\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(1581\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(8125\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(2713\)</td>
+                        <td style="padding: 5px; border: 1px solid rgba(128,128,128,0.4);">\(0.41\)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>1. Main Raman Peak Positions of Single-Layer (Monolayer) Graphene:</strong></p>
+                <p>Under standard visible laser excitation (e.g., \(514\text{ nm}\) or \(532\text{ nm}\)), pristine single-layer graphene exhibits two primary characteristic Raman bands (and one defect-activated band if disorder is present):</p>
+                <ul>
+                    <li><strong>G Band (\(\sim 1580\text{--}1585\text{ cm}^{-1}\)):</strong> Arises from the doubly degenerate in-plane optical phonon mode (\(E_{2g}\) symmetry) at the Brillouin zone center (\(\Gamma\) point), corresponding to the bond stretching of all pairs of \(sp^2\)-hybridized carbon atoms.</li>
+                    <li><strong>2D Band (also called \(\text{G}'\) band, \(\sim 2670\text{--}2690\text{ cm}^{-1}\)):</strong> A sharp, symmetric single-Lorentzian peak (FWHM \(\approx 24\text{--}30\text{ cm}^{-1}\)) arising from a second-order two-phonon double-resonance intervalley scattering process involving \(\text{iTO}\) phonons near the \(\mathbf{K}\) point. It is an intrinsic overtone of the D band and does not require defects for activation.</li>
+                    <li><strong>D Band (\(\sim 1350\text{ cm}^{-1}\), defect-activated):</strong> Forbidden in defect-free basal planes; appears only when structural disorder, \(sp^3\) defects, or sheet edges break lattice symmetry to activate the \(A_{1g}\) breathing mode of six-atom carbon rings.</li>
+                </ul>
+
+                <hr>
+
+                <p><strong>2. Matching the Raman Spectra to the Samples:</strong></p>
+                <ul>
+                    <li><strong>Spectrum (a) \(\rightarrow\) Bulk Graphite</strong></li>
+                    <li><strong>Spectrum (b) \(\rightarrow\) Trilayer Graphene (3L)</strong></li>
+                    <li><strong>Spectrum (c) \(\rightarrow\) Bilayer Graphene (2L)</strong></li>
+                    <li><strong>Spectrum (d) \(\rightarrow\) Monolayer Graphene (1L)</strong></li>
+                </ul>
+
+                <hr>
+
+                <p><strong>3. Detailed Justification and Explanation:</strong></p>
+                <p>As the number of graphene layers increases from monolayer (1L) to bilayer (2L), trilayer (3L), and bulk graphite, interlayer \(\pi\text{--}\pi\) coupling modifies the electronic band structure and phonon dispersion, producing systematic changes in the G and 2D bands:</p>
+
+                <table style="width:100%; border-collapse: collapse; margin: 12px 0; font-size: 0.93em;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid currentColor; text-align: left;">
+                            <th style="padding: 6px;">Spectrum &amp; Sample</th>
+                            <th style="padding: 6px;">\(I_G / I_{2D}\) Ratio<br><span style="font-weight:normal; font-size:0.85em;">(and \(I_{2D} / I_G\))</span></th>
+                            <th style="padding: 6px;">G Band Behavior</th>
+                            <th style="padding: 6px;">2D Band Line Shape &amp; Physical Origin</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>(d) Monolayer Graphene</strong></td>
+                            <td style="padding: 6px;"><strong>\(0.41\)</strong><br>(\(I_{2D}/I_G = 2.45\))</td>
+                            <td style="padding: 6px;">Lowest intensity (\(3322\text{ a.u.}\)) at \(1581\text{ cm}^{-1}\) due to a single atomic layer of \(sp^2\) carbon.</td>
+                            <td style="padding: 6px;"><strong>Tallest (\(8125\text{ a.u.}\)), narrowest, and symmetric single-Lorentzian peak</strong> because linear Dirac-cone bands permit only one double-resonance scattering pathway. Absence of a D peak (\(\sim 1350\text{ cm}^{-1}\)) confirms high crystalline quality.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>(c) Bilayer Graphene</strong></td>
+                            <td style="padding: 6px;"><strong>\(0.69\)</strong><br>(\(I_{2D}/I_G = 1.44\))</td>
+                            <td style="padding: 6px;">Intensity rises to \(4599\text{ a.u.}\) (\(1584\text{ cm}^{-1}\)) as more \(sp^2\) bonds scatter photons.</td>
+                            <td style="padding: 6px;"><strong>Broadened and slightly asymmetric 2D band</strong> (\(6609\text{ a.u.}\)) because AB (Bernal) stacking splits the electronic \(\pi/\pi^*\) bands into two parabolic subbands, generating <strong>four permissible double-resonance Lorentzian sub-peaks</strong>.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>(b) Trilayer Graphene</strong></td>
+                            <td style="padding: 6px;"><strong>\(1.34\)</strong><br>(\(I_{2D}/I_G = 0.75\))</td>
+                            <td style="padding: 6px;">Intensity increases substantially to \(7604\text{ a.u.}\) (\(1584\text{ cm}^{-1}\)), exceeding \(I_{2D}\).</td>
+                            <td style="padding: 6px;"><strong>Further broadened multi-component 2D band</strong> (\(5675\text{ a.u.}\), composed of up to 6 overlapping Lorentzian components); \(I_G &gt; I_{2D}\) marks the transition into few-layer graphene (a minor edge-induced D peak also appears near \(1350\text{ cm}^{-1}\)).</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px;"><strong>(a) Bulk Graphite</strong></td>
+                            <td style="padding: 6px;"><strong>\(2.25\)</strong><br>(\(I_{2D}/I_G = 0.44\))</td>
+                            <td style="padding: 6px;">Highest G-band intensity (\(7830\text{ a.u.}\)) at \(1584\text{ cm}^{-1}\) due to bulk multi-layer volume.</td>
+                            <td style="padding: 6px;"><strong>Lowest 2D intensity (\(3471\text{ a.u.}\)) with a classic asymmetric two-component profile</strong> (a prominent main peak accompanied by a distinct low-wavenumber shoulder), characteristic of 3D bulk graphite.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <ul>
+                    <li><strong>Intensity Scaling Trend (\(I_G\) vs. \(I_{2D}\)):</strong> Because the G peak intensity scales roughly linearly with the number of \(sp^2\) carbon layers (\(3322 \rightarrow 4599 \rightarrow 7604 \rightarrow 7830\text{ a.u.}\)) while the resonant 2D peak broadens and drops in peak height (\(8125 \rightarrow 6609 \rightarrow 5675 \rightarrow 3471\text{ a.u.}\)), the ratio \(I_G / I_{2D}\) increases monotonically from <strong>\(0.41\) (monolayer)</strong> \(\rightarrow\) <strong>\(0.69\) (bilayer)</strong> \(\rightarrow\) <strong>\(1.34\) (trilayer)</strong> \(\rightarrow\) <strong>\(2.25\) (graphite)</strong>.</li>
+                    <li><strong>2D Band Spectral Shift Observation:</strong> Visually in the plotted spectra (Fig. 1), the 2D band centroid shifts progressively toward higher wavenumbers (blue-shifts) from monolayer (bottom, \(\sim 2673\text{ cm}^{-1}\)) to bulk graphite (top, \(\sim 2713\text{ cm}^{-1}\)) as interlayer electronic coupling increases. <em>(Note: In the accompanying data table, the 2D peak position entries are listed in reverse vertical order relative to the plotted spectra.)</em></li>
+                </ul>
+
+                <p class="answer"><strong>Answer:</strong> Single-layer graphene exhibits its main Raman peaks at <strong>\(\sim 1581\text{--}1585\text{ cm}^{-1}\) (G band)</strong> and <strong>\(\sim 2670\text{--}2690\text{ cm}^{-1}\) (2D band)</strong>. Based on \(I_G/I_{2D}\) intensity ratios and 2D band line shapes: <strong>(a) is Bulk Graphite</strong> (\(I_G/I_{2D} = 2.25\), asymmetric two-component 2D peak), <strong>(b) is Trilayer Graphene</strong> (\(I_G/I_{2D} = 1.34\), broadened multi-component 2D band), <strong>(c) is Bilayer Graphene</strong> (\(I_G/I_{2D} = 0.69\), 4-component broadened 2D band), and <strong>(d) is Monolayer Graphene</strong> (\(I_G/I_{2D} = 0.41\), sharp symmetric single-Lorentzian 2D peak).</p>
+            </div>
+            </details>
+        </div>
+        
+        <div class="problem">
+            <p class="problem-tag">Problem 2</p>
+            <p>What does FTIR measure? How does a FTIR spectrometer work? What are the major differences between FTIR and Raman spectroscopy? <strong>(10 Marks)</strong></p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>1. What FTIR Spectroscopy Measures:</strong></p>
+                <p><strong>Fourier-Transform Infrared (FTIR) spectroscopy</strong> measures the <strong>wavelength-dependent absorption (or transmission/reflection) of polychromatic infrared radiation</strong> by a sample as a function of wavenumber (\(\tilde{\nu} = \frac{1}{\lambda}\), typically spanning the mid-IR region from \(4000\text{ to }400\text{ cm}^{-1}\)).</p>
+                <p>When infrared photons match the natural vibrational frequencies of covalent chemical bonds (stretching and bending modes) or crystal lattice phonons, the molecule absorbs energy and transitions from its ground vibrational state (\(v = 0\)) to an excited vibrational state (\(v = 1\)).</p>
+                <ul>
+                    <li><strong>IR Selection Rule:</strong> A vibrational mode is IR-active only if the vibration causes a periodic <strong>change in the net electric dipole moment</strong> of the molecule (\(\frac{\partial \mu}{\partial Q} \neq 0\)).</li>
+                    <li><strong>Spectral Output &amp; Analytical Information:</strong> FTIR records either <strong>Percent Transmittance (\(\%T\))</strong> or <strong>Absorbance (\(A\))</strong> versus wavenumber (\(\text{cm}^{-1}\)):
+                        \[
+                        \%T = \frac{I}{I_0} \times 100\%, \qquad A = -\log_{10}(T) = \log_{10}\!\left(\frac{I_0}{I}\right)
+                        \]
+                        Because functional groups absorb at characteristic group frequencies (\(4000\text{--}1500\text{ cm}^{-1}\)) while skeletal vibrations produce a unique pattern in the fingerprint region (\(1500\text{--}400\text{ cm}^{-1}\)), FTIR is used to identify functional groups, verify chemical reactions and surface functionalization, probe hydrogen bonding, and quantify chemical species via the Beer–Lambert law (\(A = \varepsilon b c\)).</li>
+                </ul>
+
+                <hr>
+
+                <p><strong>2. How an FTIR Spectrometer Works (Michelson Interferometer &amp; Fourier Transform):</strong></p>
+                <p>Unlike older dispersive IR instruments that scan one wavelength at a time using a monochromator, an FTIR spectrometer simultaneously measures all infrared wavelengths using a <strong>Michelson interferometer</strong> and decodes the signal mathematically via a <strong>Fourier transform</strong>:</p>
+
+                <div style="margin: 14px 0; text-align: center; border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 10px;">
+                    <svg viewBox="0 0 580 232" style="max-width: 100%; height: auto;">
+                        <!-- Left Panel: Michelson Interferometer Optical Layout -->
+                        <text x="160" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Michelson Interferometer Optics</text>
+
+                        <!-- IR Source (Globar) -->
+                        <rect x="16" y="92" width="56" height="36" rx="4" fill="rgba(220, 38, 38, 0.15)" stroke="#dc2626" stroke-width="1.4"/>
+                        <text x="44" y="108" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#dc2626">IR Source</text>
+                        <text x="44" y="120" text-anchor="middle" font-size="8" fill="currentColor">(Globar)</text>
+
+                        <!-- Collimator -->
+                        <path d="M 90,90 Q 98,110 90,130" fill="none" stroke="#2563eb" stroke-width="2"/>
+                        <text x="93" y="83" text-anchor="middle" font-size="8" fill="currentColor">Collimator</text>
+
+                        <!-- Fixed Mirror (Top) -->
+                        <rect x="142" y="28" width="56" height="7" fill="currentColor"/>
+                        <text x="204" y="35" text-anchor="start" font-size="9" font-weight="bold" fill="currentColor">Fixed Mirror</text>
+
+                        <!-- Moving Mirror (Right) -->
+                        <rect x="254" y="84" width="7" height="52" fill="#2563eb"/>
+                        <!-- Displacement Arrow -->
+                        <line x1="248" y1="145" x2="268" y2="145" stroke="#2563eb" stroke-width="1.4"/>
+                        <polygon points="245,145 251,142 251,148" fill="#2563eb"/>
+                        <polygon points="271,145 265,142 265,148" fill="#2563eb"/>
+                        <text x="258" y="75" text-anchor="middle" font-size="9" font-weight="bold" fill="#2563eb">Moving Mirror</text>
+                        <text x="258" y="157" text-anchor="middle" font-size="8.5" fill="#2563eb">(&Delta;x)</text>
+
+                        <!-- Beam Splitter (45 deg) -->
+                        <line x1="152" y1="92" x2="188" y2="128" stroke="#16a34a" stroke-width="2.4"/>
+                        <text x="146" y="88" text-anchor="end" font-size="8.5" font-weight="bold" fill="#16a34a">Beam Splitter</text>
+
+                        <!-- IR Beam Paths -->
+                        <!-- Source to Beam Splitter -->
+                        <line x1="72" y1="110" x2="170" y2="110" stroke="#dc2626" stroke-width="1.8"/>
+                        <!-- Beam Splitter to Fixed Mirror & back -->
+                        <line x1="168" y1="110" x2="168" y2="35" stroke="#dc2626" stroke-width="1.5"/>
+                        <line x1="172" y1="35" x2="172" y2="110" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+                        <!-- Beam Splitter to Moving Mirror & back -->
+                        <line x1="170" y1="108" x2="254" y2="108" stroke="#dc2626" stroke-width="1.5"/>
+                        <line x1="254" y1="112" x2="170" y2="112" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,2"/>
+                        <!-- Recombined Beam through Sample to Detector -->
+                        <line x1="170" y1="110" x2="170" y2="205" stroke="#dc2626" stroke-width="1.8"/>
+                        <line x1="170" y1="205" x2="232" y2="205" stroke="#dc2626" stroke-width="1.8"/>
+                        <polygon points="236,205 229,202 229,208" fill="#dc2626"/>
+
+                        <!-- Sample Cell -->
+                        <rect x="138" y="154" width="64" height="24" rx="3" fill="rgba(37, 99, 235, 0.16)" stroke="#2563eb" stroke-width="1.4"/>
+                        <text x="170" y="169" text-anchor="middle" font-size="9.5" font-weight="bold" fill="currentColor">Sample</text>
+
+                        <!-- IR Detector -->
+                        <rect x="236" y="191" width="66" height="28" rx="4" fill="rgba(22, 163, 74, 0.16)" stroke="#16a34a" stroke-width="1.4"/>
+                        <text x="269" y="204" text-anchor="middle" font-size="9" font-weight="bold" fill="#16a34a">IR Detector</text>
+                        <text x="269" y="214" text-anchor="middle" font-size="7.5" fill="currentColor">(DTGS / MCT)</text>
+
+                        <!-- Divider -->
+                        <line x1="318" y1="12" x2="318" y2="220" stroke="currentColor" stroke-width="1" stroke-dasharray="3,3" opacity="0.4"/>
+
+                        <!-- Right Panel: Interferogram -> FFT -> Spectrum -->
+                        <text x="448" y="16" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">Signal Processing Pipeline</text>
+
+                        <!-- Interferogram Box -->
+                        <rect x="338" y="28" width="220" height="54" rx="4" fill="rgba(37, 99, 235, 0.08)" stroke="#2563eb" stroke-width="1.3"/>
+                        <text x="448" y="42" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#2563eb">1. Interferogram I(&delta;) (Time/Path Domain)</text>
+                        <!-- Centerburst wave sketch -->
+                        <path d="M 352,64 Q 368,62 384,64 T 416,64 Q 428,64 434,58 L 440,72 L 448,47 L 456,73 L 462,57 Q 468,64 480,64 T 512,64 Q 528,62 544,64" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+
+                        <!-- FFT Arrow -->
+                        <line x1="448" y1="82" x2="448" y2="112" stroke="#dc2626" stroke-width="1.8"/>
+                        <polygon points="448,116 444,108 452,108" fill="#dc2626"/>
+                        <text x="456" y="102" text-anchor="start" font-size="9.5" font-weight="bold" fill="#dc2626">Fast Fourier Transform (FFT)</text>
+
+                        <!-- IR Spectrum Box -->
+                        <rect x="338" y="116" width="220" height="62" rx="4" fill="rgba(22, 163, 74, 0.08)" stroke="#16a34a" stroke-width="1.3"/>
+                        <text x="448" y="130" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#16a34a">2. IR Spectrum %T(&nu;&#771;) (Frequency Domain)</text>
+                        <!-- Transmittance spectrum sketch -->
+                        <path d="M 352,142 L 382,142 Q 392,172 402,142 L 448,142 Q 454,168 460,142 L 474,142 Q 480,162 486,142 L 512,142 Q 520,170 528,142 L 544,142" fill="none" stroke="#16a34a" stroke-width="1.5"/>
+                        <text x="448" y="173" text-anchor="middle" font-size="8" fill="currentColor">4000 cm&#8315;&sup1; &larr; Wavenumber &rarr; 400 cm&#8315;&sup1;</text>
+
+                        <!-- Background Ratio Note -->
+                        <text x="448" y="198" text-anchor="middle" font-size="9" font-weight="bold" fill="currentColor">Ratioed vs. Background: T(&nu;&#771;) = I&#8347;&#8336;&#8338;&#8346;&#8343;&#8337; / I&#8337;&#8336;&#8339;&#8342;&#8343;&#8345;&#8348;&#8340;</text>
+                        <text x="448" y="212" text-anchor="middle" font-size="8.5" fill="currentColor" opacity="0.8">(Removes atmospheric H&#8322;O &amp; CO&#8322; bands)</text>
+                    </svg>
+                </div>
+
+                <ol>
+                    <li><strong>Polychromatic Infrared Source:</strong> A heated ceramic or silicon carbide element (e.g., a <strong>Globar</strong> heated to \(\sim 1200\text{--}1500\text{ K}\) or a Nernst glower) emits continuous broadband mid-IR radiation, which is collimated into a parallel beam.</li>
+                    <li><strong>Beam Splitting &amp; Optical Path Difference (Michelson Interferometer):</strong> The collimated IR beam strikes a semi-transparent <strong>beam splitter</strong> (typically \(\text{KBr}\) coated with germanium) oriented at \(45^\circ\), dividing the light into two equal beams:
+                        <ul>
+                            <li>One half reflects onto a stationary <strong>fixed mirror</strong>.</li>
+                            <li>The other half transmits to a motor-driven <strong>moving mirror</strong> that translates smoothly back and forth by distance \(\Delta x\), introducing an <strong>optical path difference (retardation)</strong> \(\delta = 2\Delta x\).</li>
+                        </ul>
+                    </li>
+                    <li><strong>Interference &amp; Interferogram Generation:</strong> Both beams reflect back to the beam splitter and recombine. At \(\delta = 0\) (zero path difference, ZPD), all wavelengths interfere constructively to produce a sharp maximum called the <em>centerburst</em>; as \(\delta\) varies, each wavelength \(\lambda\) undergoes periodic constructive (\(\delta = n\lambda\)) and destructive (\(\delta = (n + \frac{1}{2})\lambda\)) interference. A co-aligned monochromatic <strong>\(\text{He–Ne}\) laser (\(632.8\text{ nm}\))</strong> tracks the exact mirror position \(\delta\) with sub-nanometer precision.</li>
+                    <li><strong>Sample Interaction &amp; Detection:</strong> The modulated polychromatic beam passes through the sample (or reflects off an ATR crystal in contact with the sample), where resonant molecular bonds absorb specific frequencies. An infrared detector—such as a room-temperature pyroelectric <strong>DTGS</strong> (deuterated triglycine sulfate) detector or a high-sensitivity liquid-\(\text{N}_2\)-cooled <strong>MCT</strong> (mercury cadmium telluride) detector—records the total transmitted intensity as a function of mirror retardation, producing an <strong>interferogram \(I(\delta)\)</strong>.</li>
+                    <li><strong>Fast Fourier Transform (FFT) &amp; Background Ratioing:</strong> A computer applies a <strong>Fast Fourier Transform (FFT)</strong> to convert the interferogram \(I(\delta)\) from the spatial/time domain into a single-beam spectrum \(I(\tilde{\nu})\) in the wavenumber domain:
+                        \[
+                        I(\tilde{\nu}) = \int_{-\infty}^{+\infty} I(\delta)\cos(2\pi \tilde{\nu}\delta)\,d\delta
+                        \]
+                        Dividing the sample single-beam spectrum by a previously recorded background spectrum (\(T(\tilde{\nu}) = I_{\text{sample}}(\tilde{\nu}) / I_{\text{background}}(\tilde{\nu})\)) eliminates instrumental artifacts and atmospheric \(\text{H}_2\text{O}\) and \(\text{CO}_2\) absorptions, yielding the final transmittance or absorbance spectrum.</li>
+                </ol>
+
+                <hr>
+
+                <p><strong>3. Major Differences Between FTIR and Raman Spectroscopy:</strong></p>
+                <p>FTIR and Raman spectroscopy are complementary vibrational characterization methods governed by distinct physical mechanisms and selection rules:</p>
+
+                <table style="width:100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94em;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid currentColor; text-align: left;">
+                            <th style="padding: 7px; width: 22%;">Feature</th>
+                            <th style="padding: 7px; width: 39%;">FTIR Spectroscopy</th>
+                            <th style="padding: 7px; width: 39%;">Raman Spectroscopy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>1. Physical Mechanism</strong></td>
+                            <td style="padding: 7px;">Direct <strong>absorption</strong> of polychromatic infrared radiation by vibrating bonds.</td>
+                            <td style="padding: 7px;"><strong>Inelastic scattering</strong> (Stokes/Anti-Stokes shift) of monochromatic visible, UV, or NIR laser light.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>2. Selection Rule</strong></td>
+                            <td style="padding: 7px;">Requires a change in net <strong>dipole moment</strong> during vibration (\(\partial\mu / \partial Q \neq 0\)).</td>
+                            <td style="padding: 7px;">Requires a change in <strong>polarizability</strong> of the electron cloud during vibration (\(\partial\alpha / \partial Q \neq 0\)).</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>3. Bond Sensitivity</strong></td>
+                            <td style="padding: 7px;">Highly sensitive to <strong>polar, asymmetric bonds</strong> (e.g., \(\text{O–H}\), \(\text{N–H}\), \(\text{C=O}\), \(\text{C–O}\)).</td>
+                            <td style="padding: 7px;">Highly sensitive to <strong>nonpolar, symmetric, covalent bonds</strong> and lattices (e.g., \(\text{C=C}\), \(\text{C}\equiv\text{C}\), \(\text{S–S}\), graphene/CNTs).</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>4. Centrosymmetric Molecules</strong></td>
+                            <td style="padding: 7px;">Obeys the <strong>Rule of Mutual Exclusion</strong>: IR-active asymmetric modes are Raman-inactive.</td>
+                            <td style="padding: 7px;">Raman-active symmetric modes are IR-inactive (e.g., homonuclear diatomics \(\text{N}_2, \text{O}_2\) are Raman-active only).</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>5. Water Interference</strong></td>
+                            <td style="padding: 7px;"><strong>Very strong</strong>; \(\text{H}_2\text{O}\) absorbs IR intensely across wide bands, obscuring sample peaks.</td>
+                            <td style="padding: 7px;"><strong>Negligible</strong>; water is a very weak Raman scatterer, making it ideal for aqueous and biological systems.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>6. Sample Preparation</strong></td>
+                            <td style="padding: 7px;">Requires IR-transparent optics (\(\text{KBr}\), \(\text{NaCl}\), \(\text{CaF}_2\)), \(\text{KBr}\) pellets, Nujol mulls, or intimate ATR crystal contact.</td>
+                            <td style="padding: 7px;">Virtually none; non-destructive, non-contact analysis directly through glass, quartz, or plastic containers.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 7px;"><strong>7. Spatial Resolution</strong></td>
+                            <td style="padding: 7px;">Coarser (\(\sim 10\text{--}20\text{ }\mu\text{m}\)) due to the diffraction limit of longer IR wavelengths.</td>
+                            <td style="padding: 7px;">Finer (\(\sim 0.5\text{--}1\text{ }\mu\text{m}\)) using short-wavelength visible lasers in confocal Raman microscopy.</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 7px;"><strong>8. Primary Limitations</strong></td>
+                            <td style="padding: 7px;">Background interference from atmospheric \(\text{H}_2\text{O}/\text{CO}_2\); difficulty accessing low wavenumbers (\(&lt; 400\text{ cm}^{-1}\)).</td>
+                            <td style="padding: 7px;">Weak scattering cross-section; strong sample <strong>fluorescence</strong> or laser heating can mask Raman peaks.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p class="answer"><strong>Answer:</strong> FTIR measures the absorption (transmittance/absorbance) of polychromatic IR radiation by dipole-active molecular vibrations across \(4000\text{--}400\text{ cm}^{-1}\). An FTIR spectrometer modulates broadband IR light through a <strong>Michelson interferometer</strong> (beam splitter, fixed mirror, and moving mirror) to record an interferogram \(I(\delta)\), which is converted via <strong>Fast Fourier Transform (FFT)</strong> into a wavenumber spectrum. Unlike Raman spectroscopy—which measures inelastic laser scattering from polarizability changes with sub-micron spatial resolution and negligible water interference—FTIR relies on IR absorption via dipole moment changes and excels at probing polar functional groups.</p>
+            </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 3</p>
+            <p>List down the seven crystal systems with their respective symmetry restrictions with pictorial representations. <strong>(10 Marks)</strong></p>
+
+            <details class="solution">
+            <summary>Solution</summary>
+            <div class="solution-body">
+                <p><strong>1. Overview of the Seven Crystal Systems and Crystallographic Symmetry Restrictions:</strong></p>
+                <p>Every three-dimensional periodic crystal lattice is described by a parallelepiped unit cell defined by six <strong>lattice parameters</strong>: three axial edge lengths (\(a, b, c\) along the \(x, y, z\) crystallographic axes) and three interaxial angles (\(\alpha\) between \(b\) and \(c\), \(\beta\) between \(a\) and \(c\), and \(\gamma\) between \(a\) and \(b\)).</p>
+                <p>Because translational periodicity restricts proper and improper rotational symmetry operations to <strong>\(1\)-, \(2\)-, \(3\)-, \(4\)-, and \(6\)-fold axes</strong> (the crystallographic restriction theorem), all crystal structures belong to one of <strong>seven crystal systems</strong>, each defined by a minimum set of essential symmetry elements that impose geometric constraints on \(a, b, c\) and \(\alpha, \beta, \gamma\):</p>
+
+                <table style="width:100%; border-collapse: collapse; margin: 12px 0; font-size: 0.93em;">
+                    <thead>
+                        <tr style="border-bottom: 2px solid currentColor; text-align: left;">
+                            <th style="padding: 6px;">Crystal System</th>
+                            <th style="padding: 6px;">Axial Lengths</th>
+                            <th style="padding: 6px;">Interaxial Angles</th>
+                            <th style="padding: 6px;">Minimum Essential Symmetry Restrictions</th>
+                            <th style="padding: 6px;">Bravais Lattices &amp; Examples</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>1. Cubic</strong><br><span style="font-size:0.85em; opacity:0.8;">(Isometric)</span></td>
+                            <td style="padding: 6px;">\(a = b = c\)</td>
+                            <td style="padding: 6px;">\(\alpha = \beta = \gamma = 90^\circ\)</td>
+                            <td style="padding: 6px;"><strong>Four \(3\)-fold axes (\(3\) or \(\bar{3}\))</strong> along the \(\langle 111 \rangle\) body diagonals (which automatically generate three orthogonal \(4\)-fold or \(2\)-fold axes along \(\langle 100 \rangle\)).</td>
+                            <td style="padding: 6px;">\(P, I, F\) (3)<br><em>Ex:</em> \(\text{Cu}\), \(\alpha\text{-Fe}\), \(\text{NaCl}\), Diamond</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>2. Tetragonal</strong></td>
+                            <td style="padding: 6px;">\(a = b \neq c\)</td>
+                            <td style="padding: 6px;">\(\alpha = \beta = \gamma = 90^\circ\)</td>
+                            <td style="padding: 6px;"><strong>One \(4\)-fold rotation or rotoinversion axis (\(4\) or \(\bar{4}\))</strong> parallel to the unique \(c\)-axis (\([001]\)).</td>
+                            <td style="padding: 6px;">\(P, I\) (2)<br><em>Ex:</em> \(\beta\text{-Sn}\), \(\text{TiO}_2\) (rutile/anatase)</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>3. Orthorhombic</strong></td>
+                            <td style="padding: 6px;">\(a \neq b \neq c\)</td>
+                            <td style="padding: 6px;">\(\alpha = \beta = \gamma = 90^\circ\)</td>
+                            <td style="padding: 6px;"><strong>Three mutually perpendicular \(2\)-fold axes (\(2\)) and/or mirror planes (\(m\))</strong> along \([100]\), \([010]\), and \([001]\) (no higher-order axes).</td>
+                            <td style="padding: 6px;">\(P, C, I, F\) (4)<br><em>Ex:</em> \(\alpha\text{-S}\), \(\text{BaSO}_4\), \(\text{Fe}_3\text{C}\)</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>4. Hexagonal</strong></td>
+                            <td style="padding: 6px;">\(a = b \neq c\)</td>
+                            <td style="padding: 6px;">\(\alpha = \beta = 90^\circ,\)<br>\(\gamma = 120^\circ\)</td>
+                            <td style="padding: 6px;"><strong>One \(6\)-fold rotation or rotoinversion axis (\(6\) or \(\bar{6}\))</strong> parallel to the unique \(c\)-axis (\([0001]\)).</td>
+                            <td style="padding: 6px;">\(P\) (1)<br><em>Ex:</em> \(\text{Zn}\), \(\text{Mg}\), \(\text{ZnO}\), Graphite</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>5. Trigonal</strong><br><span style="font-size:0.85em; opacity:0.8;">(Rhombohedral)</span></td>
+                            <td style="padding: 6px;">\(a = b = c\)</td>
+                            <td style="padding: 6px;">\(\alpha = \beta = \gamma \neq 90^\circ\)<br>\((\gamma &lt; 120^\circ)\)</td>
+                            <td style="padding: 6px;"><strong>One \(3\)-fold rotation or rotoinversion axis (\(3\) or \(\bar{3}\))</strong> along the unique \([111]\) body diagonal (or \(c\)-axis in hexagonal setting).</td>
+                            <td style="padding: 6px;">\(R\) (1)<br><em>Ex:</em> \(\text{CaCO}_3\) (calcite), \(\alpha\text{-Al}_2\text{O}_3\), \(\text{Bi}\)</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(128,128,128,0.3);">
+                            <td style="padding: 6px;"><strong>6. Monoclinic</strong></td>
+                            <td style="padding: 6px;">\(a \neq b \neq c\)</td>
+                            <td style="padding: 6px;">\(\alpha = \gamma = 90^\circ \neq \beta\)<br><span style="font-size:0.85em; opacity:0.8;">(\(b\)-unique setting)</span></td>
+                            <td style="padding: 6px;"><strong>One \(2\)-fold rotation axis (\(2\)) and/or one mirror plane (\(m\))</strong> parallel/perpendicular to the unique \(b\)-axis (\([010]\)).</td>
+                            <td style="padding: 6px;">\(P, C\) (2)<br><em>Ex:</em> \(\beta\text{-S}\), \(\text{CaSO}_4\cdot 2\text{H}_2\text{O}\), \(\text{ZrO}_2\)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px;"><strong>7. Triclinic</strong><br><span style="font-size:0.85em; opacity:0.8;">(Anorthic)</span></td>
+                            <td style="padding: 6px;">\(a \neq b \neq c\)</td>
+                            <td style="padding: 6px;">\(\alpha \neq \beta \neq \gamma \neq 90^\circ\)</td>
+                            <td style="padding: 6px;"><strong>No rotational or mirror symmetry</strong>; only a \(1\)-fold identity axis (\(1\)) or an inversion center (\(\bar{1}\)).</td>
+                            <td style="padding: 6px;">\(P\) (1)<br><em>Ex:</em> \(\text{CuSO}_4\cdot 5\text{H}_2\text{O}\), \(\text{K}_2\text{Cr}_2\text{O}_7\)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <hr>
+
+                <p><strong>2. Pictorial Representations of the Seven Crystal Systems:</strong></p>
+                <p>The unit cell geometries, lattice parameters (\(a, b, c, \alpha, \beta, \gamma\)), and characteristic symmetry axes (highlighted in green) for all seven crystal systems are illustrated below:</p>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin: 14px 0; text-align: center;">
+                    <!-- 1. Cubic -->
+                    <div style="border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 8px;">
+                        <svg viewBox="0 0 155 150" width="155" height="150">
+                            <!-- Hidden back edges -->
+                            <g stroke="currentColor" stroke-width="1.1" stroke-dasharray="3,2" fill="none" opacity="0.65">
+                                <line x1="54" y1="104" x2="30" y2="124"/>
+                                <line x1="54" y1="104" x2="114" y2="104"/>
+                                <line x1="54" y1="104" x2="54" y2="44"/>
+                            </g>
+                            <!-- 3-fold body diagonal symmetry axis -->
+                            <line x1="22" y1="131" x2="122" y2="37" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4,2"/>
+                            <text x="125" y="34" font-size="9" font-weight="bold" fill="#16a34a">C&#8323;</text>
+                            <!-- Visible edges -->
+                            <g stroke="currentColor" stroke-width="1.3" fill="none">
+                                <polygon points="30,124 90,124 114,104 114,44 90,64 30,64"/>
+                                <line x1="54" y1="44" x2="30" y2="64"/>
+                                <line x1="54" y1="44" x2="114" y2="44"/>
+                                <line x1="90" y1="124" x2="90" y2="64"/>
+                            </g>
+                            <!-- Vertices -->
+                            <g fill="#2563eb">
+                                <circle cx="54" cy="104" r="3"/><circle cx="30" cy="124" r="3"/><circle cx="114" cy="104" r="3"/><circle cx="90" cy="124" r="3"/>
+                                <circle cx="54" cy="44" r="3"/><circle cx="30" cy="64" r="3"/><circle cx="114" cy="44" r="3"/><circle cx="90" cy="64" r="3"/>
+                            </g>
+                            <!-- Edge & Angle Labels -->
+                            <text x="36" y="112" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="60" y="135" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="20" y="96" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="64" y="98" font-size="8.5" fill="currentColor">90&deg;</text>
+                        </svg>
+                        <div><strong>1. Cubic</strong></div>
+                        <div style="font-size: 0.8em; opacity: 0.85;">\(a = b = c;\ \alpha = \beta = \gamma = 90^\circ\)</div>
+                        <div style="font-size: 0.78em; color: #16a34a;">Four \(3\)-fold axes \(\langle 111 \rangle\)</div>
+                    </div>
+
+                    <!-- 2. Tetragonal -->
+                    <div style="border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 8px;">
+                        <svg viewBox="0 0 155 150" width="155" height="150">
+                            <!-- Hidden back edges -->
+                            <g stroke="currentColor" stroke-width="1.1" stroke-dasharray="3,2" fill="none" opacity="0.65">
+                                <line x1="56" y1="116" x2="34" y2="134"/>
+                                <line x1="56" y1="116" x2="108" y2="116"/>
+                                <line x1="56" y1="116" x2="56" y2="32"/>
+                            </g>
+                            <!-- 4-fold vertical c-axis -->
+                            <line x1="71" y1="16" x2="71" y2="142" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4,2"/>
+                            <text x="76" y="21" font-size="9" font-weight="bold" fill="#16a34a">C&#8324;</text>
+                            <!-- Visible edges -->
+                            <g stroke="currentColor" stroke-width="1.3" fill="none">
+                                <polygon points="34,134 86,134 108,116 108,32 86,50 34,50"/>
+                                <line x1="56" y1="32" x2="34" y2="50"/>
+                                <line x1="56" y1="32" x2="108" y2="32"/>
+                                <line x1="86" y1="134" x2="86" y2="50"/>
+                            </g>
+                            <!-- Vertices -->
+                            <g fill="#2563eb">
+                                <circle cx="56" cy="116" r="3"/><circle cx="34" cy="134" r="3"/><circle cx="108" cy="116" r="3"/><circle cx="86" cy="134" r="3"/>
+                                <circle cx="56" cy="32" r="3"/><circle cx="34" cy="50" r="3"/><circle cx="108" cy="32" r="3"/><circle cx="86" cy="50" r="3"/>
+                            </g>
+                            <!-- Labels -->
+                            <text x="38" y="123" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="60" y="144" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="24" y="94" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">c</text>
+                            <text x="64" y="110" font-size="8.5" fill="currentColor">90&deg;</text>
+                        </svg>
+                        <div><strong>2. Tetragonal</strong></div>
+                        <div style="font-size: 0.8em; opacity: 0.85;">\(a = b \neq c;\ \alpha = \beta = \gamma = 90^\circ\)</div>
+                        <div style="font-size: 0.78em; color: #16a34a;">One \(4\)-fold axis \(\parallel c\)</div>
+                    </div>
+
+                    <!-- 3. Orthorhombic -->
+                    <div style="border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 8px;">
+                        <svg viewBox="0 0 155 150" width="155" height="150">
+                            <!-- Hidden back edges -->
+                            <g stroke="currentColor" stroke-width="1.1" stroke-dasharray="3,2" fill="none" opacity="0.65">
+                                <line x1="48" y1="116" x2="28" y2="132"/>
+                                <line x1="48" y1="116" x2="120" y2="116"/>
+                                <line x1="48" y1="116" x2="48" y2="34"/>
+                            </g>
+                            <!-- Three orthogonal 2-fold axes -->
+                            <line x1="74" y1="18" x2="74" y2="142" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4,2"/>
+                            <line x1="16" y1="82" x2="136" y2="82" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4,2"/>
+                            <text x="79" y="23" font-size="9" font-weight="bold" fill="#16a34a">C&#8322;</text>
+                            <text x="137" y="85" font-size="9" font-weight="bold" fill="#16a34a">C&#8322;</text>
+                            <!-- Visible edges -->
+                            <g stroke="currentColor" stroke-width="1.3" fill="none">
+                                <polygon points="28,132 100,132 120,116 120,34 100,50 28,50"/>
+                                <line x1="48" y1="34" x2="28" y2="50"/>
+                                <line x1="48" y1="34" x2="120" y2="34"/>
+                                <line x1="100" y1="132" x2="100" y2="50"/>
+                            </g>
+                            <!-- Vertices -->
+                            <g fill="#2563eb">
+                                <circle cx="48" cy="116" r="3"/><circle cx="28" cy="132" r="3"/><circle cx="120" cy="116" r="3"/><circle cx="100" cy="132" r="3"/>
+                                <circle cx="48" cy="34" r="3"/><circle cx="28" cy="50" r="3"/><circle cx="120" cy="34" r="3"/><circle cx="100" cy="50" r="3"/>
+                            </g>
+                            <!-- Labels -->
+                            <text x="32" y="122" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="64" y="143" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">b</text>
+                            <text x="18" y="96" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">c</text>
+                            <text x="56" y="110" font-size="8.5" fill="currentColor">90&deg;</text>
+                        </svg>
+                        <div><strong>3. Orthorhombic</strong></div>
+                        <div style="font-size: 0.8em; opacity: 0.85;">\(a \neq b \neq c;\ \alpha = \beta = \gamma = 90^\circ\)</div>
+                        <div style="font-size: 0.78em; color: #16a34a;">Three orthogonal \(2\)-fold axes</div>
+                    </div>
+
+                    <!-- 4. Hexagonal -->
+                    <div style="border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 8px;">
+                        <svg viewBox="0 0 155 150" width="155" height="150">
+                            <!-- Hidden back edges of hexagonal prism -->
+                            <g stroke="currentColor" stroke-width="1.1" stroke-dasharray="3,2" fill="none" opacity="0.65">
+                                <polyline points="32,114 54,100 100,100 122,114"/>
+                                <line x1="54" y1="100" x2="54" y2="34"/>
+                                <line x1="100" y1="100" x2="100" y2="34"/>
+                            </g>
+                            <!-- Primitive unit cell highlight (dashed green) -->
+                            <g stroke="#16a34a" stroke-width="1.1" stroke-dasharray="2,2" fill="none">
+                                <line x1="77" y1="48" x2="54" y2="62"/><line x1="77" y1="48" x2="122" y2="48"/>
+                                <line x1="77" y1="114" x2="54" y2="128"/><line x1="77" y1="114" x2="122" y2="114"/>
+                            </g>
+                            <!-- 6-fold vertical c-axis -->
+                            <line x1="77" y1="16" x2="77" y2="142" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4,2"/>
+                            <text x="82" y="21" font-size="9" font-weight="bold" fill="#16a34a">C&#8326;</text>
+                            <!-- Visible edges -->
+                            <g stroke="currentColor" stroke-width="1.3" fill="none">
+                                <polygon points="32,48 54,34 100,34 122,48 100,62 54,62"/>
+                                <polyline points="32,114 54,128 100,128 122,114"/>
+                                <line x1="32" y1="48" x2="32" y2="114"/><line x1="54" y1="62" x2="54" y2="128"/>
+                                <line x1="100" y1="62" x2="100" y2="128"/><line x1="122" y1="48" x2="122" y2="114"/>
+                            </g>
+                            <!-- Vertices -->
+                            <g fill="#2563eb">
+                                <circle cx="32" cy="48" r="2.8"/><circle cx="54" cy="34" r="2.8"/><circle cx="100" cy="34" r="2.8"/>
+                                <circle cx="122" cy="48" r="2.8"/><circle cx="100" cy="62" r="2.8"/><circle cx="54" cy="62" r="2.8"/>
+                                <circle cx="32" cy="114" r="2.8"/><circle cx="54" cy="100" r="2.8"/><circle cx="100" cy="100" r="2.8"/>
+                                <circle cx="122" cy="114" r="2.8"/><circle cx="100" cy="128" r="2.8"/><circle cx="54" cy="128" r="2.8"/>
+                                <circle cx="77" cy="48" r="3"/><circle cx="77" cy="114" r="3"/>
+                            </g>
+                            <!-- Labels -->
+                            <text x="38" y="128" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="114" y="128" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="22" y="84" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">c</text>
+                            <text x="84" y="124" font-size="8" fill="#16a34a">&gamma;=120&deg;</text>
+                        </svg>
+                        <div><strong>4. Hexagonal</strong></div>
+                        <div style="font-size: 0.8em; opacity: 0.85;">\(a = b \neq c;\ \alpha = \beta = 90^\circ, \gamma = 120^\circ\)</div>
+                        <div style="font-size: 0.78em; color: #16a34a;">One \(6\)-fold axis \(\parallel c\)</div>
+                    </div>
+
+                    <!-- 5. Trigonal / Rhombohedral -->
+                    <div style="border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 8px;">
+                        <svg viewBox="0 0 155 150" width="155" height="150">
+                            <!-- Hidden back edges -->
+                            <g stroke="currentColor" stroke-width="1.1" stroke-dasharray="3,2" fill="none" opacity="0.65">
+                                <line x1="77" y1="86" x2="77" y2="132"/>
+                                <line x1="77" y1="86" x2="38" y2="60"/>
+                                <line x1="77" y1="86" x2="116" y2="60"/>
+                            </g>
+                            <!-- Vertical 3-fold axis -->
+                            <line x1="77" y1="14" x2="77" y2="144" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4,2"/>
+                            <text x="82" y="19" font-size="9" font-weight="bold" fill="#16a34a">C&#8323;</text>
+                            <!-- Visible edges -->
+                            <g stroke="currentColor" stroke-width="1.3" fill="none">
+                                <polygon points="77,132 38,104 38,60 77,32 116,60 116,104"/>
+                                <line x1="38" y1="104" x2="77" y2="76"/>
+                                <line x1="116" y1="104" x2="77" y2="76"/>
+                                <line x1="77" y1="32" x2="77" y2="76"/>
+                            </g>
+                            <!-- Vertices -->
+                            <g fill="#2563eb">
+                                <circle cx="77" cy="132" r="3"/><circle cx="38" cy="104" r="3"/><circle cx="116" cy="104" r="3"/>
+                                <circle cx="77" cy="86" r="3"/><circle cx="38" cy="60" r="3"/><circle cx="116" cy="60" r="3"/>
+                                <circle cx="77" cy="76" r="3"/><circle cx="77" cy="32" r="3"/>
+                            </g>
+                            <!-- Labels -->
+                            <text x="50" y="124" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="102" y="124" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="29" y="84" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="64" y="114" font-size="8.5" fill="currentColor">&alpha;&ne;90&deg;</text>
+                        </svg>
+                        <div><strong>5. Trigonal (Rhombohedral)</strong></div>
+                        <div style="font-size: 0.8em; opacity: 0.85;">\(a = b = c;\ \alpha = \beta = \gamma \neq 90^\circ\)</div>
+                        <div style="font-size: 0.78em; color: #16a34a;">One \(3\)-fold axis along \([111]\)</div>
+                    </div>
+
+                    <!-- 6. Monoclinic -->
+                    <div style="border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 8px;">
+                        <svg viewBox="0 0 155 150" width="155" height="150">
+                            <!-- Hidden back edges -->
+                            <g stroke="currentColor" stroke-width="1.1" stroke-dasharray="3,2" fill="none" opacity="0.65">
+                                <line x1="42" y1="116" x2="24" y2="132"/>
+                                <line x1="42" y1="116" x2="106" y2="116"/>
+                                <line x1="42" y1="116" x2="64" y2="38"/>
+                            </g>
+                            <!-- 2-fold axis parallel to b -->
+                            <line x1="14" y1="84" x2="140" y2="84" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4,2"/>
+                            <text x="132" y="78" font-size="9" font-weight="bold" fill="#16a34a">C&#8322; (&parallel;b)</text>
+                            <!-- Visible edges -->
+                            <g stroke="currentColor" stroke-width="1.3" fill="none">
+                                <polygon points="24,132 88,132 106,116 128,38 110,54 46,54"/>
+                                <line x1="64" y1="38" x2="46" y2="54"/>
+                                <line x1="64" y1="38" x2="128" y2="38"/>
+                                <line x1="88" y1="132" x2="110" y2="54"/>
+                            </g>
+                            <!-- Vertices -->
+                            <g fill="#2563eb">
+                                <circle cx="42" cy="116" r="3"/><circle cx="24" cy="132" r="3"/><circle cx="106" cy="116" r="3"/><circle cx="88" cy="132" r="3"/>
+                                <circle cx="64" cy="38" r="3"/><circle cx="46" cy="54" r="3"/><circle cx="128" cy="38" r="3"/><circle cx="110" cy="54" r="3"/>
+                            </g>
+                            <!-- Labels -->
+                            <text x="27" y="122" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="56" y="143" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">b</text>
+                            <text x="28" y="96" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">c</text>
+                            <text x="38" y="110" font-size="8.5" fill="currentColor">&beta;&ne;90&deg;</text>
+                        </svg>
+                        <div><strong>6. Monoclinic</strong></div>
+                        <div style="font-size: 0.8em; opacity: 0.85;">\(a \neq b \neq c;\ \alpha = \gamma = 90^\circ \neq \beta\)</div>
+                        <div style="font-size: 0.78em; color: #16a34a;">One \(2\)-fold axis \(\parallel b\) (or \(m \perp b\))</div>
+                    </div>
+
+                    <!-- 7. Triclinic -->
+                    <div style="border: 1px solid rgba(128,128,128,0.3); border-radius: 6px; padding: 8px;">
+                        <svg viewBox="0 0 155 150" width="155" height="150">
+                            <!-- Hidden back edges -->
+                            <g stroke="currentColor" stroke-width="1.1" stroke-dasharray="3,2" fill="none" opacity="0.65">
+                                <line x1="42" y1="112" x2="22" y2="128"/>
+                                <line x1="42" y1="112" x2="108" y2="120"/>
+                                <line x1="42" y1="112" x2="62" y2="36"/>
+                            </g>
+                            <!-- Visible edges -->
+                            <g stroke="currentColor" stroke-width="1.3" fill="none">
+                                <polygon points="22,128 88,136 108,120 128,44 108,60 42,52"/>
+                                <line x1="62" y1="36" x2="42" y2="52"/>
+                                <line x1="62" y1="36" x2="128" y2="44"/>
+                                <line x1="88" y1="136" x2="108" y2="60"/>
+                            </g>
+                            <!-- Vertices -->
+                            <g fill="#2563eb">
+                                <circle cx="42" cy="112" r="3"/><circle cx="22" cy="128" r="3"/><circle cx="108" cy="120" r="3"/><circle cx="88" cy="136" r="3"/>
+                                <circle cx="62" cy="36" r="3"/><circle cx="42" cy="52" r="3"/><circle cx="128" cy="44" r="3"/><circle cx="108" cy="60" r="3"/>
+                            </g>
+                            <!-- Center of inversion marker -->
+                            <circle cx="75" cy="86" r="2.8" fill="#16a34a"/>
+                            <text x="80" y="84" font-size="8.5" font-weight="bold" fill="#16a34a">i (1&#772;)</text>
+                            <!-- Labels -->
+                            <text x="26" y="118" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">a</text>
+                            <text x="54" y="144" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">b</text>
+                            <text x="26" y="92" font-size="9.5" font-style="italic" font-family="serif" fill="#dc2626">c</text>
+                            <text x="48" y="106" font-size="8" fill="currentColor">&alpha;,&beta;,&gamma;&ne;90&deg;</text>
+                        </svg>
+                        <div><strong>7. Triclinic</strong></div>
+                        <div style="font-size: 0.8em; opacity: 0.85;">\(a \neq b \neq c;\ \alpha \neq \beta \neq \gamma \neq 90^\circ\)</div>
+                        <div style="font-size: 0.78em; color: #16a34a;">Only \(1\)-fold or inversion (\(\bar{1}\))</div>
+                    </div>
+                </div>
+
+                <p class="answer"><strong>Answer:</strong> The seven crystal systems—<strong>Cubic</strong> (four \(3\)-fold axes; \(a=b=c,\ \alpha=\beta=\gamma=90^\circ\)), <strong>Tetragonal</strong> (one \(4\)-fold axis; \(a=b\neq c,\ \alpha=\beta=\gamma=90^\circ\)), <strong>Orthorhombic</strong> (three perpendicular \(2\)-fold axes/mirror planes; \(a\neq b\neq c,\ \alpha=\beta=\gamma=90^\circ\)), <strong>Hexagonal</strong> (one \(6\)-fold axis; \(a=b\neq c,\ \alpha=\beta=90^\circ,\ \gamma=120^\circ\)), <strong>Trigonal/Rhombohedral</strong> (one \(3\)-fold axis; \(a=b=c,\ \alpha=\beta=\gamma\neq 90^\circ\)), <strong>Monoclinic</strong> (one \(2\)-fold axis or mirror plane; \(a\neq b\neq c,\ \alpha=\gamma=90^\circ\neq\beta\)), and <strong>Triclinic</strong> (no rotational/mirror symmetry; \(a\neq b\neq c,\ \alpha\neq\beta\neq\gamma\neq 90^\circ\))—are governed by their minimum essential rotational symmetry elements.</p>
+            </div>
+            </details>
+        </div>
+
+        <hr>  
+    </div>
+</body>
+</html>

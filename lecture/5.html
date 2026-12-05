@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Scanning Tunneling Microscopy</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="4.html" rel="prev">\(\leftarrow\) AFM</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="6.html" rel="next">XPS \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Scanning Tunneling Microscopy</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>1. INTRODUCTION TO SCANNING TUNNELING MICROSCOPY (STM)</h3>
+
+        <p><strong>Definition:</strong> Scanning Tunneling Microscopy (STM) is a non-optical, real-space surface imaging and spectroscopic technique. It maps the <strong>surface topography</strong> and <strong>electronic structure</strong> of conducting or semiconducting materials at the <strong>atomic scale</strong> by measuring a <strong>quantum mechanical tunneling current</strong> between a sharp metallic tip and the sample surface.</p>
+
+        <p><strong>Discovery &amp; development:</strong></p>
+        <ul>
+        <li><strong>Gerd Binnig &amp; Heinrich Rohrer (1981):</strong> Invented the scanning tunneling microscope at IBM Zurich Research Laboratory and obtained the first real-space atomic-resolution images of surfaces, such as the \(\text{Si}(111)\text{-}(7 \times 7)\) reconstruction (awarded the 1986 Nobel Prize in Physics alongside Ernst Ruska).</li>
+        </ul>
+
+        <p><strong>Resolution &amp; operating environment:</strong></p>
+        <ul>
+        <li><strong>Resolution:</strong> Lateral resolution of \(\sim 0.1\text{ nm}\) (1 Å) and vertical resolution of \(\sim 0.01\text{ nm}\) (0.1 Å), capable of resolving individual surface atoms and single-atom defects.</li>
+        <li><strong>Environment:</strong> Unlike SEM and TEM, STM needs no free-space electron beams or lenses and can operate in <strong>ultra-high vacuum (UHV)</strong>, <strong>ambient air</strong>, <strong>liquids/electrolytes</strong>, and at <strong>cryogenic temperatures</strong>.</li>
+        </ul>
+
+        <p><strong>Types of operating modes:</strong></p>
+        <ol>
+        <li><strong>Constant-current mode:</strong> A feedback loop continuously adjusts the vertical (\(Z\)) height of the tip using a piezoelectric scanner to keep the tunneling current constant while scanning in \(X\) and \(Y\). Plotting \(Z(x, y)\) gives a <strong>topographic map</strong> (ideal for rough or stepped surfaces, though slower because of the feedback response).</li>
+        <li><strong>Constant-height mode:</strong> The tip scans at a fixed vertical height (\(Z = \text{constant}\)) with the feedback loop off or slowed down, and variations in the <strong>tunneling current \(I(x, y)\)</strong> are recorded directly (very fast scanning, but requires atomically flat surfaces to avoid tip crashes).</li>
+        <li><strong>Scanning tunneling spectroscopy (STS):</strong> The tip is held stationary at a specific \((x, y)\) position, the feedback loop is momentarily disabled, and the bias voltage \(V\) is swept to record <strong>\(I\text{–}V\)</strong> and differential conductance <strong>\(dI/dV\text{–}V\)</strong> curves, directly probing the <strong>local density of electronic states (LDOS)</strong>.</li>
+        </ol>
+
+        <h3>2. WHAT IS SCANNING TUNNELING MICROSCOPY (STM)?</h3>
+
+        <p><strong>Definition:</strong> An atomically sharp conductive tip is brought within <strong>0.3–1.0 nm</strong> (3–10 Å) of a conductive specimen without making physical contact. When a small bias voltage is applied, electrons quantum-mechanically tunnel across the narrow gap, and the tip is raster-scanned across the surface to build an atomic-scale 3D map.</p>
+
+        <p><strong>Sample preparation requirement:</strong></p>
+        <ul>
+        <li>Specimens <strong>must be electrically conductive or semiconductive</strong> so a continuous tunneling current can flow (bulk insulators cannot be imaged directly without a conductive thin film).</li>
+        <li>Surfaces must be <strong>atomically clean and flat</strong> (e.g., freshly cleaved <strong>highly oriented pyrolytic graphite (HOPG)</strong>, \(\text{Au}(111)\), or single crystals prepared in UHV by <strong>ion sputtering and thermal annealing</strong>), because even a single monolayer of oxide or hydrocarbon contamination blocks or distorts tunneling.</li>
+        </ul>
+
+        <p><strong>Core principle:</strong> Under a small bias voltage \(V\), the tunneling current \(I\) depends exponentially on the tip–sample separation \(d\) and on the sample's local density of states (\(\rho_s\)):</p>
+        \[
+        I \propto V \, \rho_s(0, E_F) \, e^{-2\kappa d}, \qquad \kappa = \frac{\sqrt{2m\phi}}{\hbar}
+        \]
+        <p>where \(m\) is the electron mass, \(\phi\) is the effective local work function (barrier height), and \(\hbar\) is the reduced Planck constant. Because of this exponential dependence, changing \(d\) by just <strong>0.1 nm</strong> (1 Å) changes the tunneling current by roughly an <strong>order of magnitude (\(\sim 10\times\))</strong>, which gives STM its extraordinary vertical sensitivity.</p>
+
+        <h4>Why STM is performed (applications)</h4>
+        <ul>
+        <li>Image individual surface atoms, atomic reconstructions, lattice defects, vacancies, and step edges in real space.</li>
+        <li>Study surface adsorption, self-assembled monolayers (SAMs), catalysis, and surface chemical reactions at the single-molecule level.</li>
+        <li>Map local electronic band structures, surface states, and superconducting energy gaps via STS.</li>
+        <li>Perform <strong>atomic manipulation</strong>: picking up, sliding, and positioning individual atoms or molecules on a surface to build nanoscale structures.</li>
+        </ul>
+
+        <h3>3. INSTRUMENTATION &amp; PROCEDURE</h3>
+
+        <p>STM is carried out using a <strong>scanning tunneling microscope</strong>, which consists of four main components:</p>
+        <ol>
+        <li><strong>Atomically sharp conductive tip</strong></li>
+        <li><strong>Piezoelectric scanner &amp; coarse approach mechanism</strong></li>
+        <li><strong>Bias voltage supply &amp; feedback control loop</strong></li>
+        <li><strong>Vibration isolation &amp; environmental chamber</strong></li>
+        </ol>
+
+        <h4>A. Atomically sharp conductive tip</h4>
+
+        <p><strong>Mechanism:</strong> Serves as the local electron probe. Ideally it ends in a <strong>single atom</strong> at its apex, so that almost all the tunneling current flows through that foremost atom.</p>
+
+        <p><strong>Tip materials &amp; fabrication:</strong></p>
+        <ol>
+        <li><strong>Tungsten (\(\text{W}\)):</strong> Made by <strong>electrochemical etching</strong> in an alkaline solution (\(\text{NaOH}\) or \(\text{KOH}\)); widely used in UHV after in-situ oxide removal.</li>
+        <li><strong>Platinum–iridium (\(\text{Pt–Ir}\), typically 80:20 or 90:10):</strong> Mechanically cut at an angle with wire cutters; resists oxidation and is standard for <strong>ambient air and liquid STM</strong>.</li>
+        </ol>
+
+        <h4>B. Piezoelectric scanner &amp; coarse approach mechanism</h4>
+        <ul>
+        <li><strong>Piezoelectric tube scanner:</strong> Made of <strong>lead zirconate titanate (PZT)</strong> ceramic segmented into quadrant electrodes (\(+X, -X, +Y, -Y\)) and an inner/outer \(Z\) electrode. Applying millivolt-to-volt potentials expands or contracts the crystal with <strong>picometer (\(10^{-12}\text{ m}\)) precision</strong> to raster-scan the tip across the surface.</li>
+        <li><strong>Coarse positioning system:</strong> Steps the tip from millimeters away down into the sub-nanometer tunneling regime without crashing, using <strong>inertial stick-slip piezos</strong>, <strong>piezo inchworm motors</strong>, or differential micrometer screws.</li>
+        </ul>
+
+        <h4>C. Bias voltage supply &amp; feedback control loop</h4>
+
+        <p><strong>Bias voltage (\(V_{\text{bias}}\)):</strong> A small DC voltage (\(10\text{ mV to }3\text{ V}\)) is applied between the tip and sample.</p>
+        <ul>
+        <li><strong>Positive sample bias (\(V > 0\)):</strong> Electrons tunnel from <strong>filled states of the tip</strong> into <strong>empty (unoccupied) states of the sample</strong>.</li>
+        <li><strong>Negative sample bias (\(V < 0\)):</strong> Electrons tunnel from <strong>filled (occupied) states of the sample</strong> into <strong>empty states of the tip</strong>.</li>
+        </ul>
+
+        <p><strong>Feedback loop:</strong> Compares the measured tunneling current (typically \(0.01\text{ nA to }10\text{ nA}\)) against a user-defined setpoint current and continuously sends a correction voltage to the \(Z\)-piezo electrode to maintain the target gap.</p>
+
+        <h4>D. Vibration isolation &amp; environmental chamber</h4>
+        <ul>
+        <li><strong>Vibration isolation:</strong> Sub-angstrom mechanical vibrations would ruin atomic imaging or crash the tip, so the STM head is isolated using <strong>extension springs</strong>, <strong>eddy-current magnetic dampers</strong>, <strong>elastomer stacks</strong>, or <strong>active pneumatic vibration-isolation tables</strong>.</li>
+        <li><strong>Vacuum / environmental enclosure:</strong> For reactive surfaces (like silicon or metals), measurements are performed inside an <strong>ultra-high vacuum (UHV) chamber</strong> (\(< 10^{-10}\text{ Torr}\)) pumped by ion and titanium sublimation pumps, which keeps the surface atomically clean for hours.</li>
+        </ul>
+
+        <h3>4. SIGNAL DETECTION &amp; DATA ACQUISITION SYSTEMS</h3>
+
+        <p>STM detects an electrical current directly across a junction rather than free-space particles or photons, so signal acquisition relies on low-noise electronics.</p>
+
+        <h4>1. Low-noise current preamplifier (transimpedance amplifier)</h4>
+        <p><strong>Working:</strong> Mounted directly next to the STM head to minimize cable capacitance and electrical noise. It converts tiny picoampere-to-nanoampere tunneling currents (\(10^{-12}\text{ to }10^{-8}\text{ A}\)) into measurable voltage signals using a high-value feedback resistor (typically \(10^8\text{ to }10^9\text{ }\Omega\)).</p>
+
+        <h4>2. Digital feedback controller &amp; image processor</h4>
+        <p><strong>Working:</strong> High-speed <strong>digital signal processors (DSP)</strong> or <strong>FPGAs</strong> sample the preamplifier output, compute the proportional–integral (PI) error relative to the setpoint current, drive the \(X, Y, Z\) piezo high-voltage amplifiers, and render 2D color-mapped or 3D surface plots of \(Z(x, y)\) or \(I(x, y)\).</p>
+
+        <h4>3. Lock-in amplifier (for scanning tunneling spectroscopy)</h4>
+        <p><strong>Working:</strong> Superimposes a small high-frequency AC modulation voltage (\(\Delta V \cos\omega t\)) onto the DC bias ramp and demodulates the tunneling current at frequency \(\omega\) to measure the differential conductance <strong>\(dI/dV\)</strong> directly, enabling spatial mapping of electronic states at specific energies.</p>
+    
+        <hr>
+    </div>
+</body>

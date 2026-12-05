@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Differential Scanning Calorimetry (DSC)</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="9.html" rel="prev">\(\leftarrow\) DTA</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="11.html" rel="next">PL \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Differential Scanning Calorimetry</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>DIFFERENTIAL SCANNING CALORIMETRY (DSC)</h3>
+
+        <p><strong>DSC</strong> is a technique that measures the <strong>difference in heat flow</strong> between a sample and an inert reference as a function of temperature or time, under a controlled temperature programme.</p>
+
+        <ul>
+        <li><strong>Differential:</strong> measures the difference between the sample and the reference.</li>
+        <li><strong>Scanning:</strong> goes gradually over a temperature range.</li>
+        <li><strong>Calorimetry:</strong> measures heat changes or heat flow.</li>
+        </ul>
+        \[
+        \Delta \left( \frac{dH}{dt} \right) = \left( \frac{dH}{dt} \right)_{\text{sample}} - \left( \frac{dH}{dt} \right)_{\text{reference}}
+        \]
+
+        <h4>DSC AND DTA</h4>
+        <ul>
+        <li><strong>DTA:</strong> measures the temperature difference \((\Delta T)\); enthalpy results are semi-quantitative.</li>
+        <li><strong>DSC:</strong> measures the heat flow difference; enthalpy changes can be determined quantitatively after calibration.</li>
+        </ul>
+
+        <h3>DSC: BACKGROUND</h3>
+
+        <p>As seen in Fig 4.43, <strong>TG</strong> detects mass changes and <strong>DTA</strong> detects thermal events, including those without mass loss. The DTA peak area is proportional to \(\Delta H\), but only semi-quantitatively. <strong>DSC</strong> allows quantitative measurement of \(\Delta H\).</p>
+
+        <h3>CONCEPT: DTA vs DSC</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-vs-dsc-concept.png" alt="Sample and reference arrangement in DTA and DSC" width="450">
+        <figcaption><strong>Fig 4.44</strong> Concepts of DTA and DSC.</figcaption>
+        </figure>
+
+        <p><strong>DTA:</strong> the sample and reference receive the same heating, and their temperature difference is measured.</p>
+        \[
+        \Delta T = T_S - T_R
+        \]
+
+        <p><strong>DSC:</strong> the sample and reference are kept at essentially the same temperature \((\Delta T \approx 0)\), and the difference in heat flow is measured.</p>
+        \[
+        \Delta \dot{Q} = \left( \frac{dQ}{dt} \right)_S - \left( \frac{dQ}{dt} \right)_R
+        \]
+
+        <h3>PRINCIPLE OF DSC</h3>
+
+        <p>The sample and reference are heated or cooled under a <strong>controlled temperature programme</strong>. When the sample undergoes a thermal event, a different heat flow is needed to keep it at the same temperature as the reference. This difference is plotted against temperature or time.</p>
+
+        <h3>TYPICAL DSC PLOT</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-dsc-typical-plot.png" alt="Typical DTA curve and DSC curves of semicrystalline and amorphous materials" width="500">
+        <figcaption><strong>Fig 4.45</strong> Typical DTA and DSC plots (DSC shown endothermic up).</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Semicrystalline material:</strong> glass transition \((T_g)\), crystallization \((T_c,\) exothermic), melting \((T_m,\) endothermic) and degradation.</li>
+        <li><strong>Amorphous material:</strong> glass transition and degradation, with no crystallization or melting peak in this example.</li>
+        </ul>
+
+        <p>The area under a peak gives the enthalpy change. For a heating rate \(\beta = dT/dt\):</p>
+        \[
+        |\Delta H| = \frac{1}{\beta} \int_{T_1}^{T_2} \left| \Delta \dot{Q} - \text{baseline} \right| \, dT
+        \]
+
+        <h3>SIGN CONVENTIONS</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-dsc-sign-convention.png" alt="Exothermic and endothermic peak directions in DTA and DSC" width="450">
+        <figcaption><strong>Fig 4.46</strong> Peak directions in DTA and DSC.</figcaption>
+        </figure>
+
+        <p><strong>Exothermic event \((\Delta H < 0)\):</strong></p>
+        <ul>
+        <li>DTA: \(T_S > T_R\), so \(\Delta T > 0\) (upward peak).</li>
+        <li>DSC: \((dQ/dt)_S < (dQ/dt)_R\), so \(\Delta \dot{Q} < 0\) (downward peak).</li>
+        </ul>
+
+        <p><strong>Endothermic event \((\Delta H > 0)\):</strong></p>
+        <ul>
+        <li>DTA: \(T_S < T_R\), so \(\Delta T < 0\) (downward peak).</li>
+        <li>DSC: \((dQ/dt)_S > (dQ/dt)_R\), so \(\Delta \dot{Q} > 0\) (upward peak).</li>
+        </ul>
+
+        <p><strong>Note:</strong> DSC peak direction depends on the convention used, so always check whether the plot is marked "endo up" or "exo up".</p>
+
+        <h3>DSC INSTRUMENTATION</h3>
+
+        <p>There are two types of DSC: <strong>power-compensation DSC</strong> and <strong>heat-flux DSC</strong>.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/dsc-two-types.png" alt="Power-compensation and heat-flux DSC arrangements" width="450">
+        <figcaption><strong>Fig 4.47</strong> Two types of DSC.</figcaption>
+        </figure>
+
+        <h3>POWER-COMPENSATION DSC</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/power-compensation-dsc.png" alt="Power-compensation DSC with two furnaces" width="450">
+        <figcaption><strong>Fig 4.48</strong> Power-compensation DSC.</figcaption>
+        </figure>
+
+        <ul>
+        <li>Sample and reference have <strong>separate furnaces</strong> with individual heaters and Pt sensors.</li>
+        <li>Heater power is adjusted to maintain \(\Delta T \approx 0\) while both follow the temperature programme.</li>
+        <li>The <strong>power difference</strong> gives the heat flow <strong>directly</strong>:</li>
+        </ul>
+        \[
+        \Delta P = P_S - P_R = \Delta \left( \frac{dQ}{dt} \right)
+        \]
+        <p>Heat flow is plotted against temperature.</p>
+        <p><strong>Limitation:</strong> two furnaces require a complex control system.</p>
+
+        <h3>HEAT-FLUX DSC</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/heat-flux-dsc.png" alt="Heat-flux DSC with a single furnace" width="350">
+        <figcaption><strong>Fig 4.49</strong> Heat-flux DSC.</figcaption>
+        </figure>
+
+        <ul>
+        <li>Sample and reference share a <strong>single furnace</strong> and heat source.</li>
+        <li>\(\Delta T = T_S - T_R\) is measured and calibrated into heat flow, so the measurement is <strong>indirect</strong>.</li>
+        </ul>
+        \[
+        \left| \Delta \left( \frac{dQ}{dt} \right) \right| = \frac{|\Delta T|}{R}
+        \]
+        <p>Here \(R\) is the thermal resistance of the heat path, obtained through calibration. Heat flow is plotted against temperature, and the peak area gives \(\Delta H\).</p>
+
+        <ul>
+        <li><strong>Advantage:</strong> simple and robust design, widely used.</li>
+        <li><strong>Limitation:</strong> heat flow is measured indirectly and depends on calibration.</li>
+        </ul>
+
+        <h4>CONSTRUCTION OF HEAT-FLUX DSC</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/heat-flux-dsc-construction.png" alt="Cross-section of a heat-flux DSC cell" width="450">
+        <figcaption><strong>Fig 4.50</strong> Heat-flux DSC cell. © 2007 Thomson Higher Education.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Heating block and lid:</strong> enclose the cell and provide controlled heating.</li>
+        <li><strong>Purge-gas inlet:</strong> maintains the required atmosphere.</li>
+        <li><strong>Sample and reference pans:</strong> sit on raised platforms; the reference pan is usually empty or holds an inert material.</li>
+        <li><strong>Thermoelectric disk (constantan):</strong> conducts heat to both pans.</li>
+        <li><strong>Chromel disks and wires:</strong> form chromel-constantan thermocouples that measure the differential heat flow.</li>
+        <li><strong>Chromel-alumel junction:</strong> measures the sample temperature.</li>
+        </ul>
+
+        <h3>EXAMPLES OF VARIOUS THERMOCOUPLES</h3>
+
+        <ul>
+        <li><strong>Type K:</strong> Chromel (Ni-Cr) (+), Alumel (Ni-Al) (−); −200 to 1260 °C.</li>
+        <li><strong>Type J:</strong> Iron (+), Constantan (Cu-Ni) (−); 0 to 750 °C.</li>
+        <li><strong>Type T:</strong> Copper (+), Constantan (−); −200 to 350 °C.</li>
+        <li><strong>Type E:</strong> Chromel (+), Constantan (−); −200 to 900 °C.</li>
+        </ul>
+
+        <h3>HEAT-FLUX vs POWER-COMPENSATION DSC</h3>
+
+        <h4>HEAT-FLUX DSC</h4>
+        <ul>
+        <li>Single furnace.</li>
+        <li>A small temperature difference develops between sample and reference.</li>
+        <li>\(\Delta T\) is measured and converted to heat flow by calibration.</li>
+        <li>Uses thermocouples (e.g., chromel-constantan) with a thermoelectric disk or plate.</li>
+        <li>Slower scan rates (up to about 100–200 °C/min).</li>
+        <li>Lower resolution, but a stable baseline.</li>
+        <li>Mostly used for \(\Delta H\), \(C_p\) and quality control.</li>
+        </ul>
+
+        <h4>POWER-COMPENSATION DSC</h4>
+        <ul>
+        <li>Two separate furnaces.</li>
+        <li>Sample and reference are kept at essentially the same temperature.</li>
+        <li>The power difference \((\Delta P)\) gives the heat flow difference.</li>
+        <li>Uses Platinum Resistance Thermometers (PRTs).</li>
+        <li>Faster scan rates (up to 500 °C/min or higher).</li>
+        <li>Higher resolution, but a less stable baseline.</li>
+        <li>Mostly used for kinetics and sharp transitions.</li>
+        </ul>
+
+        <h3>APPLICATIONS OF DSC</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dsc-applications.png" alt="Applications of DSC in different fields" width="500">
+        <figcaption><strong>Fig 4.51</strong> Applications of DSC.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Materials characterization:</strong> \(T_m\), \(T_g\), crystallization behaviour and percent crystallinity.</li>
+        <li><strong>Polymers and plastics:</strong> curing, crosslinking, crystallinity, thermal stability and effect of additives or fillers.</li>
+        <li><strong>Pharmaceuticals:</strong> polymorphism, drug-excipient interactions, stability, compatibility and desolvation.</li>
+        <li><strong>Proteins and enzymes:</strong> thermal stability, unfolding, denaturation enthalpy and ligand interactions.</li>
+        <li><strong>Food and agriculture:</strong> fat melting and crystallization, moisture loss, starch gelatinization and shelf life.</li>
+        <li><strong>Biomaterials:</strong> hydrogel transitions, degradation, composite interactions and drug loading.</li>
+        </ul>
+
+        <p>Percent crystallinity of a polymer that does not crystallize during the scan:</p>
+        \[
+        X_c \,(\%) = \frac{\Delta H_m}{\Delta H_m^{\circ}} \times 100
+        \]
+        <p>Here \(\Delta H_m^{\circ}\) is the melting enthalpy of the 100% crystalline polymer.</p>
+
+        <h3>QUANTITATIVE INFORMATION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dsc-quantitative-information.png" alt="Heat flow, enthalpy, heat capacity and heating rate in DSC" width="600">
+        <figcaption><strong>Fig 4.52</strong> Quantitative information from DSC.</figcaption>
+        </figure>
+
+        <h4>HEAT FLOW</h4>
+        <p>The rate at which heat is absorbed or released, in mW or W:</p>
+        \[
+        \text{Heat flow} = \frac{dQ}{dt}
+        \]
+
+        <h4>ENTHALPY CHANGE</h4>
+        <p>The area between the peak and the baseline:</p>
+        \[
+        \Delta H = \int_{t_1}^{t_2} \left[ \frac{dQ}{dt} - \left( \frac{dQ}{dt} \right)_{\text{baseline}} \right] dt
+        \]
+        <p>This gives \(\Delta H\) in J. Divide by sample mass for J/g, or by number of moles for J/mol.</p>
+
+        <h4>HEATING RATE</h4>
+        \[
+        \beta = \frac{dT}{dt}, \qquad \frac{dQ}{dt} = \frac{dQ}{dT} \times \frac{dT}{dt} = \beta \, \frac{dQ}{dT}
+        \]
+
+        <h4>SPECIFIC HEAT CAPACITY</h4>
+        <p>The heat required to raise the temperature of 1 g of material by 1 K \((\text{J g}^{-1}\text{K}^{-1})\):</p>
+        \[
+        C_p = \frac{1}{m} \frac{dQ}{dT} = \frac{1}{m \beta} \frac{dQ}{dt}
+        \]
+        <p>Here \(dQ/dt\) is the baseline (empty pan) corrected heat flow, and \(m\) is the sample mass. With heat flow in W, use \(\beta\) in K/s.</p>
+
+        <h3>INTERPRETING DSC: EXOPOLYSACCHARIDES (EPS)</h3>
+
+        <p>EPS samples from a tropical <em>Bacillus</em> sp. (plantation soil). The aim is to relate thermal events (DSC) to thermal stability (TGA).</p>
+
+        <figure style="text-align:center;">
+        <img src="img/eps-tga-dsc.png" alt="TGA and DSC curves of four EPS samples" width="550">
+        <figcaption><strong>Fig 4.53</strong> TGA and DSC of EPS samples.</figcaption>
+        </figure>
+
+        <p><strong>Peak temperature \((T_{\text{max}})\) and melting enthalpy \((\Delta H_{\text{melt}})\):</strong></p>
+        <ul>
+        <li><strong>505:</strong> 133.9 °C, 116.0 J/g</li>
+        <li><strong>506:</strong> 147.6 °C, 152.1 J/g</li>
+        <li><strong>507:</strong> 144.0 °C, 148.0 J/g</li>
+        <li><strong>508:</strong> 182.9 / 197.0 °C, 71.9 / 120.3 J/g</li>
+        </ul>
+
+        <ul>
+        <li>The sharp downward DSC peaks are <strong>endothermic</strong> melting events.</li>
+        <li>Major degradation in TGA begins near 240 °C, above these DSC events.</li>
+        <li>Sample 508 retains the most mass at 800 °C.</li>
+        </ul>
+
+        <p><em>Source: ACS Omega (2026) 11 (18): 26957–26964.</em></p>
+
+        <h3>INTERPRETING DSC: PU-PLURONIC F-127 THIN FILMS</h3>
+
+        \[
+        \text{PrePU} + \text{PF127} \rightarrow \text{LA\_BA film}
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/pu-pf127-dsc.png" alt="DSC curves of PrePU, PF127 and LA_BA film" width="450">
+        <figcaption><strong>Fig 4.54</strong> DSC curves (exothermic down).</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>PrePU:</strong> \(T_g = -0.51\) °C; predominantly amorphous.</li>
+        <li><strong>PF127:</strong> \(T_g = -16.14\) °C, \(T_c = 53.98\) °C, \(T_m = 160.32\) °C (as assigned); amorphous and crystalline regions.</li>
+        <li><strong>LA_BA:</strong> \(T_g = -45.04\) °C; higher chain mobility and a highly mixed amorphous phase.</li>
+        </ul>
+
+        <p><em>Source: ACS Omega (2025) 10 (50): 62380–62394.</em></p>
+
+        <h3>INTERPRETING DSC: POLYMER COMPARISON</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/hdpe-ldpe-dsc.png" alt="DSC curves of high-density and low-density polyethylene" width="450">
+        <figcaption><strong>Fig 4.55</strong> DSC of HDPE and LDPE (5 mg, 10 °C/min, open Al pan).</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>HDPE:</strong> melts at 134.2 °C. Its mostly linear chains pack closely, giving higher crystallinity.</li>
+        <li><strong>LDPE:</strong> melts at 103.6 °C. Chain branching hinders packing, giving lower crystallinity.</li>
+        <li>The larger melting peak of HDPE indicates a larger \(\Delta H_m\).</li>
+        </ul>
+
+        <h3>OPEN vs CLOSED PAN DSC</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/open-closed-pan-dsc.png" alt="Open and closed pan DSC of crystalline and amorphous powders" width="500">
+        <figcaption><strong>Fig 4.56</strong> Open and closed pan scans (endothermic up).</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Open pan:</strong> volatiles escape. The crystalline powder shows separate water-loss peaks, while the amorphous powder shows one broad endotherm.</li>
+        <li><strong>Closed pan:</strong> escape of volatiles is restricted. The amorphous powder shows glass transition, crystallization and melting more clearly.</li>
+        <li>The crystalline powder shows water-related peaks, followed by crystallization and melting in this example.</li>
+        </ul>
+
+        <h3>PROTEIN DENATURATION</h3>
+
+        <p>On heating, a folded protein unfolds, absorbing heat:</p>
+        \[
+        \text{Folded} \rightleftharpoons \text{Unfolded}
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/protein-denaturation-dsc.png" alt="DSC thermogram of protein unfolding" width="500">
+        <figcaption><strong>Fig 4.57</strong> DSC of protein unfolding.</figcaption>
+        </figure>
+
+        <ul>
+        <li>\(T_{\text{onset}}\): temperature at which unfolding begins.</li>
+        <li>\(T_M\): transition midpoint, taken near the peak maximum. A higher \(T_M\) generally indicates greater thermal stability.</li>
+        <li>\(\Delta H\): area between the peak and the baseline.</li>
+        </ul>
+        \[
+        \Delta H = \int_{T_1}^{T_2} C_p^{\text{excess}} \, dT
+        \]
+
+        <h4>EXAMPLE: PROTEIN CAGE (Fr-WT)</h4>
+        <figure style="text-align:center;">
+        <img src="img/protein-cage-denaturation.png" alt="Thermal denaturation of a protein cage with deconvoluted DSC peaks" width="450">
+        <figcaption><strong>Fig 4.58</strong> Multi-step thermal denaturation of a protein cage.</figcaption>
+        </figure>
+
+        <ul>
+        <li>The curve is fitted with four overlapping transitions at about 111, 118, 123 and 126 °C.</li>
+        <li>This suggests <strong>multi-step</strong> denaturation.</li>
+        <li>Each component area gives its own \(\Delta H\), and their sum gives the total.</li>
+        </ul>
+
+        <p><em>Source: Chem. Eur. J. 2023, 29, e202300488.</em></p>
+
+        <h3>DSC IN DRUG BINDING STUDY</h3>
+
+        <p>When a drug binds to a protein, it changes the protein's molecular interactions and stability. DSC detects this through the change in the <strong>unfolding transition</strong>.</p>
+        \[
+        P + D \rightleftharpoons PD, \qquad K = \frac{[PD]}{[P][D]}
+        \]
+        <p>Here \(P\) is the protein, \(D\) the drug and \(K\) the binding constant.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/dsc-drug-binding.png" alt="Drug binding to a protein and shift of DSC peaks with drug concentration" width="500">
+        <figcaption><strong>Fig 4.59</strong> Effect of drug concentration on protein unfolding.</figcaption>
+        </figure>
+
+        <h4>OBSERVATIONS</h4>
+        <ul>
+        <li>With increasing drug concentration, the peak shifts to the <strong>right</strong>, from about 336 K to 348 K.</li>
+        <li>This means \(T_m\) <strong>increases</strong>.</li>
+        <li>The drug preferentially binds to and stabilizes the <strong>folded</strong> form of the protein.</li>
+        <li>A higher temperature is therefore needed to unfold it.</li>
+        </ul>
+
+        <p><strong>Drug binding → stronger molecular interactions → more stable protein → higher \(T_m\) → peak shifts right</strong></p>
+        \[
+        \Delta T_m = T_m^{\text{with drug}} - T_m^{\text{without drug}}
+        \]
+
+        <p><strong>Note:</strong> a drug that binds preferentially to the unfolded form destabilizes the protein and lowers \(T_m\).</p>
+
+        <hr>
+    </div>
+</body>

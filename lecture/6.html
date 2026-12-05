@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>X-ray Photoelectron Spectroscopy</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="5.html" rel="prev">\(\leftarrow\) STM</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="7.html" rel="next">Auger Electron Spectroscopy \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>X-ray Photoelectron Spectroscopy</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>WHY XPS?</h3>
+
+        <p>Say you prepared Au nanoparticles by adding a reducing agent (NaBH\(_4\), citrate, ascorbate...) to KAuCl\(_4\) (\(\text{Au}^{3+}\)). The expected product is \(\text{Au}^{0}\), but how do you know?</p>
+
+        <ul>
+        <li>Is all \(\text{Au}^{3+}\) really reduced to \(\text{Au}^{0}\)?</li>
+        <li>Is any \(\text{Au}^{+}\) or \(\text{Au}^{3+}\) left?</li>
+        <li>Are there surface oxides or adsorbed species?</li>
+        <li>What is the chemical state of Au on the nanoparticle surface?</li>
+        </ul>
+
+        <p><strong>What XPS can tell us:</strong></p>
+        <ul>
+        <li><strong>Which elements are present</strong> (Au, C, O, N...).</li>
+        <li><strong>Chemical/oxidation state</strong> (\(\text{Au}^{0}\) vs \(\text{Au}^{+/3+}\)).</li>
+        <li><strong>Surface composition</strong> (top few nanometers only).</li>
+        </ul>
+
+        <h3>PHOTOELECTRIC EFFECT</h3>
+
+        <p>When light hits a metal surface, electrons can be ejected if the photon energy is large enough.</p>
+
+        \[
+        h\nu = \phi + K.E., \qquad \phi = h\nu_0
+        \]
+
+        <ul>
+        <li>\(h\nu\): energy of the incident light</li>
+        <li>\(\phi\): work function, the minimum energy needed to free an electron from the metal (\(\nu_0\) is the threshold frequency)</li>
+        <li>\(K.E.\): maximum kinetic energy of the ejected electron</li>
+        <li>\(h\): Planck constant</li>
+        </ul>
+
+        <ul>
+        <li>If \(h\nu < \phi\): no electron is ejected.</li>
+        <li>If \(h\nu = \phi\): the electron is just freed from the metal.</li>
+        <li>If \(h\nu > \phi\): the electron is ejected, and the extra energy becomes its kinetic energy.</li>
+        </ul>
+
+        <h3>PHOTOELECTRIC EFFECT AND XPS</h3>
+
+        <ul>
+        <li><strong>Photoelectric effect:</strong> relatively low-energy light (UV/visible) ejects <em>loosely bound</em> electrons.</li>
+        <li><strong>XPS:</strong> high-energy X-rays eject <em>tightly bound core electrons</em>.</li>
+        </ul>
+
+        \[
+        E_{photon} = E_{binding} + E_{kinetic} + \phi_{spec}
+        \]
+
+        <ul>
+        <li>\(E_{photon}\): photon energy (X-ray)</li>
+        <li>\(E_{binding}\): binding energy of the core electron</li>
+        <li>\(E_{kinetic}\): kinetic energy of the emitted electron (this is what XPS measures)</li>
+        <li>\(\phi_{spec}\): work function of the spectrometer</li>
+        </ul>
+
+        <p><strong>Key idea:</strong> XPS measures \(E_{kinetic}\) and from it determines \(E_{binding}\).</p>
+
+        <p><strong>Key differences:</strong></p>
+        <ul>
+        <li><strong>Irradiation:</strong> UV/visible light (photoelectric effect) vs X-rays (XPS).</li>
+        <li><strong>Photon energy:</strong> relatively low vs high.</li>
+        <li><strong>Electrons:</strong> mainly loosely bound electrons vs core electrons.</li>
+        <li><strong>Measurement:</strong> photoemission/current vs electron kinetic energy.</li>
+        <li><strong>Information:</strong> photoelectric behavior vs element and chemical state.</li>
+        </ul>
+
+        <h3>PRINCIPLE OF XPS</h3>
+
+        <ul>
+        <li>A high-energy X-ray photon ejects a core electron from the sample.</li>
+        <li>The kinetic energy (\(E_k\)) of the emitted electron is measured.</li>
+        <li>The binding energy (\(E_B\)) of the core electron is then calculated.</li>
+        </ul>
+
+        \[
+        E_{binding} = E_{photon} - E_{kinetic} - \phi_{spec}
+        \]
+
+        <p>The binding energy gives <strong>element</strong> and <strong>chemical state</strong> information.</p>
+
+        <h4>SETUP</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-setup.png" alt="XPS setup with X-ray tube, sample, electron energy analyzer and detector" width="450">
+        <figcaption><strong>Fig 5.1</strong> XPS setup.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>X-ray tube:</strong> sends X-rays onto the sample.</li>
+        <li><strong>Electron energy analyzer and detector:</strong> sort the emitted electrons by kinetic energy and count them.</li>
+        <li><strong>Output:</strong> X-rays eject core electrons → their kinetic energy is measured → binding energy is calculated → XPS spectrum is obtained.</li>
+        </ul>
+
+        <p><strong>Note:</strong> measurements are done in vacuum so the photoelectrons can reach the analyzer without colliding with gas molecules. Only electrons from the top few nanometers escape without losing energy, which is why XPS is surface sensitive.</p>
+
+        <h4>X-RAY SOURCE</h4>
+
+        <ul>
+        <li>Cu-K\(\alpha\): 8048 eV (natural width 2.5 eV)</li>
+        <li>Ti-K\(\alpha\): 4511 eV (1.4 eV)</li>
+        <li>Ag-K\(\alpha\): 2984 eV (2.6 eV)</li>
+        <li>Al-K\(\alpha\): 1487 eV (0.9 eV)</li>
+        <li>Mg-K\(\alpha\): 1254 eV (0.8 eV)</li>
+        <li>Na-K\(\alpha\): 1041 eV (0.7 eV)</li>
+        </ul>
+
+        <p>The typical sources are <strong>Mg</strong> and <strong>Al</strong>. A smaller natural width gives sharper peaks.</p>
+
+        <h3>WHAT IS PLOTTED IN XPS?</h3>
+
+        <p>The plot is <strong>binding energy vs intensity</strong> (electron counts).</p>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-survey-spectrum.png" alt="XPS survey spectrum with O 1s, N 1s and C 1s peaks" width="450">
+        <figcaption><strong>Fig 5.2</strong> A survey XPS spectrum (C 1s, N 1s, O 1s).</figcaption>
+        </figure>
+
+        <p>Each peak is a core level of an element, so the peaks tell us which elements are present.</p>
+
+        <h3>SPECTRAL ASSIGNMENT AND PEAK NOTATION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-ni-spectrum.png" alt="XPS spectrum of Ni with 2s, 2p, 3s and 3p peaks" width="450">
+        <figcaption><strong>Fig 5.3</strong> XPS spectrum of Ni with its core-level peaks.</figcaption>
+        </figure>
+
+        <ul>
+        <li>Ni 2s (1008 eV), Ni 2p (852 eV), Ni 3s (110 eV), Ni 3p (66 eV).</li>
+        <li>Observed order of binding energy: \(2s > 2p > 3s > 3p\). Inner levels are held more tightly.</li>
+        <li>The peak positions differ from other elements such as Cu, because they are <strong>unique to each material</strong>.</li>
+        </ul>
+
+        <h4>XPS PEAK NOTATION</h4>
+
+        <p>A peak is written as \(nl_j\):</p>
+        <ul>
+        <li>\(n\): principal quantum number</li>
+        <li>\(l\): orbital angular momentum</li>
+        <li>\(j\): total angular momentum, \(|l \pm s|\)</li>
+        </ul>
+
+        <p>Peak intensity is proportional to \(2j+1\).</p>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-peak-splitting.png" alt="Spin-orbit splitting of s, p, d and f peaks" width="450">
+        <figcaption><strong>Fig 5.4</strong> Spin-orbit splitting of p, d and f peaks.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>s orbital:</strong> a single peak (e.g. 1s).</li>
+        <li><strong>p orbital:</strong> doublet \(p_{1/2}\) and \(p_{3/2}\), intensity ratio 1 : 2.</li>
+        <li><strong>d orbital:</strong> doublet \(d_{3/2}\) and \(d_{5/2}\), intensity ratio 2 : 3.</li>
+        <li><strong>f orbital:</strong> doublet \(f_{5/2}\) and \(f_{7/2}\), intensity ratio 3 : 4.</li>
+        </ul>
+
+        <p>The splitting of p, d and f peaks is due to <strong>spin-orbit coupling</strong>. The ratios come from \(2j+1\), e.g. \(p_{1/2}:p_{3/2} = 2:4 = 1:2\).</p>
+
+        <h3>ELEMENTAL ANALYSIS</h3>
+
+        <p>Peak positions are unique to the element and the electron orbital, so each element can be identified from reference tables of line positions.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-elemental-analysis.png" alt="XPS spectrum of an Fe sample contaminated with Mn, Na, N and Ca" width="450">
+        <figcaption><strong>Fig 5.5</strong> XPS of an Fe sample contaminated with Mn, Na, N and Ca.</figcaption>
+        </figure>
+
+        <p>Impurity peaks (Na, Mn, N, Ca) appear in the spectrum, so XPS also works as a <strong>purity test</strong>.</p>
+
+        <h3>CHEMICAL SHIFT</h3>
+
+        <p>The binding energy of an atom shifts slightly depending on its <strong>chemical environment</strong>.</p>
+
+        <ul>
+        <li><strong>Chemical environment</strong> → identifies functional groups.</li>
+        <li><strong>Oxidation state</strong> → identifies the metal chemical state.</li>
+        </ul>
+
+        <p><strong>Typical binding energies in many compounds:</strong></p>
+        <ul>
+        <li>C 1s: about 284–285 eV</li>
+        <li>N 1s: about 398–400 eV</li>
+        <li>O 1s: about 530–532 eV</li>
+        </ul>
+
+        <p><strong>Why the shift happens:</strong></p>
+        <ul>
+        <li>An electronegative neighbour pulls electron density away from the atom.</li>
+        <li>The effective nuclear attraction on the core electrons increases.</li>
+        <li>The binding energy increases.</li>
+        </ul>
+
+        <p>For carbon: \(\text{C–C} < \text{C–O} < \text{C=O}\).</p>
+
+        <h4>C 1s AND N 1s SPECTRA</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-c1s-n1s.png" alt="C 1s and N 1s spectra with deconvoluted peaks" width="450">
+        <figcaption><strong>Fig 5.6</strong> C 1s and N 1s spectra with their assignments.</figcaption>
+        </figure>
+
+        <p><strong>C 1s:</strong></p>
+        <ul>
+        <li>about 284.8 eV: C–C, C=C (sp\(^3\)/sp\(^2\))</li>
+        <li>about 286.0 eV: C–O, C–N</li>
+        <li>about 287–288 eV: C=O (ketone, aldehyde)</li>
+        <li>about 288.5–289 eV: O–C=O (carboxyl, ester)</li>
+        </ul>
+
+        <p><strong>N 1s:</strong></p>
+        <ul>
+        <li>about 399 eV: \(-\text{NH}_2\) / \(-\text{NH}-\)</li>
+        <li>about 400 eV: N–C</li>
+        <li>about 402 eV: N–O</li>
+        </ul>
+
+        <h3>XPS OF CARBON MATERIALS</h3>
+
+        <h4>GRAPHENE OXIDE (GO)</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-graphene-oxide.png" alt="XPS survey and C 1s spectrum of graphene oxide" width="450">
+        <figcaption><strong>Fig 5.7</strong> XPS of graphene oxide: survey and C 1s spectrum.</figcaption>
+        </figure>
+
+        <ul>
+        <li>The survey spectrum shows only <strong>C 1s</strong> and <strong>O 1s</strong>.</li>
+        <li>C 1s peaks: 284.5 eV (C–C), 286.5 eV (C–O), 287.9 eV (C=O), 289.3 eV (C(O)O).</li>
+        </ul>
+
+        <h4>GRAPHENE vs GO</h4>
+        <ul>
+        <li>284.6 eV: sp\(^2\) C</li>
+        <li>286.7 eV: epoxy</li>
+        <li>288.9 eV: carboxyl group</li>
+        <li>Graphene is dominated by the sp\(^2\) C peak, while GO is dominated by the C–O peak because of the oxygen groups.</li>
+        </ul>
+
+        <h4>GO → rGO</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-go-rgo.png" alt="C 1s spectra of GO and reduced GO" width="450">
+        <figcaption><strong>Fig 5.8</strong> C 1s spectra of GO and rGO.</figcaption>
+        </figure>
+
+        <p>On reduction, the <strong>oxygen-containing groups decrease</strong> and the <strong>C–C/C=C component becomes dominant</strong>. So XPS can show how well GO has been reduced.</p>
+
+        <h4>NITROGEN-DOPED CARBON MATERIALS</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-n-doped-carbon.png" alt="N 1s spectra of N-doped carbon showing pyridinic, pyrrolic, quaternary and N-oxide peaks" width="450">
+        <figcaption><strong>Fig 5.9</strong> N 1s spectra of N-doped carbon materials.</figcaption>
+        </figure>
+
+        <p>The N 1s peak is split into different nitrogen types:</p>
+        <ul>
+        <li><strong>Pyridinic N:</strong> about 398 eV</li>
+        <li><strong>Pyrrolic / pyridonic N:</strong> about 400 eV</li>
+        <li><strong>Quaternary (graphitic) N:</strong> about 401–402 eV</li>
+        <li><strong>N oxide:</strong> about 403–405 eV</li>
+        </ul>
+
+        <p>The same kinds of N peaks appear in N-doped graphene (N 1s at 398.75, 400.01 and 402.82 eV) and in N-doped tubular carbon, where the C 1s and O 1s peaks (C–C/C=C, C–N/C–O, C=O, O–C=O) show the surface groups as well.</p>
+
+        <h3>XPS OF METALS: TITANIUM</h3>
+
+        <p>Ti: \([\text{Ar}]\,3d^2 4s^2\). XPS can measure several core levels (1s, 2s, 2p...), but <strong>2p</strong> is commonly used because of its high intensity.</p>
+
+        <ul>
+        <li><strong>Organic elements (C, N, O)</strong> → local chemical environment and bonding.</li>
+        <li><strong>Metals (Ti)</strong> → oxidation state / chemical state.</li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-ti-survey.png" alt="Survey XPS spectrum of N-doped TiO2" width="450">
+        <figcaption><strong>Fig 5.10</strong> Survey XPS of N-doped TiO\(_2\).</figcaption>
+        </figure>
+
+        <h4>OXIDATION STATE FROM Ti 2p</h4>
+
+        <ul>
+        <li>\(\text{Ti}^{0}\) (Ti): \(2p_{3/2}\) = 453.9 eV, \(2p_{1/2}\) = 460.2 eV</li>
+        <li>\(\text{Ti}^{2+}\) (TiO): \(2p_{3/2}\) = 455.2 eV, \(2p_{1/2}\) = 461.2 eV</li>
+        <li>\(\text{Ti}^{4+}\) (TiO\(_2\)): \(2p_{3/2}\) = 458.7 eV, \(2p_{1/2}\) = 463.5 eV</li>
+        </ul>
+
+        <p><strong>Trend:</strong> increasing oxidation state → less electron density → higher binding energy. So \(\text{Ti}^{4+} > \text{Ti}^{3+}\) in binding energy.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-ti-2p.png" alt="Ti 2p spectra showing Ti4+ and Ti3+ components" width="450">
+        <figcaption><strong>Fig 5.11</strong> Ti 2p spectra of TiO\(_2\) and of a mixed \(\text{Ti}^{4+}\)/\(\text{Ti}^{3+}\) sample.</figcaption>
+        </figure>
+
+        <h4>TiO\(_2\) ON GRAPHENE</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-tio2-graphene.png" alt="XPS of TiO2 on graphene: survey, Ti 2p, C 1s and O 1s" width="450">
+        <figcaption><strong>Fig 5.12</strong> XPS of TiO\(_2\) on graphene.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Ti 2p (information about the metal):</strong> \(\text{Ti}^{4+}\) \(2p_{3/2}\) at 458.72 eV and \(2p_{1/2}\) at 464.45 eV.</li>
+        <li><strong>C 1s (information about graphene):</strong> 284.8, 286.42 and 288.73 eV.</li>
+        <li><strong>O 1s:</strong> 530 eV and 531.17 eV, typically lattice oxygen in TiO\(_2\) and surface oxygen species.</li>
+        </ul>
+
+        <p>One sample gives information about both the metal oxide and the carbon support.</p>
+
+        <h3>XPS OF GOLD</h3>
+
+        <p>\(\text{Au}^{0} \to \text{Au}^{+} \to \text{Au}^{3+}\)</p>
+
+        <ul>
+        <li>More electron density → core electrons are less tightly bound → <strong>lower BE</strong>.</li>
+        <li>Less electron density → core electrons are more tightly bound → <strong>higher BE</strong>.</li>
+        </ul>
+
+        <p><strong>Au 4f peaks:</strong></p>
+        <ul>
+        <li>\(\text{Au}^{0}\): \(4f_{7/2}\) = 83.7–84.0 eV, \(4f_{5/2}\) = 87.4–87.7 eV</li>
+        <li>\(\text{Au}^{+}\): \(4f_{7/2}\) = 84.6–85.5 eV, \(4f_{5/2}\) = 88.3–89.2 eV</li>
+        <li>\(\text{Au}^{3+}\): \(4f_{7/2}\) = 85.8–86.8 eV, \(4f_{5/2}\) = 89.5–90.5 eV</li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-au-4f.png" alt="Au 4f spectra of reduced and oxidized gold surfaces" width="450">
+        <figcaption><strong>Fig 5.13</strong> Au 4f spectra of a reduced (\(\text{Au}^{0}\)) and an oxidized (\(\text{Au}^{+}\)) gold surface.</figcaption>
+        </figure>
+
+        <p>The oxidized surface has its Au 4f doublet shifted to <strong>higher</strong> binding energy than the reduced surface.</p>
+
+        <h4>XPS FROM GOLD NANOPARTICLES</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-aunp.png" alt="Au 4f spectrum of gold nanoparticles with Au0 and Au3+ fits" width="400">
+        <figcaption><strong>Fig 5.14</strong> Au 4f spectrum of gold nanoparticles.</figcaption>
+        </figure>
+
+        <ul>
+        <li>The \(\text{Au}^{0}\) and \(\text{Au}^{3+}\) peaks are fitted to the original spectrum (black).</li>
+        <li>The sample still contains \(\text{Au}^{3+}\), which might come from the starting material or from a <strong>disproportionation reaction</strong> during AuNP synthesis.</li>
+        <li>This answers the opening question: the reduction was not fully complete.</li>
+        </ul>
+
+        <h4>GOLD CLUSTER IN A PROTEIN CAGE (FERRITIN)</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-gold-ferritin.png" alt="Gold nanocluster in ferritin with C 1s and Au 4f XPS spectra" width="450">
+        <figcaption><strong>Fig 5.15</strong> Gold nanocluster in a ferritin cage and its XPS spectra.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Au 4f:</strong> peaks at 84.49 eV and 88.12 eV, assigned to \(\text{Au}^{+}\).</li>
+        <li><strong>C 1s:</strong> 284.8 eV (C–C), 286.3 eV (C–N/C–O) and 287.9 eV (C=O), which come from the protein.</li>
+        </ul>
+
+        <h3>OTHER METALS</h3>
+
+        <h4>Ag/Pd ALLOY</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-agpd.png" alt="XPS of Ag/Pd alloy with Ag 3d and Pd 3d spectra" width="450">
+        <figcaption><strong>Fig 5.16</strong> XPS of an Ag/Pd alloy.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Ag 3d:</strong> \(3d_{5/2}\) = 367.3 eV, \(3d_{3/2}\) = 373.3 eV</li>
+        <li><strong>Pd 3d:</strong> \(3d_{5/2}\) = 334.7 eV, \(3d_{3/2}\) = 340.05 eV</li>
+        </ul>
+
+        <p>Both metals show up in the survey spectrum, so XPS can confirm that both are present in the alloy.</p>
+
+        <h4>OXIDATION STATES OF COPPER</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-cu-2p.png" alt="Cu 2p spectrum showing Cu(0) and Cu(II) peaks" width="400">
+        <figcaption><strong>Fig 5.17</strong> Cu 2p spectrum showing \(\text{Cu}^{0}\) and \(\text{Cu}^{II}\).</figcaption>
+        </figure>
+
+        <ul>
+        <li>\(\text{Cu}(0)\): 932.7 eV (\(2p_{3/2}\)) and 952.6 eV (\(2p_{1/2}\))</li>
+        <li>\(\text{Cu}(II)\): 937.6 eV (\(2p_{3/2}\)) and 957.5 eV (\(2p_{1/2}\))</li>
+        </ul>
+
+        <h3>SATELLITE PEAKS</h3>
+
+        <p>Some spectra show extra peaks next to the main peak. In copper compounds:</p>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-cu-satellites.png" alt="Cu 2p spectra of Cu metal, Cu2O and CuO with satellite peaks" width="400">
+        <figcaption><strong>Fig 5.18</strong> Cu 2p spectra of Cu metal, Cu\(_2\)O and CuO.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>CuO:</strong> strong \(\text{Cu}^{2+}\) satellites (additional peaks).</li>
+        <li><strong>Cu\(_2\)O:</strong> only weak satellites.</li>
+        <li><strong>Cu metal:</strong> almost no satellites.</li>
+        </ul>
+
+        <p>So the satellites help to tell \(\text{Cu}^{2+}\) from \(\text{Cu}^{+}\) and \(\text{Cu}^{0}\).</p>
+
+        <h4>ORIGIN OF SATELLITES</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/xps-shake-up-shake-off.png" alt="Normal photoemission, shake-up and shake-off processes" width="450">
+        <figcaption><strong>Fig 5.19</strong> Normal photoemission, shake-up and shake-off.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Normal photoemission:</strong> normal final state → main peak.</li>
+        <li><strong>Shake-up:</strong> photoemission plus another electron excited to a higher bound state → excited final state → higher-BE satellite.</li>
+        <li><strong>Shake-off:</strong> photoemission plus another electron ejected → more highly ionized final state → higher-BE satellite.</li>
+        </ul>
+
+        <p><strong>Note:</strong> in both cases some of the photon energy goes into the second electron, so the photoelectron has less kinetic energy. This makes the satellite appear at a higher binding energy than the main peak.</p>
+
+        <h3>APPLICATIONS OF XPS</h3>
+
+        <ul>
+        <li>Elemental identification and composition.</li>
+        <li>Chemical state and bonding analysis.</li>
+        <li>Surface contamination and cleaning validation.</li>
+        <li>Research on surface-mediated processes (e.g. catalysis and corrosion).</li>
+        </ul>
+
+        <hr>
+    </div>
+</body>

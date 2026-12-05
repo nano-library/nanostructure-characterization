@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Differential Thermal Analysis</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="8.html" rel="prev">\(\leftarrow\) TGA</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="10.html" rel="next">DSC \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Differential Thermal Analysis</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>THERMOGRAVIMETRIC ANALYSIS (TGA)</h3>
+
+        <p>TGA measures the <strong>change in mass</strong> of a sample as a function of temperature or time under a controlled atmosphere. It is used to study <strong>thermal stability</strong> and <strong>reaction kinetics</strong>.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-instrument-curve.png" alt="TGA balance with furnace and a typical TGA curve" width="500">
+        <figcaption><strong>Fig 4.33</strong> Basic TGA instrumentation and a typical TGA curve.</figcaption>
+        </figure>
+
+        <h4>BASIC INSTRUMENTATION</h4>
+        <p>The sample dish hangs from a sensitive <strong>balance</strong> inside a <strong>furnace</strong>. The balance records changes in mass during heating.</p>
+
+        <h4>TGA CURVE</h4>
+        <ul>
+        <li>\(W_i\), \(W_f\): initial and final weights.</li>
+        <li>\(T_i\), \(T_f\): temperatures at which the weight change starts and ends.</li>
+        </ul>
+        \[
+        \Delta W = W_i - W_f, \qquad \text{Mass loss (\%)} = \frac{W_i - W_f}{W_i} \times 100
+        \]
+        <p>Mass may <strong>decrease</strong> (dehydration, decomposition) or <strong>increase</strong> (oxidation, gas adsorption).</p>
+
+        <h4>LIMITATIONS</h4>
+        <ul>
+        <li>Cannot directly detect transitions without mass change, such as melting or crystallization.</li>
+        <li>Cannot determine whether an event is endothermic or exothermic.</li>
+        </ul>
+
+        <h3>DIFFERENTIAL THERMAL ANALYSIS (DTA)</h3>
+
+        <p>In DTA, the sample and an <strong>inert reference</strong> are heated or cooled under the same controlled programme. The temperature difference is recorded against temperature or time.</p>
+        \[
+        \Delta T = T_s - T_r
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/dta-basic-concept.png" alt="DTA furnace with sample, reference and thermocouples" width="450">
+        <figcaption><strong>Fig 4.34</strong> Basic concept of DTA.</figcaption>
+        </figure>
+
+        <h4>PRINCIPLE</h4>
+        <p>Physical or chemical changes such as melting, decomposition, crystallization and phase transitions absorb or release heat. This makes the sample temperature differ from that of the reference.</p>
+
+        <ul>
+        <li><strong>Exothermic:</strong> \(T_s > T_r\), so \(\Delta T > 0\) (for example, crystallization).</li>
+        <li><strong>Endothermic:</strong> \(T_s < T_r\), so \(\Delta T < 0\) (for example, melting).</li>
+        </ul>
+
+        <p>DTA primarily detects <strong>thermal events</strong>, not mass change.</p>
+
+        <h3>BASIC INSTRUMENTATION OF DTA</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-instrumentation-setup.png" alt="Block diagram of a DTA instrument" width="450">
+        <figcaption><strong>Fig 4.35</strong> Basic instrumentation setup of DTA.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Furnace:</strong> heats the sample (S) and reference (R), which are placed inside it.</li>
+        <li><strong>Sensor:</strong> detects the temperature difference, \(\Delta T = T_S - T_R\).</li>
+        <li><strong>Sensor amplifier:</strong> amplifies the small temperature-difference signal.</li>
+        <li><strong>Programmer or computer:</strong> controls the temperature programme.</li>
+        <li><strong>Cooling control:</strong> regulates cooling of the furnace.</li>
+        <li><strong>Atmosphere control:</strong> maintains the required gas environment (inert or reactive).</li>
+        <li><strong>Data recorder or computer:</strong> records the amplified signal to produce the DTA curve.</li>
+        </ul>
+
+        <h3>REFERENCE MATERIAL</h3>
+
+        <h4>CRITERIA</h4>
+        <ul>
+        <li><strong>Chemically inert:</strong> no reaction with the sample holder or atmosphere.</li>
+        <li><strong>Thermally stable:</strong> no phase transitions in the studied temperature range.</li>
+        <li><strong>Similar thermal properties:</strong> heat capacity and thermal conductivity close to those of the sample.</li>
+        <li><strong>Physically compatible:</strong> similar particle size and packing.</li>
+        </ul>
+
+        <p><strong>Examples:</strong> alumina \((\text{Al}_2\text{O}_3)\), silica \((\text{SiO}_2)\) and magnesia \((\text{MgO})\).</p>
+
+        <h3>TEMPERATURE CONTROL UNIT</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-temperature-control-unit.png" alt="Differential thermocouple arrangement for sample and reference" width="350">
+        <figcaption><strong>Fig 4.36</strong> Thermocouple arrangement in DTA.</figcaption>
+        </figure>
+
+        <ul>
+        <li>The sample and reference are placed side by side in the same <strong>furnace</strong>.</li>
+        <li>Two <strong>thermocouples</strong> are connected in opposition (differential thermocouple).</li>
+        <li>The voltage across the pair gives the <strong>temperature difference</strong>.</li>
+        <li>The voltage from the sample-side thermocouple gives the <strong>sample temperature</strong>.</li>
+        </ul>
+
+        <h3>HOW DTA WORKS</h3>
+
+        <p>The sample and reference are heated identically, at the same rate.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-working.png" alt="Working of DTA with sample, reference, amplifier and recorder" width="450">
+        <figcaption><strong>Fig 4.37</strong> Working of DTA.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>No thermal event:</strong> \(T_S = T_R\), so \(\Delta T = 0\) (ideal case).</li>
+        <li><strong>Endothermic event:</strong> the sample absorbs heat and is temporarily cooler than the reference: \(T_S < T_R\), so \(\Delta T < 0\).</li>
+        <li><strong>Exothermic event:</strong> the sample releases heat and is temporarily hotter than the reference: \(T_S > T_R\), so \(\Delta T > 0\).</li>
+        </ul>
+
+        <p>\(\Delta T\) is recorded as a function of temperature to give the <strong>DTA curve</strong>.</p>
+
+        <h3>TYPICAL DTA CURVES</h3>
+
+        <h4>NO THERMAL EVENT</h4>
+        <figure style="text-align:center;">
+        <img src="img/dta-no-thermal-event.png" alt="Sample and reference temperature against time without a thermal event" width="350">
+        <figcaption><strong>Fig 4.38</strong> Sample and reference heating similarly.</figcaption>
+        </figure>
+        <p>The sample and reference temperatures rise at the same rate:</p>
+        \[
+        T_S \approx T_R, \qquad \Delta T = T_S - T_R \approx 0
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/dta-endothermic-exothermic.png" alt="Temperature and differential curves for endothermic and exothermic events" width="450">
+        <figcaption><strong>Fig 4.39</strong> Endothermic and exothermic events.</figcaption>
+        </figure>
+
+        <h4>SITUATION 1: ENDOTHERMIC EVENT</h4>
+        <ul>
+        <li>The sample absorbs heat and lags behind the reference. During melting of a pure substance, its temperature stays nearly constant.</li>
+        <li>\(T_S < T_R\), so \(\Delta T\) is <strong>negative</strong> and a downward peak appears.</li>
+        </ul>
+
+        <h4>SITUATION 2: EXOTHERMIC EVENT</h4>
+        <ul>
+        <li>The sample releases heat and its temperature rises faster than that of the reference.</li>
+        <li>\(T_S > T_R\), so \(\Delta T\) is <strong>positive</strong> and an upward peak appears.</li>
+        </ul>
+
+        <h3>WHAT WE CAN GET FROM DTA</h3>
+        <ul>
+        <li><strong>Transition temperatures:</strong> temperatures at which thermal events occur.</li>
+        <li><strong>Nature of event:</strong>
+            <ul>
+            <li>Endothermic: melting, dehydration, many decompositions.</li>
+            <li>Exothermic: crystallization, oxidation, cross-linking.</li>
+            </ul>
+        </li>
+        <li><strong>Qualitative analysis:</strong> identification by comparison with known thermograms.</li>
+        <li><strong>Peak area (semi-quantitative):</strong> proportional to the enthalpy change.</li>
+        </ul>
+        \[
+        A = K \, \Delta H
+        \]
+        <p>Here \(A\) is the peak area and \(K\) is a calibration factor that depends on the instrument, sample and conditions.</p>
+
+        <h3>DTA CURVE AT DIFFERENT THERMAL EVENTS</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-thermal-events.png" alt="DTA curve showing glass transition, crystallization, melting, oxidation and decomposition" width="450">
+        <figcaption><strong>Fig 4.40</strong> DTA curve for different thermal events.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Glass transition \((T_g)\):</strong> a step in the baseline due to a change in heat capacity.</li>
+        <li><strong>Crystallization:</strong> exothermic peak.</li>
+        <li><strong>Melting:</strong> endothermic peak.</li>
+        <li><strong>Oxidation:</strong> exothermic peak, absent in an inert atmosphere.</li>
+        <li><strong>Decomposition:</strong> irregular changes, endothermic in this example. It can be exothermic in other materials.</li>
+        </ul>
+
+        <h3>AMORPHOUS vs CRYSTALLINE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-amorphous-crystalline.png" alt="DTA curves of amorphous and crystalline materials" width="450">
+        <figcaption><strong>Fig 4.41</strong> DTA curves of amorphous and crystalline materials.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Amorphous material:</strong> shows a step change in the baseline at \(T_g\).</li>
+        <li><strong>Crystalline material:</strong> shows a sharp endothermic melting peak at \(T_m\) (crystalline → liquid).</li>
+        </ul>
+
+        <h4>CRYSTALLIZATION ON HEATING</h4>
+        <p>Some amorphous materials crystallize on heating and then melt.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/dta-glass-crystallization-melting.png" alt="DTA curve showing glass transition, crystallization and melting" width="450">
+        <figcaption><strong>Fig 4.42</strong> Glass transition, crystallization and melting.</figcaption>
+        </figure>
+
+        <p><strong>Amorphous → \(T_g\) → crystallization \((T_c)\) → melting \((T_m)\) → melt</strong></p>
+        \[
+        T_g < T_c < T_m
+        \]
+
+        <h3>TGA vs DTA CURVE ANALYSIS</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-dta-comparison.png" alt="TG and DTA curves of the same sample" width="400">
+        <figcaption><strong>Fig 4.43</strong> Comparison of TG and DTA curves.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Decomposition (≈ 500–750 °C):</strong> TG shows a mass loss, while DTA shows an <strong>endothermic</strong> peak at ≈ 600 °C.</li>
+        <li><strong>Phase change (≈ 1000 °C):</strong> DTA shows an <strong>exothermic</strong> peak, but TG shows no mass change.</li>
+        </ul>
+        <p>TGA shows <em>whether mass changes</em>, while DTA shows <em>whether heat is absorbed or released</em>. Using both together helps identify the nature of a thermal event.</p>
+        <p>The area under a DTA peak is <strong>proportional</strong> to the enthalpy change:</p>
+        \[
+        A = K \, \Delta H
+        \]
+
+        <h3>USES OF DTA</h3>
+        <ul>
+        <li><strong>Polymer science:</strong> characterizing polymers, curing of resins and thermal degradation.</li>
+        <li><strong>Pharmaceuticals:</strong> analysing drug purity and stability, and quality control.</li>
+        <li><strong>Inorganic materials:</strong> studying phase transitions in ceramics, minerals and metals, and identifying impurities.</li>
+        <li><strong>Food science:</strong> starch gelatinization, fat melting and protein denaturation.</li>
+        <li><strong>Materials research:</strong> quality control of cement, thermal stability, decomposition mechanisms and reaction kinetics.</li>
+        </ul>
+
+        <h3>ADVANTAGES OF DTA</h3>
+        <ul>
+        <li>Can be used at very high temperatures.</li>
+        <li>Sensitive in detecting thermal events.</li>
+        <li>Characteristic transition or reaction temperatures can be accurately determined.</li>
+        </ul>
+
+        <h3>LIMITATIONS OF DTA</h3>
+        <ul>
+        <li>The accuracy of \(\Delta T\) is limited (about 2–3 °C).</li>
+        <li>Very small changes in \(\Delta T\) are difficult to detect and quantify.</li>
+        <li>Differences in thermal properties and heat flow between sample and reference reduce sensitivity.</li>
+        <li>Enthalpy measurement is only semi-quantitative.</li>
+        </ul>
+
+        <hr>
+    </div>
+</body>

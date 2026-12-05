@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Cathodoluminescence</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="11.html" rel="prev">\(\leftarrow\) Luminescence</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="13.html" rel="next">Quantum Yield and FRET \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Cathodoluminescence</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>CATHODOLUMINESCENCE (CL)</h3>
+
+        <p>Cathodoluminescence is the emission of light from a material when it is excited by a <strong>high-energy electron beam</strong>.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/photoluminescence-vs-cathodoluminescence.png" alt="Excitation by light in PL and by electrons in CL" width="450">
+        <figcaption><strong>Fig 12.1</strong> Photoluminescence and cathodoluminescence.</figcaption>
+        </figure>
+
+        <h4>PHOTOLUMINESCENCE (PL)</h4>
+        <ul>
+        <li><strong>Excitation source:</strong> light (photons).</li>
+        <li>Light excites the material, and it emits light.</li>
+        </ul>
+
+        <h4>CATHODOLUMINESCENCE (CL)</h4>
+        <ul>
+        <li><strong>Excitation source:</strong> high-energy electrons.</li>
+        <li>The electron beam excites the material, and it emits light.</li>
+        </ul>
+
+        <h4>HOW CL WORKS</h4>
+        <p>Incident electrons lose energy inside the material and create many <strong>electron-hole pairs</strong>. Some of these recombine radiatively and emit photons.</p>
+        \[
+        e^-_{\text{beam}} \rightarrow \text{electron-hole pairs} \rightarrow h\nu
+        \]
+
+        <h4>KEY FEATURES OF CL</h4>
+        <ul>
+        <li>Usually performed inside an <strong>electron microscope</strong> (SEM or TEM).</li>
+        <li>Offers much <strong>higher spatial resolution</strong> than conventional PL, so emission can be mapped across small features.</li>
+        <li>Can excite <strong>wide band gap materials</strong> without a UV laser.</li>
+        <li>Useful for locating defects and studying individual nanostructures.</li>
+        <li>The electron beam may damage or charge sensitive and insulating samples.</li>
+        </ul>
+        <h3>INTERACTION OF ELECTRON BEAM WITH MATTER</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/electron-beam-matter-interaction.png" alt="Signals produced when an electron beam strikes a material" width="450">
+        <figcaption><strong>Fig 4.20</strong> Signals from electron beam interaction with matter.</figcaption>
+        </figure>
+
+        <p>When a high-energy electron beam strikes a material, several signals are produced, each giving different information.</p>
+
+        <h4>SECONDARY ELECTRONS (SE)</h4>
+        <ul>
+        <li>Electrons <strong>of the sample</strong> ejected by the incident beam.</li>
+        <li>Low energy (typically &lt; 50 eV), so they escape only from near the surface.</li>
+        <li>Used in SEM to image <strong>surface topography</strong>.</li>
+        </ul>
+
+        <h4>BACKSCATTERED ELECTRONS (BSE)</h4>
+        <ul>
+        <li><strong>Incident beam electrons</strong> that are scattered back out of the sample.</li>
+        <li>Heavier elements backscatter more, giving <strong>compositional (atomic number) contrast</strong> in SEM.</li>
+        </ul>
+
+        <h4>X-RAYS (EDX)</h4>
+        <p>Characteristic X-rays are used in <strong>Energy-Dispersive X-ray spectroscopy (EDX)</strong> for elemental analysis.</p>
+
+        <h4>LIGHT EMISSION (CL)</h4>
+        <p>Radiative recombination of electron-hole pairs produces <strong>cathodoluminescence</strong>.</p>
+
+        <h4>TRANSMITTED ELECTRONS</h4>
+        <p>If the sample is thin enough, electrons pass through it. These are used in <strong>TEM</strong> (Transmission Electron Microscopy) and <strong>STEM</strong> (Scanning Transmission Electron Microscopy).</p>
+
+        <h4>ELECTRON BEAM PENETRATION VOLUME</h4>
+        <figure style="text-align:center;">
+        <img src="img/electron-beam-penetration-volume.png" alt="Penetration volume at low and high accelerating voltage" width="300">
+        <figcaption><strong>Fig 4.21</strong> Penetration volume at low and high voltage.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Low voltage:</strong> shallow, small interaction volume, giving more surface-sensitive information.</li>
+        <li><strong>High voltage:</strong> deeper, larger interaction volume, probing more of the bulk but usually with lower spatial resolution for BSE, X-ray and CL signals in thick samples.</li>
+        </ul>
+
+        <h3>INTERACTION VOLUMES FOR VARIOUS EVENTS</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/electron-interaction-volumes.png" alt="Depths from which different electron beam signals originate" width="450">
+        <figcaption><strong>Fig 4.22</strong> Interaction volumes of different signals.</figcaption>
+        </figure>
+
+        <p>The electrons spread out inside the sample in a roughly <strong>teardrop-shaped</strong> volume. Different signals escape from different depths.</p>
+
+        <h4>SIGNALS FROM SHALLOW TO DEEP</h4>
+        <ul>
+        <li><strong>Auger electrons (AE):</strong> from the top few atomic layers; used for surface composition analysis.</li>
+        <li><strong>Secondary electrons (SE):</strong> from the near-surface region; give surface topography.</li>
+        <li><strong>Backscattered electrons (BSE):</strong> from deeper inside; give compositional contrast.</li>
+        <li><strong>Characteristic X-rays:</strong> from a larger, deeper volume; used for elemental analysis (EDX).</li>
+        <li><strong>Cathodoluminescence (CL):</strong> can come from a similar or even larger volume; gives optical and defect information.</li>
+        </ul>
+
+        <p>Signals from a <strong>smaller volume</strong> generally give <strong>better spatial resolution</strong>. In CL, diffusion of carriers before recombination can further reduce the resolution.</p>
+
+        <h4>THIN SAMPLES: TRANSMITTED ELECTRONS</h4>
+        <ul>
+        <li><strong>Unscattered (direct) electrons:</strong> pass through without significant interaction.</li>
+        <li><strong>Elastic scattering:</strong> direction changes with negligible energy loss; important for electron diffraction.</li>
+        <li><strong>Inelastic scattering:</strong> electrons lose energy to the sample; used in Electron Energy Loss Spectroscopy (EELS).</li>
+        </ul>
+
+        <p><strong>Note:</strong> the interaction volume increases with <strong>accelerating voltage</strong> and decreases for materials of higher <strong>atomic number</strong> and density.</p>
+
+        <h3>PRINCIPLE OF CATHODOLUMINESCENCE (CL)</h3>
+
+        <p>Cathodoluminescence is the emission of light from a material following excitation by a <strong>high-energy electron beam</strong>.</p>
+
+        <p><strong>High-energy electron beam → excitation → excited electronic states → relaxation/recombination → photon emission (CL)</strong></p>
+
+        <figure style="text-align:center;">
+        <img src="img/cl-principle-band-diagram.png" alt="Excitation and recombination in cathodoluminescence" width="450">
+        <figcaption><strong>Fig 4.23</strong> Principle of cathodoluminescence.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Excitation:</strong> the beam transfers energy to the material, exciting electrons from the VB to the CB.</li>
+        <li><strong>Relaxation:</strong> the carriers lose excess energy and move to the band edges or defect states.</li>
+        <li><strong>Recombination:</strong> electrons recombine with holes, and radiative events emit photons.</li>
+        </ul>
+
+        <p>For band-edge emission:</p>
+        \[
+        h\nu \approx E_g
+        \]
+        <p>Emission through defect states has \(h\nu < E_g\). Since the beam energy (keV) is much larger than \(E_g\) (a few eV), one incident electron can create many electron-hole pairs.</p>
+
+        <h3>INSTRUMENTATION</h3>
+
+        <p>CL is commonly coupled with a <strong>Scanning Electron Microscope (SEM)</strong>, with an additional optical collection and detection system. The electron beam excites the sample, and the <strong>emitted light</strong> is detected.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/cl-instrument-components.png" alt="SEM combined with light collection and detection" width="450">
+        <figcaption><strong>Fig 4.24</strong> Components of a CL instrument.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Electron source and column:</strong> produce and focus the electron beam.</li>
+        <li><strong>Vacuum chamber:</strong> holds the sample.</li>
+        <li><strong>Light collection:</strong> a polished mirror.</li>
+        <li><strong>Light detection:</strong> PMT, camera or spectrometer.</li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/cl-sem-optical-setup.png" alt="Schematic of an SEM-based CL setup" width="500">
+        <figcaption><strong>Fig 4.25</strong> Schematic of an SEM-CL setup.</figcaption>
+        </figure>
+
+        <h4>MAIN PARTS</h4>
+        <ul>
+        <li><strong>Parabolic mirror:</strong> collects light from the sample at its focus and directs it as a nearly parallel beam to the spectrometer.</li>
+        <li><strong>Spectrometer:</strong> uses a diffraction grating to separate the light by wavelength.</li>
+        <li><strong>CCD:</strong> records the spectrum for <strong>spectral analysis</strong>.</li>
+        <li><strong>PMT (photomultiplier tube):</strong> detects weak light for <strong>CL mapping</strong> as the beam scans the sample.</li>
+        <li><strong>Electron detector:</strong> collects secondary electrons to form the SEM image.</li>
+        <li><strong>Cooling stage (5–300 K):</strong> low temperatures reduce thermal broadening and non-radiative losses.</li>
+        <li><strong>EBIC (Electron Beam Induced Current):</strong> a complementary measurement of the current generated by the beam, useful for studying junctions and defects.</li>
+        </ul>
+
+        <p>Compared with a standard SEM, the key additions are the <strong>light collection mirror</strong>, <strong>spectrometer</strong> and <strong>light detectors</strong>.</p>
+
+        <h3>AN EXAMPLE OF CL IMAGING</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/sem-vs-cl-image.png" alt="SEM and CL images of the same particle" width="450">
+        <figcaption><strong>Fig 4.26</strong> The same sample viewed by SEM and CL.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>SEM:</strong> shows the physical shape and surface morphology of the particle.</li>
+        <li><strong>CL:</strong> shows the distribution of luminescence, revealing different regions and giving hints about internal structure.</li>
+        </ul>
+        <p>A region that looks uniform in SEM may show distinct <strong>zones or bands</strong> in CL, arising from variations in defects, impurities or growth conditions.</p>
+
+        <h3>CL IMAGING: MAPPING</h3>
+
+        <p>In CL mapping, the electron beam scans the sample point by point, and the emitted light intensity is recorded at each position.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/quartz-sandstone-optical.png" alt="Optical image of quartz sandstone" width="300">
+        <figcaption><strong>Fig 4.27</strong> Normal optical image of quartz sandstone.</figcaption>
+        </figure>
+
+        <figure style="text-align:center;">
+        <img src="img/quartz-sandstone-sem-cl.png" alt="SEM and CL images of quartz sandstone" width="300">
+        <figcaption><strong>Fig 4.28</strong> SEM and CL images of quartz sandstone.</figcaption>
+        </figure>
+
+        <ul>
+        <li>CL can reveal <strong>microstructure, grains and cracks</strong>.</li>
+        <li>Grains that look similar in SEM can differ strongly in CL brightness.</li>
+        <li>These differences can reflect different defect or impurity contents and formation histories.</li>
+        </ul>
+
+        <h3>ADDITIONAL EXAMPLES</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/cl-zoning-nitrogen-profiles.png" alt="CL images of zoned crystals with nitrogen concentration profiles" width="500">
+        <figcaption><strong>Fig 4.29</strong> CL zoning and nitrogen concentration profiles.</figcaption>
+        </figure>
+
+        <ul>
+        <li>CL images reveal <strong>growth zones</strong> within the crystals, seen as bands of different brightness and colour.</li>
+        <li>The marked points show where <strong>nitrogen concentration</strong> (ppm) was measured.</li>
+        <li>The profiles show that nitrogen content can vary considerably between zones. In sample a), it is below the detection limit.</li>
+        <li>CL brightness alone does not give the nitrogen concentration, since other defects and quenching also affect emission.</li>
+        </ul>
+
+        <h3>SPATIALLY RESOLVED CL SPECTROSCOPY</h3>
+
+        <p>A CL spectrum is recorded from a <strong>selected region</strong> of the sample, linking emission properties to position.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/zircon-sem-cl-regions.png" alt="SEM and CL images of zircon with seven marked regions" width="450">
+        <figcaption><strong>Fig 4.30</strong> SEM and CL images of zircon \((\text{ZrSiO}_4)\).</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>SEM:</strong> shows a fairly uniform surface with a few cracks and pits.</li>
+        <li><strong>CL:</strong> reveals distinct concentric zones that are not evident in the SEM image.</li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/zircon-cl-spectra.png" alt="CL spectra from seven regions of zircon" width="400">
+        <figcaption><strong>Fig 4.31</strong> CL spectra from different regions. Source: Delmic.</figcaption>
+        </figure>
+
+        <h4>OBSERVATIONS</h4>
+        <ul>
+        <li>All regions show <strong>broad emission</strong> across the visible range, but the spectral shapes differ.</li>
+        <li>Some regions, especially region 6, show additional <strong>sharp peaks</strong>.</li>
+        <li>Broad bands are commonly associated with defects, while sharp lines in zircon are typically due to <strong>rare-earth ion impurities</strong>.</li>
+        </ul>
+
+        <p><strong>Same material → different regions → different CL spectra → different luminescence properties.</strong></p>
+
+        <p>The material is therefore <strong>not electronically uniform</strong>.</p>
+
+        <p><strong>Note:</strong> the spectra are normalized and vertically offset for clarity, so their heights should not be used to compare absolute CL intensity between regions.</p>
+
+        <h3>APPLICATIONS</h3>
+
+        <p>Cathodoluminescence (CL) microscopy and spectroscopy combine high-resolution electron excitation with optical detection to analyze materials across several fields:</p>
+
+        <ul>
+            <li>
+                <strong>Geology — <em>Rock analysis:</em></strong> Maps mineral phases, trace element distributions, crystal growth zoning, and internal defects in geological samples that cannot be distinguished with conventional optical microscopy.
+            </li>
+            <li>
+                <strong>Materials science — <em>Light-emitting properties of materials:</em></strong> Characterizes bandgap energies, emission spectra (from UV to near-infrared), dopant activation, and spatial defects in semiconductors and phosphors such as GaN, ZnO, InGaN, CdS, GaAs, InP, SiO<sub>2</sub>:Er<sup>3+</sup>, and YAG:Ce<sup>3+</sup>.
+            </li>
+            <li>
+                <strong>Photonics — <em>Optical properties at the nanoscale:</em></strong> Visualizes localized surface plasmon resonances, standing waveguide modes (e.g., along nanorods at specific wavelengths), and resonant microcavity modes with spatial resolution far beyond the optical diffraction limit.
+            </li>
+            <li>
+                <strong>Biology — <em>Imaging:</em></strong> Enables high-resolution, nanoscale imaging of biological tissues and cellular structures using targeted luminescent nanoprobes with minimal background autofluorescence.
+            </li>
+        </ul>
+
+        <h3>CL OF TISSUE-ISOLATED COLLAGEN</h3>
+
+        <p>Cathodoluminescence enables <strong>label-free</strong> nanoscale optical imaging of biological tissues by detecting the intrinsic luminescence (auto-CL) emitted directly by biomolecules such as collagen under electron-beam excitation.</p>
+
+        <ul>
+        <li>
+            <strong>SEM (a):</strong> Captures the high-resolution surface morphology and physical network of tissue-isolated collagen fibrils.
+        </li>
+        <li>
+            <strong>CL intensity (b):</strong> Maps the total panchromatic CL emission across the exact same field of view, showing that the collagen fibrils produce strong endogenous luminescence without external fluorescent dyes or stains.
+        </li>
+        <li>
+            <strong>CL spectral color map (c):</strong> Encodes emission intensities from three spectral bands—blue (\(\sim 380\text{–}430\text{ nm}\)), green (\(\sim 440\text{–}540\text{ nm}\)), and red (\(\sim 600\text{–}700\text{ nm}\))—into a false-color image to reveal nanoscale optical heterogeneity across the fiber network.
+        </li>
+        <li>
+            <strong>CL spectral information at various points:</strong> Full emission spectra (\(300\text{–}800\text{ nm}\)) recorded at specific nanoscale locations (<strong>1</strong>, <strong>2</strong>, and <strong>3</strong>) show distinct peak shifts and relative band intensities, reflecting local variations in collagen molecular structure, cross-linking, and biochemical microenvironment.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/cl-tissue-isolated-collagen.png" alt="SEM, CL intensity, CL spectral color map, and point spectra of collagen" width="500">
+        <figcaption><strong>Fig 12.</strong> Correlated SEM (a), CL intensity (b), spectral color map (c), and localized CL emission spectra of tissue-isolated collagen (<em>Commun. Biol.</em> 2019, 2, 69).</figcaption>
+        </figure>
+
+        <h3>ADVANTAGES OF CATHODOLUMINESCENCE</h3>
+
+        <p>Cathodoluminescence (CL) combines the spatial precision of an electron microscope with optical spectroscopy, offering several key experimental advantages:</p>
+
+        <ul>
+        <li>
+            <strong>Can be measured simultaneously with SEM:</strong> Optical emission is collected at the exact same time as secondary or backscattered electron signals, directly linking luminescence to surface topography.
+        </li>
+        <li>
+            <strong>Probe-less and contactless technique:</strong> Excitation relies on a focused electron beam in vacuum rather than physical near-field tips or electrical contacts, avoiding mechanical damage or surface contamination.
+        </li>
+        <li>
+            <strong>Broadband excitation (UV to IR) without needing a laser:</strong> High-energy electrons excite electronic transitions across a wide energy spectrum at once, eliminating the need for multiple tunable lasers to study wide-bandgap materials.
+        </li>
+        <li>
+            <strong>Nanoscale excitation resolution:</strong> Because an electron beam can be focused to a few nanometers, CL bypasses the optical diffraction limit and resolves sub-wavelength optical features.
+        </li>
+        <li>
+            <strong>Tunable electron penetration using voltage:</strong> Adjusting the accelerating voltage controls the electron interaction volume, enabling non-destructive depth profiling from the near-surface into the bulk.
+        </li>
+        <li>
+            <strong>Fast scanning enabled by SEM:</strong> Utilizes standard SEM beam-deflection coils for rapid raster scanning, allowing quick panchromatic imaging and hyperspectral mapping.
+        </li>
+        <li>
+            <strong>Correlation with other imaging techniques simultaneously:</strong> Can be paired concurrently with SEM, EDS (chemical composition), or EBSD (crystallography) to correlate optical, structural, and elemental properties at the exact same location.
+        </li>
+        </ul>
+
+        <h3>LIMITATIONS</h3>
+
+        <p>Despite its high spatial resolution, cathodoluminescence has practical and physical constraints related to electron-beam excitation and vacuum operation:</p>
+
+        <ul>
+        <li>
+            <strong>Requires solid, vacuum-stable samples:</strong> Measurements occur inside a high-vacuum SEM chamber, so liquids, volatile compounds, and hydrated materials cannot be analyzed without specialized environmental cells or fixation.
+        </li>
+        <li>
+            <strong>Electron beam can damage or heat sensitive samples:</strong> High-energy electron bombardment can cause local heating, bond breaking, or structural degradation, especially in organic materials, polymers, and biological tissues.
+        </li>
+        <li>
+            <strong>Inefficient for metals due to free electrons:</strong> In bulk metals, excited charge carriers rapidly lose energy via non-radiative free-electron scattering rather than photon emission (aside from weak coherent plasmonic radiation).
+        </li>
+        <li>
+            <strong>Provides mostly qualitative compositional information:</strong> Because luminescence intensity is strongly affected by non-radiative defects and light-extraction efficiency, CL rarely yields exact quantitative dopant or elemental concentrations on its own.
+        </li>
+        <li>
+            <strong>Limited depth of excitation:</strong> Electron penetration is restricted to a shallow interaction volume (typically a few nanometers to a few micrometers depending on beam energy), preventing deep bulk analysis.
+        </li>
+        <li>
+            <strong>Complex spectral interpretation:</strong> Broad emission bands from different point defects, impurities, and structural dislocations frequently overlap, making peak assignment difficult without cryogenic cooling or complementary techniques.
+        </li>
+        <li>
+            <strong>Signal degradation over time:</strong> Prolonged electron exposure can reduce luminescence intensity due to beam-induced defect creation (quenching), carbon contamination buildup, or surface charging in insulating samples.
+        </li>
+        <li>
+            <strong>Requires complex instrumentation:</strong> Integrating high-collection-efficiency parabolic mirrors, optical feedthroughs, and sensitive spectrometers into a high-vacuum SEM column adds significant system complexity and cost.
+        </li>
+        </ul>
+
+        <hr>
+    </div>
+</body>

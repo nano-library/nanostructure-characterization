@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Surface Plasmon Resonance</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="14.html" rel="prev">\(\leftarrow\) DLS</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="16.html" rel="next">Absorption, Infrared and Raman Spectroscopy \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Surface Plasmon Resonance</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>WHAT IS A SURFACE PLASMON?</h3>
+
+        <p>A <strong>surface plasmon</strong> is a coherent, collective oscillation of free conduction electrons localized at the boundary between a noble metal (such as \(\text{Au}\) or \(\text{Ag}\)) and a dielectric medium, driven by the oscillating electric field of incident electromagnetic radiation:</p>
+
+        <ol>
+        <li>
+            <strong>Incident light:</strong> Transverse electromagnetic radiation—consisting of mutually perpendicular oscillating electric and magnetic fields—impinges on a metal surface rich in free conduction electrons.
+        </li>
+        <li>
+            <strong>Electric field interaction:</strong> The alternating electric field of the incident light exerts a Coulomb force on the delocalized conduction electrons, displacing them relative to the fixed positive metal ion lattice.
+        </li>
+        <li>
+            <strong>Collective electron oscillation (Surface plasmon):</strong> Electrostatic restoring forces pull the displaced electron cloud back, establishing a propagating longitudinal charge-density wave (alternating \(+\) and \(-\) surface charge regions) known as a <em>surface plasmon</em>.
+        </li>
+        <li>
+            <strong>Surface Plasmon Resonance (SPR):</strong> At the resonance condition, incident photons couple efficiently into the collective electron oscillations, producing <em>Surface Plasmon Resonance (SPR)</em>—characterized by strong optical absorption/scattering and intense electromagnetic field confinement at the metal surface.
+        </li>
+        </ol>
+
+        <figure style="text-align:center;">
+        <img src="img/what-is-surface-plasmon.png" alt="Schematic of electromagnetic wave interacting with free conduction electrons on a metal surface to produce surface plasmon resonance" width="500">
+        <figcaption><strong>Fig.</strong> Interaction of incident electromagnetic radiation with free conduction electrons at a metal surface (\(\text{Au}\), \(\text{Ag}\)) leading to collective electron oscillations and Surface Plasmon Resonance (SPR).</figcaption>
+        </figure>
+
+        <h4>DO ALL METALS WITH FREE CONDUCTION ELECTRONS EXHIBIT SPR?</h4>
+
+        <p>Although possessing free conduction electrons is a <strong>necessary</strong> condition, it is <strong>not sufficient</strong> to produce a strong, well-defined SPR band in the UV-visible spectrum[cite: 36]. Sustaining sharp collective oscillations requires both a negative real dielectric permittivity (\(\varepsilon_1 &lt; 0\)) and minimal optical damping (a small imaginary dielectric component, \(\varepsilon_2\)) to prevent rapid energy dissipation via interband electronic transitions:</p>
+
+        <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%; text-align:left;">
+        <thead>
+            <tr>
+            <th>Metal</th>
+            <th>SPR Behavior</th>
+            <th>Typical SPR Region</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="background-color:#fff5f5;">
+            <td><strong>Ag</strong></td>
+            <td><strong>Strong and sharp SPR</strong></td>
+            <td>\(\sim 400\text{-}450\text{ nm}\)</td>
+            </tr>
+            <tr style="background-color:#fff5f5;">
+            <td><strong>Au</strong></td>
+            <td><strong>Strong and visible SPR</strong></td>
+            <td>\(\sim 520\text{-}560\text{ nm}\)</td>
+            </tr>
+            <tr>
+            <td><strong>Cu</strong></td>
+            <td>Observable broader SPR</td>
+            <td>\(\sim 560\text{-}600\text{ nm}\)</td>
+            </tr>
+            <tr>
+            <td><strong>Al</strong></td>
+            <td>SPR in UV region</td>
+            <td>\(\sim 200\text{-}300\text{ nm}\)</td>
+            </tr>
+            <tr>
+            <td><strong>Pt, Ni</strong></td>
+            <td>Weak, highly damped SPR</td>
+            <td>Not distinct</td>
+            </tr>
+            <tr>
+            <td><strong>Fe</strong></td>
+            <td>No clear SPR in UV-vis</td>
+            <td>—[cite: 36]</td>
+            </tr>
+        </tbody>
+        </table>
+
+        <ul>
+        <li>
+            <strong>Silver (\(\text{Ag}\)) and Gold (\(\text{Au}\)) — Ideal plasmonic metals:</strong> Both exhibit minimal interband damping and low optical losses in the visible range, yielding sharp, intense SPR peaks (\(\sim 400\text{-}450\text{ nm}\) for \(\text{Ag}\) and \(\sim 520\text{-}560\text{ nm}\) for \(\text{Au}\)).
+        </li>
+        <li>
+            <strong>Copper (\(\text{Cu}\)) and Aluminum (\(\text{Al}\)):</strong> Copper displays a visible plasmon resonance (\(\sim 560\text{-}600\text{ nm}\)) broadened by interband transitions, whereas aluminum's high free-electron density shifts its SPR into the ultraviolet region (\(\sim 200\text{-}300\text{ nm}\)).
+        </li>
+        <li>
+            <strong>Transition metals (\(\text{Pt}\), \(\text{Ni}\), \(\text{Fe}\)):</strong> Strong \(d\)-band interband absorption heavily damps collective electron oscillations, resulting in weak, broad, or undetectable SPR features in the UV-visible spectrum[cite: 36].
+        </li>
+        </ul>
+
+        <h4>CONDITIONS FOR SPR</h4>
+
+        <p>Exciting a sustained Surface Plasmon Resonance requires satisfying four fundamental material and optical conditions:</p>
+
+        <ol>
+        <li>
+            <strong>Suitable metal:</strong>
+            <ul>
+            <li>The metal must possess free conduction electrons capable of collective oscillation.</li>
+            <li>It must exhibit sufficiently low optical and ohmic losses (such as gold and silver) so that plasmon oscillations are not overdamped.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Dielectric medium:</strong>
+            <ul>
+            <li>SPR requires an interface between a metal (\(\varepsilon_m &lt; 0\)) and an adjacent dielectric medium (\(\varepsilon_d &gt; 0\), such as air, water, or glass).</li>
+            <li>The dielectric constant (\(\varepsilon_d\)) measures how a material responds to an applied electric field through polarization; changes in the surrounding refractive index alter the resonance condition, enabling label-free SPR sensing.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Frequency matching:</strong>
+            <ul>
+            <li>The frequency of incident light must match the natural resonant frequency of the surface plasmon oscillations (satisfying \(\varepsilon_m(\omega) + \varepsilon_d = 0\) at a planar metal-dielectric interface).</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Momentum matching:</strong>
+            <ul>
+            <li>Required for exciting propagating <em>surface plasmon polaritons (SPPs)</em> in thin-film SPR configurations.</li>
+            <li>Because an SPP possesses greater momentum (\(k_{\text{sp}}\)) than a free-space photon (\(k_0 = \omega/c\)) of the same frequency, the in-plane momentum of incident photons must be increased to match that of the surface plasmon.</li>
+            <li>A high-refractive-index <strong>prism</strong> (attenuated total reflection) or a periodic <strong>diffraction grating</strong> is used to achieve momentum matching (\(k_x = k_{\text{sp}}\))[cite: 37].</li>
+            </ul>
+        </li>
+        </ol>
+
+        <h4>MOMENTUM MISMATCH AND PRISM-BASED SPR SETUP</h4>
+
+        <p>Simply shining light directly onto a planar metal surface from air or a low-index medium cannot excite propagating surface plasmons because of a fundamental <strong>momentum (wavevector) mismatch</strong> between free-space photons and surface plasmon polaritons:</p>
+
+        \[
+        k_{\text{sp}} = \frac{\omega}{c}\sqrt{\frac{\varepsilon_m \varepsilon_d}{\varepsilon_m + \varepsilon_d}} > k_0 \sin\theta
+        \]
+
+        <ul>
+        <li>
+            <strong>Momentum mismatch:</strong> At any given optical frequency (\(\omega\)), a surface plasmon bound to a metal-dielectric interface carries a larger in-plane wavevector (\(k_{\text{sp}}\)) than an incident free-space photon (\(k_0 = \omega/c\)), preventing direct optical coupling.
+        </li>
+        <li>
+            <strong>Prism-based SPR setup (Kretschmann configuration):</strong> Passing p-polarized incident light through a high-refractive-index prism (\(n_p\)) onto a thin noble metal film (\(\text{Au}\), \(\sim 50\text{ nm}\)) increases the photon's in-plane momentum component (\(k_x = \frac{\omega}{c} n_p \sin\theta\)). Under total internal reflection, an evanescent electromagnetic field penetrates the thin gold layer and excites collective surface plasmon oscillations at the outer metal-dielectric interface[cite: 38].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/prism-based-spr-setup.png" alt="Momentum mismatch schematic and Kretschmann prism-based SPR setup with thin gold film" width="480">
+        <figcaption><strong>Fig.</strong> Illustration of the photon-plasmon momentum mismatch and the prism-based (Kretschmann) SPR configuration used to couple incident light into surface plasmons at the metal-dielectric interface[cite: 38].</figcaption>
+        </figure>
+
+        <h4>RESONANCE CONDITION IN SPR</h4>
+
+        <p>In a prism-coupled SPR setup, scanning the incident angle (\(\theta\)) varies the in-plane momentum of the evanescent wave until it matches the momentum of the surface plasmon at the outer gold-dielectric interface:</p>
+
+        \[
+        k_x = \frac{\omega}{c} n_p \sin\theta_{\text{res}} = k_{\text{sp}} = \frac{\omega}{c}\sqrt{\frac{\varepsilon_m n_d^2}{\varepsilon_m + n_d^2}}
+        \]
+
+        <ul>
+        <li>
+            <strong>Resonance angle (\(\theta_{\text{res}}\)) and reflectance dip:</strong> When the incident angle reaches the exact resonance condition, photon energy is resonantly absorbed to drive surface plasmon oscillations rather than being reflected, producing a sharp minimum (dip) in the reflected light intensity curve.
+        </li>
+        <li>
+            <strong>Why SPR occurs at the gold-dielectric interface:</strong> Surface plasmon resonance takes place at the outer gold-dielectric interface (and not the inner gold-prism interface) because the lower refractive index of the dielectric medium (\(n_d < n_p\)) establishes a surface plasmon momentum condition that the prism-coupled incoming light can match.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/spr-resonance-condition-curve.png" alt="Variable-angle prism SPR setup and reflected light intensity plot showing a sharp resonance dip at angle theta" width="500">
+        <figcaption><strong>Fig.</strong> Angular interrogation in a prism-based SPR setup showing the characteristic sharp dip in reflected light intensity at the resonance angle \(\theta\).</figcaption>
+        </figure>
+
+        <h4>REFRACTIVE INDEX SENSING IN SPR (MOLECULAR BINDING)</h4>
+
+        <p>Because the evanescent field of a surface plasmon extends into the adjacent dielectric medium (typically within \(\sim 100\text{-}300\text{ nm}\) of the gold film), SPR operates as a real-time, label-free biosensor that detects molecular binding through changes in the local refractive index (\(n_d\)):</p>
+
+        <ul>
+        <li>
+            <strong>Before binding (Lower \(n_d = n_1\)):</strong> Capture receptors (e.g., antibodies) immobilized on the gold surface are bathed in a buffer of baseline refractive index \(n_1\), yielding a baseline reflectance minimum at incident angle \(\theta_{\text{res}}(n_1)\).
+        </li>
+        <li>
+            <strong>After binding (Higher \(n_d = n_2 > n_1\)):</strong> Specific binding of target analyte molecules to the surface receptors displaces lower-index solvent near the metal interface and increases the local refractive index (\(n_d \uparrow\)).
+        </li>
+        <li>
+            <strong>Angular shift (\(\Delta\theta\)):</strong> Increasing the local refractive index raises the surface plasmon wavevector (\(k_{\text{sp}}\)), requiring a larger incident angle to satisfy momentum matching and shifting the SPR dip to a higher angle (\(\Delta\theta = \theta_{\text{res}}(n_2) - \theta_{\text{res}}(n_1)\)) proportional to the amount of bound analyte.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/spr-binding-refractive-index-shift.png" alt="Schematic of molecular binding increasing local refractive index on gold and shifting the SPR reflectance dip by delta theta" width="480">
+        <figcaption><strong>Fig.</strong> Increase in local refractive index (\(n_d\)) upon analyte binding to surface-immobilized receptors on gold and the resulting positive shift (\(\Delta\theta\)) in the SPR resonance angle.</figcaption>
+        </figure>
+
+
+        <h4>SURFACE PLASMON RESONANCE SETUP AND SENSORGRAM</h4>
+
+        <p>An experimental SPR biosensor integrates Kretschmann prism coupling with a microfluidic flow cell to monitor molecular binding at a functionalized gold interface in real time, generating both angular reflectance spectra and time-resolved response curves:</p>
+
+        <ul>
+        <li>
+            <strong>Optical and Microfluidic Architecture:</strong> P-polarized monochromatic light enters a high-refractive-index prism and undergoes total internal reflection at the back of a thin gold-coated <strong>chip surface</strong>, while a microfluidic channel delivers aqueous solutions across immobilized capture receptors on the opposite face.
+        </li>
+        <li>
+            <strong>Baseline State — Buffer (A):</strong> Flowing running <strong>buffer (A)</strong> over the receptor-modified chip maintains a constant interfacial refractive index, establishing a baseline reflectance dip at angle <strong>A</strong> and a steady baseline signal over time.
+        </li>
+        <li>
+            <strong>Binding State — Analyte (B):</strong> Introducing the target <strong>analyte (B)</strong> into the flow channel leads to specific binding with the surface receptors, increasing the local refractive index and shifting the reflected light minimum from angle <strong>A</strong> to a larger resonance angle <strong>B</strong>.
+        </li>
+        <li>
+            <strong>Actual Instrumental Signal Plot (Sensorgram):</strong> Monitoring the resonance shift (or reflected intensity change) continuously as a function of <strong>time</strong> yields a real-time <strong>response signal</strong> curve (sensorgram)—rising during the association phase from <strong>A</strong> to <strong>B</strong>—which allows quantitative determination of analyte concentration and binding kinetics (\(k_{\text{on}}, k_{\text{off}}\))[cite: 41].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/spr-setup-instrumental-sensorgram.png" alt="SPR instrumental setup showing prism, gold chip surface, buffer and analyte microfluidic channels, time-resolved response sensorgram, and angular reflectance shift" width="500">
+        <figcaption><strong>Fig.</strong> Prism-based microfluidic SPR setup comparing buffer baseline (<strong>A</strong>) and analyte binding (<strong>B</strong>), along with the actual instrumental response sensorgram and angular reflectance curves[cite: 41].</figcaption>
+        </figure>
+
+        <h4>TYPES OF BIOMOLECULES USED FOR SPR</h4>
+
+        <p>To achieve selective, label-free biosensing, the gold sensor chip is coated with a functional linker layer (such as a self-assembled monolayer) that anchors specific biorecognition probes capable of capturing target analytes from solution:</p>
+
+        <ul>
+        <li>
+            <strong>Short nucleotide (Oligonucleotide probe):</strong> Single-stranded DNA or RNA oligomers immobilized via a terminal linker (e.g., thiol or biotin) to detect complementary genetic sequences via specific base-pair hybridization.
+        </li>
+        <li>
+            <strong>Antibody:</strong> Y-shaped immunoglobulin proteins tethered to the functionalized chip surface, providing high specificity and binding affinity for capturing antigens, protein biomarkers, toxins, or whole pathogens.
+        </li>
+        <li>
+            <strong>DNA (Structured / Hairpin DNA &amp; Aptamers):</strong> Folded stem-loop (hairpin) DNA probes or single-stranded DNA aptamers that undergo target-induced conformational switching or selectively recognize small molecules, metal ions, and proteins with high chemical stability and surface regenerability[cite: 42].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/spr-biomolecules-immobilized.png" alt="Three types of capture biomolecules immobilized on an SPR sensor chip: short nucleotide, antibody, and stem-loop DNA" width="460">
+        <figcaption><strong>Fig.</strong> Common biorecognition molecules immobilized on a functionalized gold SPR chip surface: short single-stranded nucleotides, antibodies, and structured stem-loop DNA[cite: 42].</figcaption>
+        </figure>
+
+        <h4>SPR DETECTION FORMATS: DIRECT ANALYTE VS. SECONDARY ANTIBODY ASSAY</h4>
+
+        <p>Depending on the molecular weight and concentration of the target biomolecule, SPR immunoassays employ either direct capture or a secondary-antibody sandwich strategy to generate a measurable interfacial refractive-index shift:</p>
+
+        <ul>
+        <li>
+            <strong>Detection of analyte (Direct assay):</strong> Target analyte molecules in solution interact with and bind directly to primary antibodies immobilized on the functionalized gold chip surface. Because the angular resonance shift (\(\Delta\theta\)) scales directly with the mass of bound biomolecules, single-step direct detection works effectively for medium-to-large macromolecules and pathogens.
+        </li>
+        <li>
+            <strong>Detection of secondary antibody (Sandwich / amplification assay):</strong> After the immobilized primary antibody captures the analyte, a secondary antibody is introduced to bind a distinct epitope on the captured target. Adding the secondary antibody substantially increases the interfacial mass and local refractive index—amplifying the SPR response for small or low-abundance analytes while confirming binding specificity via dual-epitope recognition[cite: 43].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/spr-direct-vs-secondary-antibody-detection.png" alt="Schematic comparing direct analyte binding to an immobilized primary antibody and sandwich detection using a secondary antibody" width="480">
+        <figcaption><strong>Fig.</strong> Schematic comparison of direct analyte detection on a primary-antibody-modified SPR chip (top) and sandwich detection using a secondary antibody for signal amplification and specificity confirmation (bottom)[cite: 43].</figcaption>
+        </figure>
+
+        <h4>SPR ASSAY AND BINDING KINETICS (SENSORGRAM ANALYSIS)</h4>
+
+        <p>In an SPR assay, reversible binding between a mobile <strong>analyte</strong> and a surface-immobilized <strong>ligand</strong> shifts the optical resonance angle (e.g., from \(70.0^\circ\) to \(73.0^\circ\)). Recording this resonance shift continuously in <strong>Resonance Units (RU)</strong> as a function of time produces a real-time <strong>sensorgram</strong> that quantifies molecular binding kinetics[cite: 44]:</p>
+
+        <ol>
+        <li>
+            <strong>Baseline:</strong> Running buffer flows over the unoccupied ligands on the dielectric/noble metal chip surface, establishing a stable initial reference signal.
+        </li>
+        <li>
+            <strong>Association:</strong> Analyte solution is injected into the flow cell; analyte molecules bind to the immobilized ligands at a rate governed by the association rate constant \(k_{\text{on}}\) (or \(k_a\)) and analyte concentration, causing the response signal (RU) to rise.
+        </li>
+        <li>
+            <strong>Equilibrium (Steady state):</strong> The rate of analyte association balances the rate of dissociation, producing a plateau in the sensorgram where net surface coverage remains constant.
+        </li>
+        <li>
+            <strong>Dissociation:</strong> Pure buffer replaces the analyte stream, washing away unbound species; bound complexes unbind exponentially according to the dissociation rate constant \(k_{\text{off}}\) (or \(k_d\)), causing the RU signal to decay.
+        </li>
+        <li>
+            <strong>Regeneration:</strong> A regeneration solution strips any remaining bound analyte without damaging the immobilized ligand, restoring the original baseline so the sensor chip can be reused[cite: 44].
+        </li>
+        </ol>
+
+        \[
+        K_D = \frac{k_{\text{off}}}{k_{\text{on}}} = \frac{[\text{Analyte}][\text{Ligand}]}{[\text{Complex}]}
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/spr-assay-binding-kinetics-sensorgram.png" alt="SPR assay schematic, resonance angle shift plot, and time-resolved sensorgram showing baseline, association, equilibrium, dissociation, and regeneration phases" width="500">
+        <figcaption><strong>Fig.</strong> Schematic of a ligand-analyte SPR assay (top), resonance angle shift in reflected intensity (bottom left), and a complete binding-kinetics sensorgram illustrating baseline, association, equilibrium, dissociation, and regeneration phases (bottom right)[cite: 44].</figcaption>
+        </figure>
+
+        <h4>BINDING KINETICS STUDY</h4>
+
+        <p>Surface Plasmon Resonance quantifies the affinity and reaction rates of a reversible \(1:1\) biomolecular interaction between a mobile analyte (\(\text{A}\)) and a surface-immobilized ligand (\(\text{B}\)) forming a bound complex (\(\text{AB}\)):</p>
+
+        \[
+        \text{A} + \text{B} \underset{k_d}{\overset{k_a}{\rightleftharpoons}} \text{AB}
+        \]
+
+        <p>At dynamic equilibrium, the forward rate of association equals the reverse rate of dissociation:</p>
+
+        \[
+        k_a[\text{A}][\text{B}] = k_d[\text{AB}]
+        \]
+
+        <ul>
+        <li>
+            <strong>\([\text{A}]\) (Analyte concentration):</strong> The known molar concentration of the free analyte injected in the mobile buffer phase.
+        </li>
+        <li>
+            <strong>\([\text{AB}]\) (Height of RU):</strong> The surface concentration of the bound analyte-ligand complex, which is directly proportional to the measured SPR signal increase (\(\Delta\text{RU}\)) above the baseline.
+        </li>
+        <li>
+            <strong>\([\text{B}]\) (\(\text{RU}_{\text{max}} - \text{RU}_{\text{baseline}}\)):</strong> Reflects the active ligand binding capacity on the sensor surface (where \(\text{RU}_{\text{max}} - \text{RU}_{\text{baseline}}\) represents total immobilized receptor capacity, and \(\text{RU}_{\text{max}} - \text{RU}_{\text{eq}}\) corresponds to unoccupied sites remaining at equilibrium).
+        </li>
+        <li>
+            <strong>Association Constant (\(K_A\)):</strong> Measures binding affinity as the ratio of the association rate constant (\(k_a\)) to the dissociation rate constant (\(k_d\)), expressed in units of \(\text{M}^{-1}\):
+            \[
+            K_A = \frac{k_a}{k_d} = \frac{[\text{AB}]}{[\text{A}][\text{B}]}
+            \]
+        </li>
+        <li>
+            <strong>Dissociation Constant (\(K_D\)):</strong> The reciprocal of \(K_A\) (units of \(\text{M}\)), representing the analyte concentration at which half of the surface binding sites are occupied at equilibrium—a smaller \(K_D\) indicates higher binding affinity:
+            \[
+            K_D = \frac{k_d}{k_a} = \frac{[\text{A}][\text{B}]}{[\text{AB}]}
+            \]
+        </li>
+        </ul>[cite: 45]
+
+        <h4>KINETIC PHASES OF AN SPR SENSORGRAM</h4>
+
+        <p>Tracking the SPR resonance signal as a function of time during analyte injection and buffer washout resolves the binding process into three distinct kinetic regimes:</p>
+
+        <ol>
+        <li>
+            <strong>Baseline (1):</strong> Running buffer flows over the sensor surface with no analyte present, establishing a flat reference resonance level prior to binding.
+        </li>
+        <li>
+            <strong>Association and Equilibrium Plateau (2, \(R_{\text{eq}}\)):</strong> Injecting analyte \(\text{A}\) drives forward complex formation (\(\text{A} + \text{B} \rightarrow \text{AB}\)) governed by the association rate constant \(k_{\text{on}}\) (or \(k_a\)). As occupied sites accumulate, the resonance curve rises and levels off at a steady-state equilibrium response (\(R_{\text{eq}}\)), where forward association and reverse dissociation occur at equal rates.
+        </li>
+        <li>
+            <strong>Dissociation (3):</strong> Switching back to pure running buffer removes free analyte from the flow cell, isolating the unimolecular breakdown of surface complexes (\(\text{AB} \rightarrow \text{A} + \text{B}\)). The signal decays exponentially at a rate governed solely by the dissociation rate constant \(k_{\text{off}}\) (or \(k_d\)).
+        </li>
+        </ol>
+
+        <figure style="text-align:center;">
+        <img src="img/spr-sensorgram-kinetic-phases.png" alt="SPR sensorgram showing baseline (1), association phase (kon) reaching equilibrium plateau Req (2), and dissociation phase (koff) (3)" width="460">
+        <figcaption><strong>Fig.</strong> Time-resolved SPR sensorgram illustrating (1) the initial baseline, (2) the association phase (\(k_{\text{on}}\)) reaching steady-state equilibrium (\(R_{\text{eq}}\)), and (3) the dissociation phase (\(k_{\text{off}}\)) during buffer washout.</figcaption>
+        </figure>
+
+        <h4>SPR SENSORGRAM STAGES AND EQUILIBRIUM PARAMETERS</h4>
+
+        <p>A complete Surface Plasmon Resonance (SPR) binding cycle links interfacial molecular recognition events directly to real-time optical response levels (\(R_0, R_{\text{eq}}, R_{\max}\)) and thermodynamic binding constants (\(K_D, K_{\text{eq}}\)):</p>
+
+        <ol>
+        <li>
+            <strong>Baseline (\(R_0\)):</strong> Pure running buffer flows across the functionalized sensor chip with no analyte in solution. Unoccupied surface receptors maintain a constant interfacial refractive index, producing a flat initial baseline response (\(R_0\)).
+        </li>
+        <li>
+            <strong>Association (\(\text{A} + \text{B} \rightarrow \text{AB},\ k_{\text{on}}\)) and Equilibrium (\(R_{\text{eq}}\)):</strong> Injecting analyte into the flow channel initiates specific binding to the immobilized capture receptors at a rate governed by the association rate constant (\(k_{\text{on}}\)). As surface complexes accumulate, the measured response (\(R\)) rises and levels off at a steady-state plateau (\(R_{\text{eq}}\)) where association and dissociation rates balance—approaching the theoretical saturation response (\(R_{\max}\)) only at high analyte concentrations where all binding sites are occupied.
+        </li>
+        <li>
+            <strong>Dissociation (\(\text{AB} \rightarrow \text{A} + \text{B},\ k_{\text{off}}\)):</strong> Removing analyte from the flow stream and flushing with buffer halts further binding; bound complexes unbind at a rate governed by the dissociation rate constant (\(k_{\text{off}}\)), causing the resonance response to decrease over time.
+        </li>
+        </ol>
+
+        <ul>
+        <li>
+            <strong>Response Signal Definitions:</strong> \(R_0\) is the baseline response, \(R\) is the instantaneous measured response at any time \(t\), \(R_{\text{eq}}\) is the steady-state response at equilibrium, and \(R_{\max}\) is the maximum response at full surface saturation.
+        </li>
+        <li>
+            <strong>Kinetic and Equilibrium Constants:</strong> Combining the association rate constant (\(k_{\text{on}}\), in \(\text{M}^{-1}\text{s}^{-1}\)) and dissociation rate constant (\(k_{\text{off}}\), in \(\text{s}^{-1}\)) defines the equilibrium dissociation constant (\(K_D\), in \(\text{M}\)) and the equilibrium association constant (\(K_{\text{eq}}\), in \(\text{M}^{-1}\)):
+            \[
+            K_D = \frac{k_{\text{off}}}{k_{\text{on}}}, \qquad K_{\text{eq}} = \frac{k_{\text{on}}}{k_{\text{off}}} = \frac{1}{K_D}
+            \]
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/spr-molecular-stages-and-equilibrium-constants.png" alt="Molecular schematics of baseline, association, and dissociation stages alongside an SPR sensorgram labeled with R0, Req, Rmax and equilibrium equations" width="500">
+        <figcaption><strong>Fig.</strong> Molecular binding states during (1) baseline, (2) association, and (3) dissociation phases correlated with SPR sensorgram response parameters (\(R_0, R_{\text{eq}}, R_{\max}\)) and equilibrium constants (\(K_D, K_{\text{eq}}\)).</figcaption>
+        </figure>
+
+        <h4>DETERMINATION OF R<sub>max</sub> FROM SPR DATA</h4>
+
+        <p>Because reaching full surface saturation in a single injection often requires impractically high analyte concentrations, the maximum saturation response (\(R_{\max}\)) and equilibrium dissociation constant (\(K_D\)) are determined by measuring steady-state binding across a series of analyte concentrations and fitting the data to a \(1:1\) <strong>Langmuir binding isotherm</strong>:</p>
+
+        <ol>
+        <li>
+        <strong>Inject analyte at several concentrations:</strong> Solutions spanning a range of known analyte concentrations (e.g., \(100\text{ nM}\) to \(2000\text{ nM}\)) are sequentially injected over the ligand-functionalized SPR chip.
+        </li>
+        <li>
+        <strong>Record association and dissociation sensorgrams:</strong> The real-time optical response (\(\text{RU}\) vs. time) is monitored during both analyte binding and buffer washout for every concentration.
+        </li>
+        <li>
+        <strong>Determine the equilibrium response (\(R_{\text{eq}}\)) for each concentration:</strong> The steady-state plateau response (\(R_{\text{eq}}\)) is measured just before the injection ends and dissociation begins.
+        </li>
+        <li>
+        <strong>Fit \(R_{\text{eq}}\) vs. concentration to the Langmuir binding isotherm:</strong> Plotting \(R_{\text{eq}}\) against analyte concentration (\(C\)) generates a hyperbolic saturation curve that approaches \(R_{\max}\) asymptotically. Nonlinear regression fitting to the \(1:1\) Langmuir binding model extracts both \(R_{\max}\) and \(K_D\):
+        </li>
+        </ol>
+
+        \[
+        R_{\text{eq}} = \frac{R_{\max} C}{K_D + C}
+        \]
+
+        <ul>
+        <li>
+        <strong>\(R_{\text{eq}}\):</strong> Equilibrium (steady-state) SPR response measured at a given analyte concentration (in \(\text{RU}\)).
+        </li>
+        <li>
+        <strong>\(C\):</strong> Concentration of the injected mobile analyte (in \(\text{nM}\)).
+        </li>
+        <li>
+        <strong>\(R_{\max}\):</strong> Theoretical maximum SPR response when all active surface binding sites are saturated (in \(\text{RU}\)).
+        </li>
+        <li>
+        <strong>\(K_D\):</strong> Equilibrium dissociation constant (in \(\text{nM}\)), representing the analyte concentration required to achieve half-maximal surface saturation (\(R_{\text{eq}} = \tfrac{1}{2} R_{\max}\)).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/spr-determination-of-rmax-langmuir.png" alt="Multi-concentration SPR sensorgrams, equilibrium response versus concentration saturation plot, and 1:1 Langmuir binding isotherm fit" width="500">
+        <figcaption><strong>Fig.</strong> Determination of \(R_{\max}\) and \(K_D\) from multi-concentration SPR sensorgrams by plotting steady-state \(R_{\text{eq}}\) values against analyte concentration (\(C\)) and fitting via nonlinear regression to the \(1:1\) Langmuir binding isotherm.</figcaption>
+        </figure>
+
+        <h4>SPR (THIN FILM) VS. LOCALIZED SPR (NANOPARTICLES)</h4>
+
+        <p>Reducing a continuous planar metal film to discrete metallic nanoparticles much smaller than the wavelength of incident light (\(d \ll \lambda\)) fundamentally alters how surface plasmons are excited and observed:</p>
+
+        <ul>
+        <li>
+            <strong>SPR (Thin film):</strong> Supports propagating surface plasmon polaritons (SPPs) traveling along an extended planar metal-dielectric interface. Because free-space photons lack sufficient in-plane momentum to excite SPPs directly, thin-film SPR requires a high-refractive-index prism (or grating) coupler and is monitored by tracking a sharp dip in <strong>reflectance</strong> as a function of incident angle or wavelength.
+        </li>
+        <li>
+            <strong>Localized SPR (Nanoparticles):</strong> Three-dimensional confinement of conduction electrons within a nanoparticle generates a non-propagating, collective dipolar oscillation around the particle surface. Because the curved nanoparticle boundary relaxes momentum-matching constraints, LSPR is excited directly by freely propagating light without a prism and produces a strong, size- and shape-dependent <strong>absorbance (extinction) peak</strong>[cite: 49].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/thin-film-spr-vs-nanoparticle-lspr.png" alt="Comparison of prism-coupled thin-film SPR reflectance dip and directly excited nanoparticle LSPR absorbance peak" width="500">
+        <figcaption><strong>Fig.</strong> Contrast between prism-coupled thin-film SPR (tracking a reflectance minimum) and directly excited nanoparticle LSPR (producing a size- and shape-dependent absorbance peak)[cite: 49].</figcaption>
+        </figure>
+
+        <h4>SIZE EFFECT IN LOCALIZED SURFACE PLASMON RESONANCE</h4>
+
+        <p>When an electromagnetic light wave interacts with spherical metal nanoparticles (such as gold nanospheres), its oscillating electric field periodically displaces the conduction electron cloud relative to the positive ionic core. Varying the nanoparticle diameter from \(5\text{ nm}\) to \(400\text{ nm}\) systematically alters both the peak wavelength and bandwidth of the LSPR extinction spectrum:</p>
+
+        <ul>
+        <li>
+            <strong>Peak red-shift (\(5\text{ nm} \rightarrow 80\text{ nm}\)):</strong> Increasing the particle diameter increases the spatial separation between opposite surface charges and introduces electromagnetic phase retardation across the particle, weakening the electrostatic restoring force and shifting the absorption maximum toward longer wavelengths (red shift).
+        </li>
+        <li>
+            <strong>Broadening and flattening in larger particles (\(250\text{ nm}, 400\text{ nm}\)):</strong> Total optical extinction comprises both absorption and scattering (\(\sigma_{\text{ext}} = \sigma_{\text{abs}} + \sigma_{\text{sca}}\)). While small nanoparticles are dominated by dipolar absorption, large particles scatter light strongly (increasing radiative damping) and excite higher-order multipolar modes, severely broadening and flattening the plasmon peak.
+        </li>
+        <li>
+            <strong>From Sphere to Rod:</strong> Breaking spherical symmetry into an anisotropic rod splits the single degenerate plasmon resonance into distinct axis-dependent oscillation modes[cite: 50].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/lspr-nanoparticle-size-effect.png" alt="Electron cloud polarization in light wave and UV-Vis absorbance spectra for gold nanoparticles from 5 nm to 400 nm" width="500">
+        <figcaption><strong>Fig.</strong> (a) Collective oscillation of the conduction electron cloud driven by an incident light wave, and (b) size-dependent UV-Vis absorbance spectra of gold nanoparticles (\(5\text{ nm}\) to \(400\text{ nm}\)) showing red-shifting and scattering-induced peak broadening at larger diameters (<em>Ref: DOI:10.32604/biocell.2022.021059</em>)[cite: 50].</figcaption>
+        </figure>
+
+        <h4>SHAPE EFFECT IN LSPR: SPHERE VS. NANOROD</h4>
+
+        <p>Anisotropic nanoparticles such as <strong>metal nanorods</strong> break spherical symmetry and exhibit two distinct LSPR absorption bands corresponding to collective electron oscillations along their short (transverse) and long (longitudinal) axes:</p>
+
+        <ul>
+        <li>
+            <strong>Transverse electrons oscillation (Transverse plasmon band):</strong> Driven by the electric-field component polarized perpendicular to the nanorod's long axis, conduction electrons oscillate across the narrow diameter of the rod. Strong restoring forces across this short dimension produce a weaker, short-wavelength <strong>transverse plasmon band</strong> (typically near \(\sim 510\text{-}530\text{ nm}\) for gold nanorods, analogous to spherical nanoparticles).
+        </li>
+        <li>
+            <strong>Longitudinal electrons oscillation (Longitudinal plasmon band):</strong> Driven by the electric-field component polarized parallel to the nanorod's long axis, conduction electrons oscillate along the full length of the rod. The larger charge separation reduces the restoring force, producing a much stronger, red-shifted <strong>longitudinal plasmon band</strong> at longer wavelengths (visible to near-infrared) whose position tunes sensitively with the nanorod aspect ratio[cite: 51].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/lspr-nanorod-shape-effect.png" alt="Transverse and longitudinal electron oscillations in a metal nanorod and corresponding two-band UV-Vis absorbance spectrum" width="500">
+        <figcaption><strong>Fig.</strong> Transverse and longitudinal electron oscillation modes in a metal nanorod (left) giving rise to a short-wavelength transverse plasmon band and an intense, red-shifted longitudinal plasmon band (right) (<em>Ref: DOI:10.1002/pssa.202400439</em>)[cite: 51].</figcaption>
+        </figure>
+
+        <h4>ASPECT RATIO TUNING IN GOLD NANORODS (AuNRs)</h4>
+
+        <p>Because the longitudinal plasmon oscillation occurs along the long axis of an anisotropic nanoparticle, the optical extinction spectrum of <strong>gold nanorods (AuNRs)</strong> can be systematically tuned across the visible and near-infrared (NIR) regions by varying their <strong>aspect ratio</strong> (\(\text{AR} = \text{Length} / \text{Diameter}\))[cite: 52]:</p>
+
+        <ul>
+        <li>
+            <strong>Invariant Transverse LSPR Band (\(\sim 515\text{-}520\text{ nm}\)):</strong> Because all three nanorod batches maintain a constant short-axis diameter of \(25\text{ nm}\), electron oscillations perpendicular to the rod axis experience the same restoring force, keeping the weaker transverse plasmon peak anchored near \(\sim 515\text{-}520\text{ nm}\).
+        </li>
+        <li>
+            <strong>AuNRs (\(25\text{ nm} \times 60\text{ nm}\), \(\text{AR} = 2.4\)) — Panel A (Blue curve):</strong> Exhibits an intense longitudinal plasmon absorption peak centered in the red visible region near \(\sim 655\text{-}660\text{ nm}\).
+        </li>
+        <li>
+            <strong>AuNRs (\(25\text{ nm} \times 73\text{ nm}\), \(\text{AR} \approx 2.9\)) — Panel B (Orange-red curve):</strong> Elongating the nanorods increases the spatial separation between oscillating surface charges and lowers the electrostatic restoring force, red-shifting the longitudinal plasmon band to \(\sim 715\text{-}720\text{ nm}\).
+        </li>
+        <li>
+            <strong>AuNRs (\(25\text{ nm} \times 87\text{ nm}\), \(\text{AR} \approx 3.5\)) — Panel C (Yellow curve):</strong> Further increasing the nanorod length shifts the longitudinal LSPR peak deeper into the near-infrared window at \(\sim 775\text{-}780\text{ nm}\), confirming sensitive, predictable wavelength tuning via aspect ratio control[cite: 52].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/aunr-aspect-ratio-lspr-tuning.png" alt="SEM images of gold nanorods with dimensions 25x60 nm, 25x73 nm, and 25x87 nm alongside their normalized UV-Vis-NIR extinction spectra" width="500">
+        <figcaption><strong>Fig.</strong> SEM micrographs of gold nanorods with fixed \(25\text{ nm}\) diameter and increasing lengths—(<strong>A</strong>) \(60\text{ nm}\), (<strong>B</strong>) \(73\text{ nm}\), and (<strong>C</strong>) \(87\text{ nm}\)—and (<strong>D</strong>) their corresponding normalized extinction spectra showing the progressive red shift of the longitudinal plasmon band (<em>Ref: doi:10.1038/s41598-021-92410-w</em>)[cite: 52].</figcaption>
+        </figure>
+
+        <h4>BIOSENSING: SPR VS LSPR</h4>
+
+        <p>Both propagating Surface Plasmon Resonance (SPR) and Localized Surface Plasmon Resonance (LSPR) enable real-time, label-free biomolecular detection by transducing local refractive-index increases upon target analyte capture into measurable optical shifts:</p>
+
+        <ul>
+        <li>
+            <strong>(a) SPR Biosensing — Changes in reflection angle (\(\theta\)):</strong> Capture receptors (such as antibodies) are immobilized on a continuous planar noble metal film coupled to an optical prism. Binding of target analytes increases the interfacial refractive index, raising the surface plasmon wavevector and shifting the sharp reflectance minimum toward a larger incident angle (\(\Delta\theta\)).
+        </li>
+        <li>
+            <strong>(b) LSPR Biosensing — Changes in LSPR band position (\(\lambda\)):</strong> Capture antibodies are conjugated directly onto colloidal metallic nanoparticles illuminated without a prism. Target binding increases the local dielectric refractive index within the confined electromagnetic near-field around the nanoparticle, causing a red shift in the extinction peak wavelength (\(\Delta\lambda\)).
+        </li>
+        <li>
+            <strong>Optical Setup &amp; Near-Field Confinement Comparison:</strong> Thin-film SPR requires prism or grating coupling to track angular reflectance shifts and probes a longer evanescent decay length (\(\sim 100\text{-}300\text{ nm}\)), whereas nanoparticle LSPR operates with simple UV-Vis extinction optics and confines its sensing field within a much shorter decay length (\(\sim 5\text{-}30\text{ nm}\)), reducing background bulk refractive-index interference[cite: 41].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/biosensing-spr-vs-lspr.png" alt="Comparison of prism-coupled SPR reflection angle shift and nanoparticle LSPR extinction wavelength shift before and after analyte binding" width="500">
+        <figcaption><strong>Fig.</strong> Comparison of label-free biosensing transduction mechanisms: (<strong>a</strong>) prism-coupled thin-film SPR tracking shifts in reflection angle (\(\theta\)) and (<strong>b</strong>) nanoparticle LSPR tracking red shifts in extinction band wavelength (\(\lambda\)) upon analyte binding (<em>Ref: doi:10.2147/IJN.S521442</em>)[cite: 41].</figcaption>
+        </figure>
+
+        <h4>SPR APPLICATIONS</h4>
+
+        <p>Surface Plasmon Resonance (SPR) technology enables real-time, label-free detection and monitoring of biomolecular events at a functionalized sensor surface, providing quantitative information across five primary analytical areas:</p>
+
+        <ol>
+        <li>
+            <strong>Specificity</strong> - <em>How specific is the binding between two molecules?</em> Evaluates whether an analyte selectively recognizes and binds its immobilized receptor over non-target molecules or complex biological matrices without non-specific background adsorption.
+        </li>
+        <li>
+            <strong>Concentration</strong> - <em>How much of a given molecule is present and active?</em> Quantifies the biologically active concentration of a target molecule—distinguishing functional, binding-competent species from inactive or denatured molecules—by calibrating initial binding rates or steady-state resonance responses (\(\text{RU}\)) against known standards.
+        </li>
+        <li>
+            <strong>Kinetics</strong> - <em>What is the rate of association/dissociation?</em> Resolves the real-time rates of complex formation and breakdown by measuring the association rate constant (\(k_{\text{on}}\) or \(k_a\)) during analyte injection and the dissociation rate constant (\(k_{\text{off}}\) or \(k_d\)) during buffer washout.
+        </li>
+        <li>
+            <strong>Affinity</strong> - <em>How strong is the binding?</em> Quantifies the overall thermodynamic strength of a biomolecular interaction via the equilibrium dissociation constant (\(K_D = k_{\text{off}} / k_{\text{on}}\)) or equilibrium association constant (\(K_A = 1 / K_D\)), where a smaller \(K_D\) signifies tighter binding.
+        </li>
+        <li>
+            <strong>Binding partners</strong> - <em>Identification of binding targets by linking SPR to mass spectrometry (proteomics).</em> Affinity-captures unknown interacting molecules from crude biological mixtures onto the SPR sensor chip and elutes the bound fraction for downstream mass spectrometric identification (SPR-MS) in proteomic screening[cite: 42].
+        </li>
+        </ol>
+
+        <hr>
+    </div>
+</body>

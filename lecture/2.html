@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Scanning Electron Microscopy (SEM) & EDS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="1.html" rel="prev">\(\leftarrow\) XRD</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="3.html" rel="next">TEM & HRTEM \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Scanning Electron Microscopy (SEM) & EDS</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+
+		<h3>1. INTRODUCTION TO ELECTRON BEAMS &amp; SEM</h3>
+
+		<p><strong>Definition:</strong> Scanning Electron Microscopy (SEM) is an imaging and analytical technique that uses a <strong>focused beam of high-energy electrons (\(e^-\))</strong> to scan the surface of a solid specimen, generating high-resolution images of surface topography and composition.</p>
+
+		<p><strong>Discovery &amp; development:</strong></p>
+		<ul>
+		<li><strong>Max Knoll (1935):</strong> Built the earliest scanning electron microscope prototype and obtained the first scanned image of a solid surface.</li>
+		<li><strong>Manfred von Ardenne (1937):</strong> Developed the theoretical and practical foundations for high-resolution scanning electron microscopy.</li>
+		<li><strong>Charles Oatley &amp; Dennis McMullan (1948–1965):</strong> Engineered the modern high-resolution SEM at Cambridge University, leading to the first commercial instrument.</li>
+		</ul>
+
+		<p><strong>Wavelength &amp; resolution:</strong></p>
+		<ul>
+		<li>Accelerated electrons have an extremely short de Broglie wavelength (\(\lambda \approx 0.004\text{–}0.012\text{ nm}\) at \(10\text{–}30\text{ kV}\)), far smaller than visible light (\(400\text{–}700\text{ nm}\)).</li>
+		<li>Achieves spatial resolutions of <strong>1–10 nm</strong> and magnifications from <strong>10× up to 300,000×+</strong> with a large depth of field.</li>
+		</ul>
+
+		<p><strong>Types of electron beam signals (beam–specimen interaction):</strong></p>
+		<ol>
+		<li><strong>Secondary electrons (SE):</strong> Low-energy electrons (\(< 50\text{ eV}\)) ejected from the top few nanometers of the surface by inelastic scattering; reveal detailed <strong>surface topography</strong>.</li>
+		<li><strong>Backscattered electrons (BSE):</strong> High-energy beam electrons reflected back by elastic scattering from atomic nuclei; intensity increases with atomic number (\(Z\)), giving <strong>compositional (\(Z\)-contrast) images</strong>.</li>
+		<li><strong>Characteristic X-rays:</strong> Emitted when outer-shell electrons fill inner-shell vacancies created by the beam; used for <strong>elemental analysis (EDS/EDX)</strong>.</li>
+		</ol>
+
+		<h3>2. WHAT IS SCANNING ELECTRON MICROSCOPY (SEM)?</h3>
+
+		<p><strong>Definition:</strong> Solid specimens are scanned in a <strong>raster pattern</strong> by a finely focused electron probe under high vacuum. Signals emitted from each point on the surface are collected by detectors and synchronized with the beam position to build a high-magnification image on a monitor.</p>
+
+		<p><strong>Sample preparation requirement:</strong></p>
+		<ul>
+		<li>Specimens must withstand high vacuum (unless analyzed in an Environmental SEM / ESEM) and be <strong>electrically conductive</strong> to prevent surface charge buildup.</li>
+		<li>Non-conductive materials (polymers, ceramics, biological samples) are coated with an ultra-thin conductive film (typically <strong>gold, platinum, palladium, or carbon</strong>) using a <strong>sputter coater</strong>.</li>
+		</ul>
+
+		<p><strong>Core principle:</strong> The <strong>intensity</strong> and <strong>trajectory</strong> of emitted secondary and backscattered electrons depend on the local surface tilt/morphology and atomic composition at each raster coordinate.</p>
+
+		<h4>Why SEM is performed (applications)</h4>
+		<ul>
+		<li>Examine surface morphology, microstructure, and 3D-like topography at the nanometer scale.</li>
+		<li>Analyze fracture surfaces, surface defects, grain boundaries, corrosion, and wear mechanisms.</li>
+		<li>Perform qualitative and quantitative elemental analysis via Energy-Dispersive X-ray Spectroscopy (EDS).</li>
+		<li>Inspect microelectronic circuits, semiconductors, nanoparticles, and thin films.</li>
+		<li>Study biological specimens, microorganisms, and cellular ultrastructure.</li>
+		</ul>
+
+		<h3>3. INSTRUMENTATION &amp; PROCEDURE</h3>
+
+		<p>SEM is carried out in a <strong>scanning electron microscope</strong> operating under <strong>high vacuum</strong> (\(10^{-5}\text{ to }10^{-7}\text{ Torr}\)), consisting of four main components:</p>
+		<ol>
+		<li><strong>Electron gun (source)</strong></li>
+		<li><strong>Electromagnetic lenses &amp; apertures</strong></li>
+		<li><strong>Scanning coils &amp; vacuum chamber</strong></li>
+		<li><strong>Detectors</strong></li>
+		</ol>
+
+		<h4>A. Electron gun (electron source)</h4>
+
+		<p><strong>Mechanism:</strong></p>
+		<ul>
+		<li>Generates a stable electron beam and accelerates it down the optical column using an accelerating voltage typically between <strong>0.5 kV and 30 kV</strong>.</li>
+		<li>A negatively biased <strong>Wehnelt cylinder</strong> (grid cap) focuses the emitted electrons into a crossover point before they enter the lens system.</li>
+		</ul>
+
+		<p><strong>Types of electron sources:</strong></p>
+		<ol>
+		<li><strong>Thermionic emitters:</strong> A heated <strong>tungsten (\(W\)) filament</strong> (~2700 K) or <strong>lanthanum hexaboride (\(\text{LaB}_6\)) crystal</strong> (~1800 K) releases electrons via thermal energy.</li>
+		<li><strong>Field emission gun (FEG):</strong> A sharp tungsten tip in a strong electric field extracts electrons by quantum tunneling, giving superior brightness and ultra-high resolution.</li>
+		</ol>
+
+		<h4>B. Electromagnetic lenses &amp; apertures</h4>
+
+		<p><strong>Function:</strong> Demagnify and focus the electron beam into an ultra-fine probe (spot diameter <strong>1–10 nm</strong>) on the sample surface.</p>
+
+		<p><strong>Construction &amp; working:</strong></p>
+		<ul>
+		<li><strong>Condenser lenses:</strong> Current-carrying copper coils enclosed in iron pole pieces generate magnetic fields that converge the beam and regulate beam current (spot size).</li>
+		<li><strong>Objective lens:</strong> Focuses the narrowed electron probe onto the specimen surface (controls working distance).</li>
+		<li><strong>Apertures:</strong> Thin metal discs (molybdenum or platinum) with micron-sized holes that block stray off-axis electrons, minimizing spherical aberration and maximizing depth of field.</li>
+		</ul>
+
+		<h4>C. Scanning coils &amp; high vacuum system</h4>
+		<ul>
+		<li><strong>Scanning (deflection) coils:</strong> Two pairs of electromagnetic coils inside the objective lens deflect the beam along the \(X\) and \(Y\) axes so it sweeps line by line across a rectangular region of the specimen (<strong>raster scanning</strong>).</li>
+		<li><strong>Vacuum system:</strong> Rotary and turbomolecular/diffusion pumps maintain high vacuum inside the column so air molecules do not scatter the beam or oxidize the emitter filament.</li>
+		</ul>
+
+		<h3>4. ELECTRON DETECTORS</h3>
+
+		<p>Detectors collect emitted electrons and X-rays from the specimen and convert them into electrical signals synchronized with the raster scan.</p>
+
+		<h4>1. Everhart–Thornley detector (ETD) — secondary electron detector</h4>
+
+		<p><strong>Working:</strong></p>
+		<ul>
+		<li>A positively biased <strong>Faraday cage (+200 to +300 V)</strong> attracts low-energy secondary electrons (\(< 50\text{ eV}\)) toward the detector.</li>
+		<li>Electrons are accelerated by a <strong>+10 to +12 kV</strong> bias onto a <strong>scintillator</strong> disc, which emits flashes of visible light.</li>
+		<li>The light travels through a light guide into a <strong>photomultiplier tube (PMT)</strong>, which converts photons into an amplified video signal.</li>
+		</ul>
+
+		<ul>
+		<li><strong>Advantage:</strong> Produces sharp, high-resolution images with a realistic 3D topographical appearance.</li>
+		<li><strong>Disadvantage:</strong> Susceptible to bright charging artifacts on poorly grounded or non-conductive samples.</li>
+		</ul>
+
+		<h4>2. Backscattered electron (BSE) detector</h4>
+
+		<p><strong>Construction &amp; working:</strong></p>
+		<ul>
+		<li><strong>Solid-state semiconductor detector:</strong> An annular silicon \(p\)-\(n\) junction diode placed directly below the objective lens; high-energy BSEs create electron–hole pairs proportional to electron energy.</li>
+		<li><strong>Robinson scintillator detector:</strong> Uses a scintillator and PMT geometry optimized for wide-angle BSE collection.</li>
+		</ul>
+
+		<p><strong>Use:</strong> Provides <strong>atomic number (\(Z\)) contrast</strong>; heavier elements (higher \(Z\)) scatter more electrons and appear brighter than lighter elements.</p>
+
+		<h4>3. Energy-dispersive X-ray spectroscopy (EDS / EDX) detector</h4>
+
+		<p><strong>Construction &amp; working:</strong> Uses a solid-state <strong>silicon drift detector (SDD)</strong> or \(\text{Si(Li)}\) crystal to measure the energy and intensity of characteristic X-rays generated by beam–sample interactions.</p>
+
+		<p><strong>Use:</strong> Identifies and quantifies elemental composition at specific points, along line scans, or as 2D elemental maps across the specimen.</p>
+
+      	<hr>
+    </div>
+</body>

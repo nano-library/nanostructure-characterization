@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Luminescence</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="10.html" rel="prev">\(\leftarrow\) DSC</a>
+
+        	<a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="12.html" rel="next">Cathodoluminescence \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Luminescence</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+		<h3>Luminescence</h3>
+
+		<p><strong>Definition:</strong> Emission of light from materials that is <em>not</em> caused by heating. Because no heat is needed, it is called <strong>cold light</strong>.</p>
+
+		<p><strong>Basic idea:</strong> Material → Light out</p>
+
+		<ul>
+		<li>The material first absorbs energy from some source and its electrons jump to a higher energy (excited) state.</li>
+		<li>When the electrons relax back to a lower state, the extra energy is released as a photon.</li>
+		</ul>
+
+		\[
+		E_{photon} = h\nu = E_{excited} - E_{ground}
+		\]
+
+		<p><strong>Luminescence vs. incandescence:</strong></p>
+		<ul>
+		<li><strong>Incandescence</strong> (hot light): light comes from the temperature of the body, as in a bulb filament or the Sun.</li>
+		<li><strong>Luminescence</strong> (cold light): light comes from electronic transitions, with no need for high temperature.</li>
+		</ul>
+
+		<p><strong>Types of luminescence</strong> (named after the energy source that excites the material):</p>
+		<ul>
+		<li><strong>Bioluminescence:</strong> light produced by living organisms through biochemical reactions, e.g. fireflies and deep-sea fish.</li>
+		<li><strong>Chemiluminescence:</strong> light produced by a chemical reaction, e.g. glow sticks.</li>
+		<li><strong>Electroluminescence:</strong> light produced when an electric current or electric field is passed through a material, e.g. LEDs.</li>
+		</ul>
+
+		<h3>EXCITATION AND EMISSION</h3>
+
+		<p>Luminescence is a two-step process: the material is <strong>excited</strong> by some energy source, and then it <strong>emits light</strong> as it returns to its ground state.</p>
+
+		<ul>
+		<li><strong>Excitation:</strong> an electron absorbs energy and jumps from the ground state to the excited state.</li>
+		<li><strong>Light emission:</strong> the electron relaxes back to the ground state and releases the energy as a photon.</li>
+		</ul>
+
+		\[
+		h\nu_{emission} \approx E_{excited} - E_{ground}
+		\]
+
+		<figure style="text-align:center;">
+		<img src="img/luminescence-excitation-emission.png" alt="Excitation and light emission between ground and excited states" width="400">
+		<figcaption><strong>Fig 11.1</strong> Excitation and light emission in a luminescent material.</figcaption>
+		</figure>
+
+		<h4>VARIOUS MODES OF EXCITATION</h4>
+		<p>The type of luminescence is named after the <strong>source of excitation</strong>:</p>
+
+		<ul>
+		<li><strong>Electroluminescence:</strong> excitation by <strong>electricity</strong>. A current or electric field passes through the material, e.g. LEDs.</li>
+		<li><strong>Cathodoluminescence:</strong> excitation by <strong>electrons</strong>. A beam of high-energy electrons hits the material, e.g. old CRT screens and SEM-CL.</li>
+		<li><strong>Photoluminescence:</strong> excitation by <strong>light</strong>. The material absorbs photons and re-emits light, usually at a longer wavelength, e.g. fluorescent dyes and quantum dots.</li>
+		<li><strong>Thermoluminescence:</strong> excitation by <strong>heat</strong>. Heating releases energy that was stored earlier (e.g. by radiation), so it is not ordinary thermal glow.</li>
+		</ul>
+
+		<p><strong>Note:</strong> in all four cases the emitted light comes from electronic transitions. Only the way the electrons get excited is different.</p>
+
+        <h3>FATE OF AN EXCITED MOLECULE</h3>
+
+        <p>Once a molecule is in the excited electronic state, it cannot stay there for long. It must return to the ground state, and it can do so in two ways: by giving out <strong>light</strong> or by giving out <strong>heat</strong>.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/fate-of-excited-molecule.png" alt="Excitation, radiative emission and non-radiative relaxation" width="400">
+        <figcaption><strong>Fig 11.2</strong> Fate of an excited molecule.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Excitation (absorption):</strong> the molecule in the ground state (\(S_0\)) absorbs a photon and is promoted to a higher electronic state.</li>
+        <li><strong>Radiative decay (emission):</strong> the molecule returns to the ground state by emitting a photon. This is the <strong>luminescence</strong> pathway, e.g. fluorescence.</li>
+        <li><strong>Non-radiative decay (relaxation):</strong> the molecule returns to the ground state without emitting light. The energy is lost as heat (vibrational energy) to the surroundings.</li>
+        </ul>
+
+        <p><strong>Sequence:</strong></p>
+        <ul>
+        <li>Photon absorbed → electron promoted to a higher energy level.</li>
+        <li>Molecule enters an excited electronic state.</li>
+        <li>Electron returns to the lower-energy (ground) state.</li>
+        <li>Energy is released as <strong>light or heat</strong>.</li>
+        </ul>
+
+        <p><strong>Note:</strong> the two decay pathways <em>compete</em> with each other. The more non-radiative decay there is, the weaker the luminescence. A good emitter is one where radiative decay wins.</p>
+      	
+        <h3>STOKES SHIFT</h3>
+
+        <p><strong>Question:</strong> should the absorption and emission wavelengths be the same? <strong>No.</strong> Some of the absorbed energy is lost before the photon is emitted, so the emitted photon has <em>less</em> energy and a <em>longer</em> wavelength.</p>
+
+        <p><strong>Pathway:</strong> excitation → vibrational relaxation → emission</p>
+        <ul>
+        <li>The molecule absorbs a photon and jumps to the excited state.</li>
+        <li>Before emitting, it loses a little energy as heat through non-radiative (vibrational) relaxation.</li>
+        <li>It then emits a photon with lower energy than the one it absorbed.</li>
+        </ul>
+
+        <p><strong>Stokes shift:</strong> the separation between the absorption and emission maxima, caused by energy loss through non-radiative relaxation.</p>
+
+        \[
+        \text{Stokes shift} = E_{absorption} - E_{emission}
+        \]
+
+        <p>Using \(E = \dfrac{hc}{\lambda}\), it is usually written in terms of wavelength:</p>
+
+        \[
+        \Delta\lambda = \lambda_{emission} - \lambda_{absorption}
+        \]
+
+        <p>The emission band is usually at a <strong>longer wavelength</strong> than the absorption (excitation) band, so \(\Delta\lambda > 0\).</p>
+
+        <h4>EXAMPLE: RHODAMINE B IN ETHANOL</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/rhodamine-b-spectra.png" alt="Absorption and emission spectra of Rhodamine B in ethanol" width="400">
+        <figcaption><strong>Fig 11.3</strong> Absorption and emission spectra of Rhodamine B in ethanol.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Absorption maximum:</strong> 530 nm</li>
+        <li><strong>Emission maximum:</strong> 552 nm</li>
+        <li><strong>Stokes shift:</strong> \(\Delta\lambda = 552 - 530 = 22\) nm</li>
+        </ul>
+
+        <p><strong>Why it matters:</strong> because the emission is shifted away from the absorption, the emitted light can be separated from the excitation light. This is what makes fluorescence detection practical.</p>
+
+        <h3>JABLONSKI DIAGRAM</h3>
+
+        <p>A diagram that shows the electronic states and the possible energy transitions of an excited molecule.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/jablonski-diagram.png" alt="Jablonski diagram" width="450">
+        <figcaption><strong>Fig 4.5</strong> Jablonski diagram.</figcaption>
+        </figure>
+
+        <p><strong>Electronic states:</strong></p>
+        <ul>
+        <li>\(S_0\): singlet ground state.</li>
+        <li>\(S_1, S_2\): singlet excited states. The electron spin stays paired with the ground-state electron.</li>
+        <li>\(T_1\): triplet excited state. The electron spin has flipped, so it lies lower in energy than \(S_1\).</li>
+        <li>The thin lines inside each state are its <strong>vibrational levels</strong>.</li>
+        </ul>
+
+        <p><strong>Transitions:</strong></p>
+        <ul>
+        <li><strong>Excitation (absorption):</strong> \(S_0 \to S_2\) (or \(S_1\)) by absorbing a photon.</li>
+        <li><strong>Vibrational relaxation:</strong> the molecule loses energy as heat and drops to the lowest vibrational level of the same electronic state. It is non-radiative.</li>
+        <li><strong>Internal conversion (IC):</strong> a non-radiative move between states of the same spin, e.g. \(S_2 \to S_1\).</li>
+        <li><strong>Intersystem crossing (ISC):</strong> a non-radiative move between states of different spin, e.g. \(S_1 \to T_1\).</li>
+        <li><strong>Fluorescence:</strong> emission from \(S_1 \to S_0\), with lifetime \(10^{-10}\) to \(10^{-7}\) s.</li>
+        <li><strong>Phosphorescence:</strong> emission from \(T_1 \to S_0\), with lifetime \(10^{-4}\) to \(10^{3}\) s.</li>
+        </ul>
+
+        <p><strong>Fluorescence vs. phosphorescence:</strong></p>
+        <ul>
+        <li>Fluorescence is fast because the transition keeps the spin the same (spin-allowed).</li>
+        <li>Phosphorescence is much slower because \(T_1 \to S_0\) needs a spin flip (spin-forbidden). The glow can last for seconds or even longer after the excitation is switched off.</li>
+        </ul>
+
+        <p><strong>Note:</strong> the emission always comes from the lowest vibrational level of \(S_1\) or \(T_1\), because the molecule relaxes there first. This is why emission is at a longer wavelength than absorption (Stokes shift).</p>
+                
+        <h3>PHOTOLUMINESCENCE (PL) SPECTROSCOPY</h3>
+
+        <p>PL spectroscopy studies the light emitted by a material after it is excited by light. The way the emission happens depends on whether the material is a <strong>molecule</strong> or a <strong>nanomaterial</strong>.</p>
+
+        <h4>MOLECULAR PL</h4>
+        <ul>
+        <li>Described by <strong>discrete molecular electronic states</strong> with vibrational levels (the Jablonski diagram).</li>
+        <li>Emission is mainly fluorescence (\(S_1 \to S_0\)) and phosphorescence (\(T_1 \to S_0\)).</li>
+        <li><strong>Fluorescence lifetime:</strong> \(\sim\) ps to ns.</li>
+        </ul>
+
+        <h4>NANOMATERIAL PL</h4>
+        <p>The electronic states are better described as the <strong>valence band (VB)</strong> and the <strong>conduction band (CB)</strong>.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/nanomaterial-pl-band-diagram.png" alt="Band diagram showing excitation from VB to CB and PL emission" width="350">
+        <figcaption><strong>Fig 4.6</strong> PL in a nanomaterial: excitation across the band gap and radiative recombination.</figcaption>
+        </figure>
+
+        <ul>
+        <li>The electronic structure is a set of <strong>continuous bands</strong>: VB, CB and the band gap \(E_g\).</li>
+        <li><strong>Excitation:</strong> an electron absorbs a photon with \(h\nu \geq E_g\) and jumps from the VB to the CB, leaving a hole in the VB.</li>
+        <li><strong>Emission:</strong> the electron falls back and recombines with the hole, giving off a photon. This emitted light is the PL.</li>
+        <li><strong>PL lifetime:</strong> \(\sim\) ns to ms or longer.</li>
+        </ul>
+
+        \[
+        E_{PL} \approx E_g
+        \]
+
+        <p><strong>Comparison:</strong></p>
+        <ul>
+        <li><strong>Molecular PL:</strong> discrete states with vibrational levels, shorter lifetimes (ps to ns).</li>
+        <li><strong>Nanomaterial PL:</strong> continuous bands with a band gap, longer lifetimes (ns to ms or longer).</li>
+        </ul>
+
+        <p><strong>Note:</strong> the emission energy of a nanomaterial is set mainly by its band gap. For many nanomaterials, such as quantum dots, the band gap depends on particle size, so the PL colour can be tuned by changing the size.</p>
+
+        <h3>PRINCIPLE OF PHOTOLUMINESCENCE</h3>
+
+        <p>When a material absorbs a photon with energy greater than its band gap, electrons are excited to the conduction band. They relax non-radiatively to the band edge, then recombine radiatively with holes and emit light. This emitted light is the photoluminescence.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-principle-band-diagram.png" alt="Three steps of photoluminescence in a band diagram" width="450">
+        <figcaption><strong>Fig 4.7</strong> The three steps of photoluminescence.</figcaption>
+        </figure>
+
+        <p><strong>A three-step process:</strong></p>
+        <ul>
+        <li><strong>Excitation:</strong> a photon with energy \(E > E_g\) excites an electron from the valence band to the conduction band, leaving a hole in the VB.</li>
+        <li><strong>Relaxation:</strong> the excited carriers lose their excess energy non-radiatively (via phonons) and settle near the band edges.</li>
+        <li><strong>Recombination:</strong> the electron–hole pair recombines radiatively and emits a photon.</li>
+        </ul>
+
+        <p><strong>Note:</strong> because of the relaxation step, the emitted photon has energy close to \(E_g\), which is lower than the excitation photon energy.</p>
+
+        <h3>PRINCIPLE OF PL MEASUREMENT</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-measurement-principle.png" alt="Principle of PL measurement with sample cuvette, filter and detector" width="450">
+        <figcaption><strong>Fig 4.8</strong> Principle of PL measurement.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Light source:</strong> a Xe lamp or LED sends an excitation beam onto the sample in a cuvette.</li>
+        <li><strong>Sample:</strong> it absorbs the light and emits PL in all directions.</li>
+        <li><strong>Filter:</strong> blocks any scattered excitation light and lets only the emission through.</li>
+        <li><strong>Detector:</strong> a PMT or Si detector measures the emitted light.</li>
+        </ul>
+
+        <p><strong>Note:</strong> PL is commonly collected at \(90^\circ\) to the excitation beam. This reduces the amount of scattered excitation light reaching the detector.</p>
+
+        <h3>TYPICAL PL (FLUORESCENCE) SPECTROMETER SETUP</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-spectrometer-setup.png" alt="Block diagram of a PL spectrometer" width="500">
+        <figcaption><strong>Fig 4.9</strong> Typical PL (fluorescence) spectrometer setup.</figcaption>
+        </figure>
+
+        <ol>
+        <li><strong>Light source:</strong> provides the excitation light (Xe lamp or LED).</li>
+        <li><strong>Excitation monochromator:</strong> selects the desired excitation wavelength.</li>
+        <li><strong>Sample excitation:</strong> the sample absorbs the excitation light and emits PL.</li>
+        <li><strong>PL collection and emission monochromator:</strong> PL is collected at \(90^\circ\) to reduce scattered excitation light, then the emission wavelength is selected.</li>
+        <li><strong>Detector and data acquisition:</strong> the detector (PMT or Si) converts the light into an electrical signal, which is amplified and sent to a computer to record the PL spectrum.</li>
+        </ol>
+
+        <p><strong>Note:</strong> the excitation wavelength is fixed by the first monochromator, and the second monochromator scans through the emission wavelengths. Plotting detector intensity against emission wavelength gives the <strong>PL spectrum</strong>.</p>
+        
+        <h3>READING A TYPICAL PL SPECTRUM</h3>
+
+        <p>A PL spectrum is a plot of <strong>PL intensity</strong> against <strong>emission wavelength</strong>. Four things can be read from the peak: its position, intensity, energy and width.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-spectrum.png" alt="A typical PL spectrum with peak position, intensity and FWHM marked" width="450">
+        <figcaption><strong>Fig 4.10</strong> A typical PL spectrum.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Peak position (\(\lambda_{max}\)):</strong> the wavelength of strongest emission. It tells us about the emitted light, i.e. its colour. Here \(\lambda_{max} = 520\) nm.</li>
+        <li><strong>Peak intensity (\(I_{max}\)):</strong> how strong the emission is. Here \(I_{max} = 1000\) a.u.</li>
+        <li><strong>Peak energy:</strong> the photon energy at the peak, which is close to the band gap of the material.</li>
+        <li><strong>Peak width (FWHM):</strong> the full width at half maximum, which tells us about the uniformity and order of the material.</li>
+        </ul>
+
+        <h4>PEAK ENERGY</h4>
+
+        \[
+        E = \frac{1240}{\lambda_{max}} \ \text{(eV)} = \frac{1240}{520} = 2.38 \ \text{eV}
+        \]
+
+        <p>This comes from \(E = \dfrac{hc}{\lambda}\), where \(hc \approx 1240\) eV·nm, so the wavelength must be in nm.</p>
+
+        <h4>FWHM</h4>
+        <ul>
+        <li>Find the half-maximum intensity, \(I_{max}/2\).</li>
+        <li>Read the two wavelengths where the curve crosses it: \(\lambda_1 = 490\) nm and \(\lambda_2 = 550\) nm.</li>
+        </ul>
+
+        \[
+        \text{FWHM} = \lambda_2 - \lambda_1 = 550 - 490 = 60 \ \text{nm}
+        \]
+
+        <p><strong>Note:</strong> a <strong>narrow</strong> peak (small FWHM) means a uniform, well-ordered material, for example quantum dots of nearly the same size. A <strong>broad</strong> peak means a wider spread of sizes, defects or disorder.</p>
+
+        <h3>BAND GAP ESTIMATION FROM PL SPECTRUM</h3>
+
+        <p>In band-edge emission, the electron relaxes to the CB edge and then recombines with the hole. The emitted photon energy is therefore close to the band gap:</p>
+
+        \[
+        E_g \approx E_{PL} = h\nu_{PL}
+        \]
+
+        <h4>ENERGY–WAVELENGTH RELATIONS</h4>
+
+        \[
+        E_{photon} = \frac{hc}{\lambda} \ \text{(J)}, \qquad E \ (\text{eV}) = \frac{hc}{e\lambda}
+        \]
+
+        <p>Putting in the constants (\(h = 6.626\times10^{-34}\) J s, \(c = 3.00\times10^{8}\) m/s, \(e = 1.602\times10^{-19}\) C) gives \(hc/e \approx 1240\) eV·nm:</p>
+
+        \[
+        E_{photon} \ (\text{eV}) = \frac{1240}{\lambda \ (\text{nm})}
+        \]
+
+        <p><strong>Example:</strong> if the PL peak is at \(\lambda_{PL} = 520\) nm,</p>
+
+        \[
+        E_g \approx E_{PL} = \frac{1240}{520} = 2.38 \ \text{eV}
+        \]
+
+        <p><strong>Note:</strong> this works best for band-edge emission. If the PL comes from defect or trap states, the peak lies at lower energy than \(E_g\).</p>
+
+        <h3>ESTIMATE THE BAND GAP FROM THE GIVEN PL SPECTRUM</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-cds-cu-doped.png" alt="PL spectra of CdS and Cu-doped CdS" width="450">
+        <figcaption><strong>Fig 4.11</strong> PL spectra of CdS and CdS:Cu (0.5%, 2.5%, 5%).</figcaption>
+        </figure>
+
+        \[
+        E_{gap} \ (\text{eV}) \approx \frac{1240}{\lambda_{peak} \ (\text{nm})}
+        \]
+
+        <ul>
+        <li><strong>CdS:</strong> \(\lambda_{peak} \approx 540\) nm, so \(E_{gap} \approx \dfrac{1240}{540} \approx 2.30\) eV.</li>
+        <li><strong>CdS:Cu (0.5%, 2.5%, 5%):</strong> \(\lambda_{peak} \approx 600\) nm, so \(E \approx \dfrac{1240}{600} \approx 2.07\) eV.</li>
+        </ul>
+
+        <p><strong>Note:</strong> Cu doping shifts the peak to a longer wavelength, which means a lower emission energy. The intensity changes with doping level, being highest at 2.5% and lowest at 5%.</p>
+
+        <h3>ESTIMATE THE PL PEAK POSITION FROM THE GIVEN BAND GAP</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-cuo-nps.png" alt="PL spectrum of CuO nanoparticles with the marked peak" width="400">
+        <figcaption><strong>Fig 4.12</strong> PL spectrum of CuO NPs (\(\lambda_{exc} = 320\) nm).</figcaption>
+        </figure>
+
+        <p>Here the calculation goes the other way. The band gap is given (\(E_g = 3.54\) eV), and we find the expected peak wavelength:</p>
+
+        \[
+        \lambda = \frac{1240}{E_g} = \frac{1240}{3.54} \approx 350 \ \text{nm}
+        \]
+
+        <p>This matches the marked peak at about 350 nm in the spectrum, which is the band-edge emission. The other, broader peaks at longer wavelengths (about 390 nm and 450 nm) are at lower energy than \(E_g\), so they likely come from defect-related states.</p>
+
+        <h3>PEAK INTENSITY</h3>
+
+        <p>The height of the PL peak shows how strong the emission is. It depends on how efficiently the excited carriers recombine radiatively instead of losing their energy as heat.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-peak-intensity.png" alt="High and low intensity PL peaks at the same wavelength" width="450">
+        <figcaption><strong>Fig 4.13</strong> PL peaks with high and low intensity at the same \(\lambda_{max}\).</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>High intensity:</strong> better radiative efficiency. Most excited carriers recombine by emitting light.</li>
+        <li><strong>Low intensity:</strong> lower radiative efficiency. More carriers are lost through non-radiative recombination, e.g. at defects or traps.</li>
+        </ul>
+
+        <p><strong>Note:</strong> both curves have the same peak position (\(\lambda_{max} \approx 520\) nm), so the emission energy is the same. Only the amount of light emitted differs.</p>
+
+        <h3>THREE SPECTRA WITH PEAK BROADENING</h3>
+
+        <p><strong>FWHM</strong> (full width at half maximum) is the width of the peak measured at half of its maximum intensity. It tells us how uniform and well ordered the emitting material is.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-peak-broadening.png" alt="Three PL spectra with narrow, medium and broad FWHM" width="450">
+        <figcaption><strong>Fig 4.14</strong> PL spectra with different FWHM.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Narrow FWHM (6 nm):</strong> higher quality.</li>
+        <li><strong>Medium FWHM (14 nm):</strong> moderate quality.</li>
+        <li><strong>Broad FWHM (45 nm):</strong> lower quality.</li>
+        </ul>
+
+        <p><strong>Why the peak broadens:</strong> a wider spread of particle sizes, more defects, or more disorder all give a wider range of emission energies, so the peak becomes broader and usually weaker.</p>
+
+        <h3>FWHM AND MATERIAL QUALITY IN PL SPECTRA</h3>
+
+        <p><strong>Full Width at Half Maximum (FWHM)</strong> is the width of a photoluminescence (PL) peak measured at half of its maximum intensity.</p>
+        \[
+        \text{FWHM} = \lambda_2 - \lambda_1
+        \]
+        <p>Here \(\lambda_1\) and \(\lambda_2\) are the wavelengths on either side of the peak where \(I = I_{\text{max}}/2\). A narrower peak means the emitting states have more nearly the same energy.</p>
+
+        <h4>HIGH QUALITY: NARROW FWHM (≈ 6 nm)</h4>
+        <ul>
+        <li>Very sharp and symmetric peak.</li>
+        <li>Small distribution of emitting states.</li>
+        <li>Low defect density and minimal structural disorder.</li>
+        <li>Well-defined electronic states.</li>
+        </ul>
+        <p>Most emitters see a similar environment, so they emit photons of nearly the same wavelength.</p>
+
+        <h4>MEDIUM QUALITY: INTERMEDIATE FWHM (≈ 14 nm)</h4>
+        <ul>
+        <li>Moderate peak width.</li>
+        <li>Some distribution of emitting states.</li>
+        <li>Moderate defect density and structural disorder.</li>
+        <li>Partially uniform environment.</li>
+        </ul>
+        <p>Local variations in the material shift the emission energy slightly from site to site, widening the peak.</p>
+
+        <h4>LOW QUALITY: BROAD FWHM (≈ 45 nm)</h4>
+        <ul>
+        <li>Broad and possibly asymmetric peak.</li>
+        <li>Wide distribution of emitting states.</li>
+        <li>High defect or trap state density.</li>
+        <li>Significant structural disorder.</li>
+        <li>Inhomogeneous environment.</li>
+        </ul>
+        <p>Many different emission energies overlap to form one broad band. Asymmetry can indicate additional defect-related or overlapping transitions.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-fwhm-comparison.png" alt="PL peaks with narrow, intermediate and broad FWHM" width="300">
+        <figcaption><strong>Fig 4.2</strong> Comparison of narrow, intermediate and broad PL peaks.</figcaption>
+        </figure>
+
+        <p><strong>Note:</strong> FWHM also depends on temperature, particle size distribution and the material system. Compare samples of the same material under the same measurement conditions.</p>
+
+        <h3>PL SPECTRA OF ZnS, ZnCdS AND CdS NANOPARTICLES</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-zncds-nanoparticles.png" alt="PL spectra of ZnS, ZnCdS and CdS nanoparticles" width="400">
+        <figcaption><strong>Fig 4.3</strong> PL spectra of \(\text{Zn}_{1-x}\text{Cd}_x\text{S}\) nanoparticles.</figcaption>
+        </figure>
+
+        <p>The emission peak shifts towards longer wavelengths (<strong>red shift</strong>) as the Cd content increases.</p>
+
+        <p><strong>Approximate peak positions (read from the graph):</strong></p>
+        <ul>
+        <li>\(\text{ZnS}\): ≈ 430 nm</li>
+        <li>\(\text{Zn}_{0.75}\text{Cd}_{0.25}\text{S}\): ≈ 460 nm</li>
+        <li>\(\text{Zn}_{0.50}\text{Cd}_{0.50}\text{S}\): ≈ 495 nm</li>
+        <li>\(\text{Zn}_{0.25}\text{Cd}_{0.75}\text{S}\): ≈ 595 nm</li>
+        <li>\(\text{CdS}\): ≈ 635 nm</li>
+        </ul>
+
+        <h4>BAND GAP TUNING</h4>
+        <p>CdS has a smaller band gap (bulk ≈ 2.4 eV) than ZnS (bulk ≈ 3.6 eV). Mixing CdS into ZnS therefore reduces the band gap of the alloy, and the emitted photons have lower energy.</p>
+        \[
+        E \,(\text{eV}) \approx \frac{1240}{\lambda \,(\text{nm})}
+        \]
+        <p>The emission moves from about 2.9 eV (ZnS) to about 1.95 eV (CdS), that is, from blue towards red.</p>
+
+        <h4>KEY OBSERVATIONS</h4>
+        <ul>
+        <li>Emission colour can be tuned by changing the <strong>composition</strong>.</li>
+        <li>All the peaks are broad, which suggests a wide distribution of emitting states.</li>
+        <li>In nanoparticles, <strong>particle size</strong> also affects the band gap through quantum confinement.</li>
+        </ul>
+
+        <p><em>Ref: Applied Surface Science 169-170 (2001) 438-446.</em></p>
+
+        <h3>PHOTOLUMINESCENCE OF PURE AND ALLOYED CdS</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-cds-cdzns-zns-vials.png" alt="CdS, CdZnS and ZnS samples under UV light" width="300">
+        <figcaption><strong>Fig 4.4</strong> CdS, CdZnS and ZnS samples under UV light.</figcaption>
+        </figure>
+
+        <p>Adding Zn to CdS changes the <strong>band gap</strong>, which changes the optical absorption and emission. Under UV light, CdS appears dark, CdZnS glows bright white and ZnS shows a violet glow.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/absorption-pl-cdznS.png" alt="Absorption and PL spectra of CdS, CdZnS and ZnS" width="500">
+        <figcaption><strong>Fig 4.5</strong> (A) Absorption and (B) PL spectra.</figcaption>
+        </figure>
+
+        <h4>ABSORPTION SPECTRA</h4>
+        <ul>
+        <li>Approximate absorption edges: CdS ≈ 480 nm, \(\text{Cd}_{0.5}\text{Zn}_{0.5}\text{S}\) ≈ 390 nm, ZnS ≈ 345 nm.</li>
+        <li>The edge shifts to shorter wavelengths (<strong>blue shift</strong>) as Zn is added.</li>
+        <li>A shorter absorption edge means a <strong>larger band gap</strong>.</li>
+        </ul>
+
+        <h4>PL SPECTRA</h4>
+        <ul>
+        <li>\(\text{ZnS}\): peak at 365 nm, intensity 10500 a.u.</li>
+        <li>\(\text{Cd}_{0.5}\text{Zn}_{0.5}\text{S}\): peak at 529 nm, intensity 3900 a.u.</li>
+        <li>\(\text{CdS}\): peak at 528 nm, intensity 15 a.u.</li>
+        </ul>
+        <p>The very weak emission of CdS indicates that most excited carriers recombine <strong>non-radiatively</strong>. Alloying with Zn greatly increases the PL intensity.</p>
+
+        <p><em>Ref: Chalcogenide Letters, 2013, 10, 525-531.</em></p>
+
+        <h3>NEAR-BAND-EDGE (NBE) AND DEEP-LEVEL EMISSION (DLE)</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-energy-band-diagram.png" alt="Energy band diagram of the photoluminescence process" width="350">
+        <figcaption><strong>Fig 4.6</strong> Excitation, relaxation and recombination in PL.</figcaption>
+        </figure>
+
+        <h4>PL PROCESS</h4>
+        <ul>
+        <li><strong>Excitation:</strong> a photon with \(h\nu > E_{\text{gap}}\) lifts an electron from the valence band (VB) to the conduction band (CB), leaving a hole.</li>
+        <li><strong>Non-radiative relaxation:</strong> the electron and hole lose excess energy and move to the band edges.</li>
+        <li><strong>Radiative recombination:</strong> the electron recombines with the hole and emits a photon (PL).</li>
+        </ul>
+
+        <h4>NEAR-BAND-EDGE EMISSION (NBE)</h4>
+        <p>Recombination across the band edges, including through excitons:</p>
+        \[
+        E_{\text{emission}} \approx E_{\text{gap}}, \qquad E_{\text{emission}} = h\nu = \frac{hc}{\lambda}
+        \]
+
+        <h4>DEEP-LEVEL EMISSION (DLE)</h4>
+        <p>Real materials contain defects such as vacancies, interstitials, impurities and dislocations. These introduce <strong>localized energy states</strong> within the band gap. States far from the band edges are called <strong>deep levels</strong> (mid-gap states).</p>
+        <p>Recombination through these states releases less energy:</p>
+        \[
+        E_{\text{emission}} < E_{\text{gap}}
+        \]
+        <p>DLE therefore appears as additional, usually broad, bands at <strong>longer wavelengths</strong>.</p>
+
+        <h4>EXAMPLE: GaN</h4>
+        <figure style="text-align:center;">
+        <img src="img/pl-gan-nbe-yellow.png" alt="PL spectrum of GaN showing band-edge and yellow emission" width="400">
+        <figcaption><strong>Fig 4.7</strong> PL spectrum of GaN.</figcaption>
+        </figure>
+        <ul>
+        <li>Sharp, intense NBE peak at ≈ 365 nm (≈ 3.4 eV).</li>
+        <li>Weak, broad yellow band at ≈ 550 nm (≈ 2.25 eV) from impurities and defects.</li>
+        </ul>
+
+        <h4>EXAMPLE: GZO, Au@GZO AND Ag@GZO</h4>
+        <figure style="text-align:center;">
+        <img src="img/pl-gzo-nbe-dle.png" alt="PL spectra of GZO, Au@GZO and Ag@GZO" width="400">
+        <figcaption><strong>Fig 4.8</strong> NBE and DLE in GZO-based samples.</figcaption>
+        </figure>
+        <ul>
+        <li>NBE peak at ≈ 380 nm for all three samples, strongest for Ag@GZO.</li>
+        <li>Broad DLE in the ≈ 450–650 nm region for GZO and Ag@GZO.</li>
+        <li>DLE is strongly suppressed in Au@GZO.</li>
+        </ul>
+
+        <h3>MO DIAGRAM OF BAND STRUCTURE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/mo-diagram-band-structure.png" alt="Energy levels from two molecules to a bulk semiconductor" width="400">
+        <figcaption><strong>Fig 4.9</strong> Evolution of molecular orbitals into energy bands.</figcaption>
+        </figure>
+
+        <p>When molecules (or atoms) come together, their orbitals combine to form new molecular orbitals. This can be described as a <strong>linear combination of molecular orbitals (LCMO)</strong>.</p>
+
+        <ul>
+        <li><strong>HOMO:</strong> Highest Occupied Molecular Orbital.</li>
+        <li><strong>LUMO:</strong> Lowest Unoccupied Molecular Orbital.</li>
+        </ul>
+
+        <h4>FROM MOLECULES TO SEMICONDUCTORS</h4>
+        <ul>
+        <li><strong>Two molecules:</strong> each HOMO and LUMO level splits into two levels.</li>
+        <li><strong>Cluster:</strong> more interacting units give more, closely spaced discrete levels.</li>
+        <li><strong>Q-size particles (quantum dots):</strong> the levels become dense but remain partly discrete, especially near the band edges.</li>
+        <li><strong>Bulk semiconductor:</strong> the levels are so closely spaced that they form continuous bands.</li>
+        </ul>
+
+        <p>The occupied levels form the <strong>valence band</strong> and the unoccupied levels form the <strong>conduction band</strong>. The energy separation between them is the <strong>band gap</strong>.</p>
+
+        <h4>EFFECT OF SIZE ON BAND GAP</h4>
+        \[
+        E_{\text{gap}}^{\text{cluster}} > E_{\text{gap}}^{\text{Q-particle}} > E_{\text{gap}}^{\text{bulk}}
+        \]
+        <p>As particle size decreases, the band gap <strong>increases</strong> due to <strong>quantum confinement</strong>. Absorption and band-edge emission therefore shift to shorter wavelengths (<strong>blue shift</strong>).</p>
+
+        <h3>QUANTUM CONFINEMENT EFFECT: SIZE vs BAND GAP</h3>
+
+        <p><strong>Smaller QD size → larger band gap → blue-shifted PL emission.</strong></p>
+
+        <figure style="text-align:center;">
+        <img src="img/quantum-confinement-band-gap.png" alt="Band gap of a bulk semiconductor and quantum dots of decreasing size" width="450">
+        <figcaption><strong>Fig 4.10</strong> Increase in band gap with decreasing size.</figcaption>
+        </figure>
+
+        <h4>QUANTUM CONFINEMENT</h4>
+        <p>Confinement becomes significant when the particle size is comparable to or smaller than the <strong>exciton Bohr radius</strong> of the material. The electrons and holes are then restricted to a very small region.</p>
+
+        <ul>
+        <li><strong>Bulk semiconductor:</strong> continuous energy bands and a fixed band gap (at a given temperature).</li>
+        <li><strong>Quantum dots:</strong> discrete energy levels, especially near the band edges.</li>
+        <li><strong>Smaller dots:</strong> wider level spacing and a larger band gap.</li>
+        </ul>
+
+        <p>For a spherical dot of radius \(R\), the confinement energy increases approximately as:</p>
+        \[
+        \Delta E_{\text{confinement}} \propto \frac{1}{R^2}
+        \]
+
+        <h4>BLUE SHIFT IN PL</h4>
+        <p>A larger band gap gives higher-energy photons, and hence a shorter emission wavelength:</p>
+        \[
+        \lambda \approx \frac{hc}{E_{\text{emission}}}
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/quantum-dot-emission-colours.png" alt="Quantum dot solutions emitting different colours" width="400">
+        <figcaption><strong>Fig 4.11</strong> Size-dependent emission colours of quantum dots.</figcaption>
+        </figure>
+
+        <p>For the same material, <strong>larger dots</strong> emit towards red and <strong>smaller dots</strong> emit towards blue. The emission colour can therefore be tuned by controlling the size.</p>
+
+        <h3>TIME-RESOLVED PHOTOLUMINESCENCE (TRPL)</h3>
+
+        <p><strong>PL tells us <em>what wavelength</em> is emitted; TRPL tells us <em>how long</em> the excited state survives.</strong></p>
+
+        <figure style="text-align:center;">
+        <img src="img/steady-state-pl-vs-trpl.png" alt="Steady-state PL spectrum and TRPL decay curve" width="500">
+        <figcaption><strong>Fig 4.12</strong> Steady-state PL spectrum and TRPL decay curve.</figcaption>
+        </figure>
+
+        <h4>STEADY-STATE PL</h4>
+        <ul>
+        <li>Measures PL intensity as a function of <strong>wavelength</strong> under steady excitation.</li>
+        <li>Gives the emission colour, peak position and bandwidth.</li>
+        </ul>
+
+        <h4>TIME-RESOLVED PL</h4>
+        <ul>
+        <li>Measures PL intensity at a <strong>fixed wavelength</strong> as a function of <strong>time</strong> after a short excitation pulse.</li>
+        <li>Gives the excited-state lifetime, decay kinetics and relaxation processes.</li>
+        </ul>
+
+        <h4>PL DECAY AND LIFETIME</h4>
+        <p>For a simple single-exponential decay:</p>
+        \[
+        I(t) = I_0 \, e^{-t/\tau}
+        \]
+        <p>Here \(I_0\) is the initial intensity and \(\tau\) is the <strong>lifetime</strong>, the time taken for the intensity to fall to \(1/e\) (≈ 37%) of its initial value.</p>
+
+        <p>The lifetime depends on both radiative \((k_r)\) and non-radiative \((k_{nr})\) decay rates:</p>
+        \[
+        \frac{1}{\tau} = k_r + k_{nr}
+        \]
+
+        <ul>
+        <li><strong>Faster non-radiative recombination</strong> (for example, through traps) shortens the measured lifetime.</li>
+        <li>Real materials often need a <strong>multi-exponential fit</strong> because several decay pathways or emitter environments are present.</li>
+        </ul>
+
+        <h3>PL LIFETIME (τ): CALCULATION</h3>
+
+        <p><strong>PL process:</strong> absorption of light \((h\nu)\) → excited state → emission of light \((h\nu')\) → return to the ground state \((S_0)\). The emitted photon usually has lower energy than the absorbed one \((h\nu' < h\nu)\), called the <strong>Stokes shift</strong>.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-lifetime-decay-curve.png" alt="PL transitions and single-exponential decay curve" width="500">
+        <figcaption><strong>Fig 4.13</strong> PL process and decay curve.</figcaption>
+        </figure>
+
+        <h4>SINGLE-EXPONENTIAL DECAY</h4>
+        \[
+        I(t) = I_0 \, e^{-t/\tau}
+        \]
+        <ul>
+        <li>\(I(t)\): PL intensity at time \(t\).</li>
+        <li>\(I_0\): PL intensity at \(t = 0\), immediately after excitation.</li>
+        <li>\(t\): time elapsed after excitation.</li>
+        <li>\(\tau\): PL lifetime.</li>
+        </ul>
+
+        <p>At one lifetime \((t = \tau)\):</p>
+        \[
+        I(\tau) = I_0 \, e^{-1} = \frac{I_0}{e} \approx 0.368 \, I_0
+        \]
+        <p>So <strong>36.8%</strong> of the initial intensity remains and <strong>63.2%</strong> has decayed.</p>
+
+        <p>Taking the natural logarithm gives a straight line:</p>
+        \[
+        \ln I(t) = \ln I_0 - \frac{t}{\tau}
+        \]
+        <p>A plot of \(\ln I\) against \(t\) has slope \(-1/\tau\).</p>
+
+        <h4>EXAMPLE</h4>
+        <p>If \(I_0 = 1000\) counts and the intensity falls to 368 counts at \(t = 5\) ns:</p>
+        \[
+        \frac{368}{1000} = e^{-5/\tau} \quad \Rightarrow \quad \tau \approx 5 \text{ ns}
+        \]
+
+        <h4>TYPICAL PL LIFETIME RANGES</h4>
+        <p><strong>Fluorescence:</strong></p>
+        <ul>
+        <li>Emission from a singlet excited state.</li>
+        <li>Spin-allowed transition (fast).</li>
+        <li>Typical lifetime: ~ns.</li>
+        </ul>
+        <p><strong>Phosphorescence:</strong></p>
+        <ul>
+        <li>Emission from a triplet excited state.</li>
+        <li>Spin-forbidden transition (slow).</li>
+        <li>Typical lifetime: ~µs to s.</li>
+        </ul>
+
+        <p><strong>Note:</strong> lifetime strongly indicates the emission mechanism, but it is not always enough for conclusive identification.</p>
+
+        <h4>SHORT AND LONG LIFETIMES</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/excitation-pulse-short-long-lifetime.png" alt="Excitation pulse with short and long lifetime emission decays" width="400">
+        <figcaption><strong>Fig 4.14</strong> Decay of short and long lifetime fluorophores.</figcaption>
+        </figure>
+
+        <p>A short <strong>excitation pulse</strong> raises the fluorophores to the excited state. The emission intensity then decays with time.</p>
+
+        <ul>
+        <li><strong>Short lifetime:</strong> the intensity falls rapidly, as excited states return to the ground state quickly.</li>
+        <li><strong>Long lifetime:</strong> the intensity falls slowly, as excited states survive longer.</li>
+        </ul>
+        \[
+        \tau_{\text{long}} > \tau_{\text{short}}
+        \]
+
+        <h4>EFFECT OF PULSE WIDTH</h4>
+        <p>The excitation pulse should ideally be much shorter than the lifetime being measured. The measured signal is affected by both the pulse shape and the detector response, together called the <strong>instrument response function (IRF)</strong>.</p>
+        <p>If \(\tau\) is comparable to the IRF width, <strong>deconvolution</strong> (usually reconvolution fitting) is needed to obtain an accurate lifetime.</p>
+
+        <h3>PL QUANTUM YIELD (PLQY)</h3>
+
+        <p>PLQY is the <strong>efficiency</strong> with which absorbed photons are converted into emitted photons.</p>
+        \[
+        \text{PLQY} = \frac{\text{Number of photons emitted}}{\text{Number of photons absorbed}}
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/plqy-radiative-nonradiative.png" alt="Radiative and non-radiative pathways after absorption" width="350">
+        <figcaption><strong>Fig 4.15</strong> Competing radiative and non-radiative pathways.</figcaption>
+        </figure>
+
+        <p>After absorption, excited electrons can return to the ground state by two competing pathways:</p>
+        <ul>
+        <li><strong>Radiative pathway:</strong> a photon is emitted (PL).</li>
+        <li><strong>Non-radiative pathway:</strong> energy is lost as heat, with no photon emitted.</li>
+        </ul>
+
+        <p>In terms of the radiative \((k_r)\) and non-radiative \((k_{nr})\) decay rates:</p>
+        \[
+        \text{PLQY} = \frac{k_r}{k_r + k_{nr}} = k_r \, \tau
+        \]
+        <p>Reducing non-radiative recombination, for example by <strong>surface passivation</strong>, increases PLQY.</p>
+
+        <h4>EXAMPLE</h4>
+        <p>If 100 photons are absorbed and 70 photons are emitted:</p>
+        \[
+        \text{PLQY} = \frac{70}{100} = 0.70 = 70\%
+        \]
+
+        <h4>KEY POINTS</h4>
+        <ul>
+        <li>PLQY here ranges from 0 (no emission) to 1 (100% emission).</li>
+        <li>A high PLQY means higher emission efficiency.</li>
+        <li><strong>PL intensity</strong> depends on both absorption and PLQY (and on the measurement setup), whereas PLQY measures only the <strong>efficiency</strong>.</li>
+        </ul>
+
+        <h4>TYPICAL PLQY VALUES (EXAMPLES)</h4>
+        <ul>
+        <li><strong>Organic dyes:</strong> 10–90%</li>
+        <li><strong>Quantum dots:</strong> 20–95%</li>
+        <li><strong>Perovskite nanocrystals:</strong> 50–95%</li>
+        <li><strong>High-quality CdSe/ZnS QDs:</strong> &gt; 90%</li>
+        </ul>
+
+        <h3>CHEMICAL REACTION AFTER PHOTOEXCITATION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/photocatalysis-pathways.png" alt="Pathways of photogenerated electrons and holes in a semiconductor" width="450">
+        <figcaption><strong>Fig 4.16</strong> Pathways after photoexcitation in a semiconductor.</figcaption>
+        </figure>
+
+        <p>Light with \(h\nu \geq E_{\text{gap}}\) excites an electron from the VB to the CB, creating an electron-hole pair:</p>
+        \[
+        \text{Semiconductor} + h\nu \rightarrow e^-_{CB} + h^+_{VB}
+        \]
+
+        <h4>POSSIBLE PATHWAYS</h4>
+        <ul>
+        <li><strong>Pathway 1:</strong> electron-hole recombination in the bulk.</li>
+        <li><strong>Pathway 2:</strong> migration of excitons or charge carriers to the surface.</li>
+        <li><strong>Pathway 3:</strong> electron-hole recombination at the surface.</li>
+        <li><strong>Pathway 4:</strong> transfer of charges to reactants, driving chemical reactions.</li>
+        </ul>
+        <p>Recombination (pathways 1 and 3) wastes the absorbed energy and lowers photocatalytic efficiency.</p>
+
+        <h4>SURFACE REACTIONS</h4>
+        <p><strong>Reduction</strong> by electrons (hydrogen evolution):</p>
+        \[
+        2H^+ + 2e^- \rightarrow H_2
+        \]
+        <p><strong>Oxidation</strong> by holes of a sacrificial donor (D):</p>
+        \[
+        D + h^+ \rightarrow D^+
+        \]
+        <p>The sacrificial donor consumes holes, which suppresses recombination and leaves more electrons available for \(H_2\) production.</p>
+
+        <h4>ENERGY LEVEL REQUIREMENTS</h4>
+        <ul>
+        <li>The CB edge must be more <strong>negative</strong> than the \(H^+/H_2\) potential (0 V vs NHE at pH 0).</li>
+        <li>The VB edge must be more <strong>positive</strong> than the oxidation potential of the donor.</li>
+        </ul>
+
+        <h3>USES OF PHOTOLUMINESCENCE (PL)</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/applications-of-photoluminescence.png" alt="Applications of photoluminescence" width="600">
+        <figcaption><strong>Fig 4.17</strong> Applications of photoluminescence.</figcaption>
+        </figure>
+
+        <h4>OPTICAL PROPERTIES AND MATERIAL QUALITY</h4>
+        <ul>
+        <li>PL gives the emission colour, peak position, intensity and bandwidth.</li>
+        <li>A <strong>narrow FWHM</strong> indicates a uniform material with low disorder.</li>
+        <li>A <strong>broad FWHM</strong> indicates greater disorder or a wider distribution of emitting states.</li>
+        </ul>
+
+        <h4>BAND GAP DETERMINATION</h4>
+        <p>For near-band-edge emission, the band gap can be estimated from the peak wavelength:</p>
+        \[
+        E_g \,(\text{eV}) \approx \frac{1240}{\lambda_{\text{max}} \,(\text{nm})}
+        \]
+        <p>For example, \(\lambda_{\text{max}} = 550\) nm gives \(E_g \approx 2.25\) eV.</p>
+
+        <h4>SIZE AND COMPOSITION ANALYSIS</h4>
+        <ul>
+        <li><strong>Quantum confinement:</strong> the emission red shifts as quantum dot size increases, which helps estimate particle size using a calibration.</li>
+        <li><strong>Doping and composition:</strong> peak position and intensity change with dopant concentration or alloy composition.</li>
+        </ul>
+
+        <h4>IMPURITY AND DEFECT DETECTION</h4>
+        <p>Impurities, defects and trap states often produce additional emission at energies below the band gap. This helps locate energy levels within the gap.</p>
+
+        <h4>DYNAMICS AND LIFETIME MEASUREMENT</h4>
+        <p>TRPL measures carrier lifetimes and gives information on recombination processes.</p>
+        \[
+        \tau_{\text{fast}} < \tau_{\text{medium}} < \tau_{\text{slow}}
+        \]
+
+        <h4>SENSING APPLICATIONS</h4>
+        <ul>
+        <li><strong>Temperature sensing:</strong> peak position, intensity and lifetime can vary with temperature (optical thermometry). Heating commonly causes quenching and, in many materials, a red shift.</li>
+        <li><strong>Biosensing and bioimaging:</strong> PL probes such as quantum dots and dyes detect target analytes by a change in emission and are used to image biological systems.</li>
+        </ul>
+
+        <h4>OPTOELECTRONIC DEVICES</h4>
+        <p>PL materials are widely used in LEDs, displays and other optoelectronic devices.</p>
+
+        <h3>PHOTOLUMINESCENCE (PL) IN SEMICONDUCTORS</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/pl-recombination-pathways.png" alt="Radiative and non-radiative recombination pathways in a semiconductor" width="450">
+        <figcaption><strong>Fig 11.18</strong> Recombination pathways in a semiconductor.</figcaption>
+        </figure>
+
+        <p>Excitation lifts an electron from the valence band (VB) to the conduction band (CB), leaving a hole behind. The carriers or excitons may migrate to the surface before recombining.</p>
+
+        <h4>PATHWAY 1: BAND-EDGE (NBE) RECOMBINATION</h4>
+        <ul>
+        <li>The electron recombines with the hole across the band gap.</li>
+        <li><strong>Radiative:</strong> emits a high-energy photon \(h\nu_1\) near the band edge.</li>
+        </ul>
+        \[
+        h\nu_1 \approx E_g
+        \]
+
+        <h4>PATHWAY 2: DEFECT OR SURFACE STATE RECOMBINATION</h4>
+        <ul>
+        <li>Carriers are captured by states within the band gap before recombining.</li>
+        <li><strong>Radiative:</strong> emits a lower-energy photon \(h\nu_2\), usually red-shifted from the band-edge emission.</li>
+        </ul>
+        \[
+        h\nu_2 < h\nu_1
+        \]
+
+        <h4>PATHWAY 3: NON-RADIATIVE RECOMBINATION</h4>
+        <ul>
+        <li>The energy is released as <strong>heat</strong> (lattice vibrations), often through trap states.</li>
+        <li>No photon is emitted, so it does not contribute to PL and causes <strong>quenching</strong>.</li>
+        </ul>
+
+        <p><strong>Note:</strong> the three pathways compete. Passivating surface defects reduces trap-assisted recombination and can increase the band-edge emission.</p>
+
+        <hr>
+    </div>
+</body>

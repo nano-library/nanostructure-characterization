@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>X-Ray Diffraction (XRD)</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+        	<a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="2.html" rel="next">SEM & EDS \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>X-Ray Diffraction (XRD)</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+
+        <h3>1. INTRODUCTION TO X-RAYS</h3>
+
+        <p><strong>Definition:</strong> Short-wavelength electromagnetic radiation produced either by the <strong>deceleration of high-energy electrons</strong> or by <strong>electronic transitions</strong> of electrons (\(e^-\)) in the inner orbits of an atom.</p>
+
+        <ul>
+        <li><strong>Discovery:</strong> Discovered by <strong>Wilhelm Röntgen</strong>, who named them <em>X-rays</em> because their nature was unknown at the time (also called <strong>Roentgen rays</strong>).</li>
+        <li><strong>First crystal diffraction:</strong> First observed in crystals by <strong>Max von Laue</strong>.</li>
+        <li><strong>Wavelength range:</strong> \(10^{-7}\text{ m}\) to \(10^{-15}\text{ m}\).</li>
+        </ul>
+
+        <p><strong>Types of X-rays (based on energy and penetrating power):</strong></p>
+        <ol>
+        <li><strong>Hard X-rays:</strong> High frequency, high energy, and high penetrating power.</li>
+        <li><strong>Soft X-rays:</strong> Lower energy and lower penetrating power.</li>
+        </ol>
+
+        <h3>2. WHAT IS X-RAY DIFFRACTION (XRD)?</h3>
+
+        <p><strong>Definition:</strong> Crystalline substances (such as minerals) consist of parallel rows/planes of atoms separated by unique interplanar distances. When an incident X-ray beam strikes these crystal layers, scattering occurs. This phenomenon is known as <strong>X-ray diffraction (XRD)</strong>.</p>
+
+        <p><strong>X-ray powder diffraction:</strong> Commonly called <em>powder diffraction</em> because the sample is typically finely ground into a uniform powder before analysis.</p>
+
+        <p><strong>Core principle:</strong> The <strong>direction</strong> and <strong>intensity</strong> of a diffracted X-ray beam depend on the orientation of the crystal lattice relative to the incident radiation.</p>
+
+        <h4>Why XRD is performed (applications)</h4>
+        <ul>
+        <li>Analyze atomic and molecular structures of crystalline materials (phase identification and unit cell dimensions).</li>
+        <li>Measure average spacings between layers or rows of atoms.</li>
+        <li>Determine the orientation of an individual grain or single crystal.</li>
+        <li>Measure the size, shape, and internal stress of small crystalline regions.</li>
+        <li>Identify the crystal structure of an unknown substance.</li>
+        </ul>
+
+        <h3>3. INSTRUMENTATION &amp; PROCEDURE</h3>
+
+        <p>X-ray diffraction is carried out using an <strong>X-ray diffractometer</strong>, which consists of three main components:</p>
+        <ol>
+        <li><strong>X-ray tube (cathode tube)</strong></li>
+        <li><strong>Collimators &amp; monochromators</strong></li>
+        <li><strong>Detectors</strong></li>
+        </ol>
+
+        <h4>A. X-ray tube (cathode tube)</h4>
+
+        <p><strong>Mechanism:</strong></p>
+        <ul>
+        <li>A vacuum tube containing a <strong>tungsten filament</strong> heated under a high voltage of <strong>30–40 kV</strong>.</li>
+        <li>Thermionic electrons (\(e^-\)) are emitted and accelerated toward a metal anode target (typically <strong>copper</strong> or <strong>iron</strong>).</li>
+        <li>High-energy electrons dislodge <strong>inner-shell (core) electrons</strong> (e.g., from the \(K\)-shell) of the target atoms.</li>
+        <li>Outer-shell electrons (e.g., from the \(L\)-shell, \(E_2 \rightarrow E_1\)) drop down to fill these vacancies, emitting characteristic X-ray photons directed toward the sample.</li>
+        </ul>
+
+        <p><strong>Energy efficiency:</strong></p>
+        <ul>
+        <li><strong>~1%</strong> of the total electron kinetic energy is converted into X-rays.</li>
+        <li><strong>~99%</strong> is dissipated as <strong>heat</strong>.</li>
+        </ul>
+
+        <h4>B. Collimators</h4>
+
+        <p><strong>Function:</strong> Narrows a divergent X-ray beam into a parallel, focused beam.</p>
+
+        <p><strong>Construction &amp; working:</strong> Made of two sets of closely packed metal plates separated by a narrow gap. All divergent X-rays are absorbed by the plates except the narrow beam passing straight through the gap.</p>
+
+        <h4>C. Monochromators</h4>
+
+        <p><strong>Function:</strong> Separates and transmits a narrow, single-wavelength portion of the incident radiation and helps polarize the X-ray beam.</p>
+
+        <p><strong>Two methods of monochromatization:</strong></p>
+        <ol>
+        <li><strong>Filter:</strong> A window of absorbing material placed in the beam path that absorbs undesirable wavelengths while allowing the required characteristic wavelength to pass through (partial monochromatization).</li>
+        <li><strong>Crystal monochromator:</strong> A crystalline material (such as \(\text{NaCl}\) or quartz) positioned in the X-ray beam so that the angle of its reflecting crystal planes satisfies <strong>Bragg's equation</strong> for the desired wavelength:
+            \[
+            n\lambda = 2d\sin\theta
+            \]
+        </li>
+        </ol>
+
+        <h3>4. X-RAY DETECTORS</h3>
+
+        <p>Detectors record or measure diffracted X-ray intensities via two primary methods.</p>
+
+        <h4>1. Photographic method</h4>
+
+        <p><strong>Working:</strong> A plane or cylindrical photographic film records the position and intensity of diffracted beams and is subsequently developed.</p>
+
+        <p><strong>Film blackening (optical density, \(D\)):</strong> Measured using a densitometer:</p>
+        \[
+        D = \log\left(\frac{I_0}{I}\right) = \log I_0 - \log I
+        \]
+        <ul>
+        <li>\(I_0\) = intensity of incident ray</li>
+        <li>\(I\) = intensity of transmitted ray</li>
+        <li>\(D\) = optical density (total energy causing blackening of the film)</li>
+        </ul>
+
+        <ul>
+        <li><strong>Advantage:</strong> Captures the entire diffraction pattern on a single film.</li>
+        <li><strong>Disadvantage:</strong> Time-consuming (can take several hours).</li>
+        </ul>
+
+        <h4>2. Counter method</h4>
+
+        <p>Electronic counters measure X-ray intensity directly:</p>
+        <ol>
+        <li><strong>Geiger–Müller (G-M) tube counter</strong></li>
+        <li><strong>Proportional counter</strong></li>
+        <li><strong>Scintillation detector:</strong>
+            <ul>
+            <li><strong>Construction:</strong> Uses a large <strong>sodium iodide crystal activated with thallium (\(\text{NaI(Tl)}\))</strong> coupled to a <strong>photomultiplier tube (PMT)</strong>.</li>
+            <li><strong>Working:</strong> Incident X-rays cause the crystal to emit pulses of visible light (scintillations), which are detected and amplified by the PMT.</li>
+            <li><strong>Use:</strong> Primarily used to measure <strong>short-wavelength X-rays</strong>.</li>
+            </ul>
+        </li>
+        <li><strong>Solid-state semiconductor detector</strong></li>
+        </ol>
+
+      <hr>
+    </div>
+</body>

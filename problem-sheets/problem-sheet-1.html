@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Problem Sheet 1</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn home" href="../index.html">Contents</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Problem Sheet 1</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+
+        <div class="problem">
+            <p class="problem-tag">Problem 1</p>
+            <p>A molecule phosphoresces with a single peak wavelength of 550 nm. The single fluorescence peak is at 500 nm. The absorption peak is at 425 nm. Sketch a rough Jablonski diagram based on this information, labelling transitions and calculating differences in each energy state in nm and cm<sup>-1</sup>. Why does absorption and emission bands are not same?</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>1. Calculations of Energy States</h3>
+                    <p>To find the energy differences, we use the relationship between wavelength (\(\lambda\)) and wavenumber (\(\tilde{\nu}\)):</p>
+                    \[
+                    \tilde{\nu} (\text{cm}^{-1}) = \frac{1}{\lambda (\text{cm})} = \frac{10^7}{\lambda (\text{nm})}
+                    \]
+                    
+                    <p><strong>Absorption (\(S_0 \rightarrow S_1\)):</strong> Peak at 425 nm</p>
+                    \[
+                    \tilde{\nu}_{abs} = \frac{10^7}{425} \approx 23529.4 \text{ cm}^{-1}
+                    \]
+                    
+                    <p><strong>Fluorescence (\(S_1 \rightarrow S_0\)):</strong> Peak at 500 nm</p>
+                    \[
+                    \tilde{\nu}_{fluor} = \frac{10^7}{500} = 20000 \text{ cm}^{-1}
+                    \]
+                    
+                    <p><strong>Phosphorescence (\(T_1 \rightarrow S_0\)):</strong> Peak at 550 nm</p>
+                    \[
+                    \tilde{\nu}_{phos} = \frac{10^7}{550} \approx 18181.8 \text{ cm}^{-1}
+                    \]
+
+                    <p>Based on these, we can approximate the energy levels relative to the ground state (\(S_0\)):</p>
+                    <ul>
+                        <li>Energy of \(S_1\) state \(\approx 23529.4 \text{ cm}^{-1}\) (or 425 nm)</li>
+                        <li>Energy of \(T_1\) state \(\approx 18181.8 \text{ cm}^{-1}\) (or 550 nm)</li>
+                        <li>The energy gap between \(S_1\) and \(T_1\) (\(\Delta E_{ST}\)) is:
+                            \(23529.4 - 18181.8 = 5347.6 \text{ cm}^{-1}\) (which corresponds to a wavelength of \(\frac{10^7}{5347.6} \approx 187 \text{ nm}\)).
+                        </li>
+                    </ul>
+
+                    <h3>2. Jablonski Diagram</h3>
+                    <p>Below is a conceptual representation of the Jablonski diagram. Note that in reality, molecules undergo rapid vibrational relaxation to the lowest vibrational level of the excited state before emitting light.</p>
+                    
+                    <div style="text-align: center; margin: 20px 0; font-family: monospace; line-height: 1.5;">
+                        <div style="display: inline-block; text-align: left;">
+                            <div style="margin-bottom: 10px;">Energy</div>
+                            <div style="position: relative; height: 200px; width: 300px; border-left: 2px solid black; border-bottom: 2px solid black; padding-left: 20px;">
+                                
+                                <!-- S1 Level -->
+                                <div style="position: absolute; top: 20px; left: 20px; right: 20px; border-top: 3px solid blue; text-align: center; margin-top: -1px;">
+                                    <span style="position: relative; top: -15px; color: blue;">S<sub>1</sub></span>
+                                </div>
+                                
+                                <!-- T1 Level -->
+                                <div style="position: absolute; top: 80px; left: 20px; right: 20px; border-top: 3px solid green; text-align: center; margin-top: -1px;">
+                                    <span style="position: relative; top: -15px; color: green;">T<sub>1</sub></span>
+                                </div>
+                                
+                                <!-- S0 Level -->
+                                <div style="position: absolute; bottom: 20px; left: 20px; right: 20px; border-top: 3px solid black; text-align: center; margin-top: -1px;">
+                                    <span style="position: relative; top: -15px;">S<sub>0</sub></span>
+                                </div>
+
+                                <!-- Arrows -->
+                                <!-- Absorption -->
+                                <div style="position: absolute; bottom: 25px; left: 50px; height: 130px; border-left: 2px solid red;">
+                                    <div style="position: absolute; top: -5px; left: -5px; width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 8px solid red;"></div>
+                                    <span style="position: absolute; left: -35px; top: 50px; font-size: 12px; color: red;">Abs<br>425nm</span>
+                                </div>
+                                
+                                <!-- Fluorescence -->
+                                <div style="position: absolute; bottom: 25px; left: 150px; height: 90px; border-left: 2px dashed blue;">
+                                    <div style="position: absolute; bottom: -5px; left: -5px; width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 8px solid blue;"></div>
+                                    <span style="position: absolute; right: -45px; top: 30px; font-size: 12px; color: blue;">Fluor<br>500nm</span>
+                                </div>
+
+                                <!-- Phosphorescence -->
+                                <div style="position: absolute; bottom: 25px; left: 250px; height: 50px; border-left: 2px dashed green;">
+                                    <div style="position: absolute; bottom: -5px; left: -5px; width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 8px solid green;"></div>
+                                    <span style="position: absolute; right: -40px; top: 10px; font-size: 12px; color: green;">Phos<br>550nm</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>3. Why are absorption and emission bands not the same?</h3>
+                    <p>The difference in wavelength (or energy) between the absorption and emission peaks is known as the <strong>Stokes shift</strong>. This phenomenon occurs due to the following reasons:</p>
+                    <ul>
+                        <li><strong>Franck-Condon Principle:</strong> Electronic transitions (absorption) occur much faster than the nuclei can move. Thus, absorption typically occurs from the lowest vibrational level of the ground state (\(S_0\)) to a higher vibrational level of the excited state (\(S_1\)).</li>
+                        <li><strong>Vibrational Relaxation:</strong> After absorption, the molecule rapidly loses excess vibrational energy as heat (non-radiative decay) to reach the lowest vibrational level of the excited state (\(S_1\)). This is known as Kasha's Rule.</li>
+                        <li><strong>Energy Loss:</strong> Because emission (fluorescence) occurs from this vibrationally relaxed \(S_1\) state down to various vibrational levels of the ground state, the emitted photon has less energy than the absorbed photon. Lower energy corresponds to a longer wavelength (e.g., 500 nm emission vs. 425 nm absorption).</li>
+                        <li><strong>Solvent Reorganization:</strong> The surrounding solvent molecules may rearrange to stabilize the excited state before emission occurs, further lowering the energy of the emitted photon.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 2</p>
+            
+            <p><strong>PL Spectra of ZnO Prepared by Two Methods</strong></p>
+            
+            <figure style="text-align:center;">
+                <img src="../img/pl-zno-solvothermal-vs-pld.png" alt="PL spectra of ZnO prepared by solvothermal and PLD methods, showing NBE emission and defect-related emission" width="400">
+                <figcaption><strong>Fig 1</strong> PL Spectra of ZnO: Solvothermal vs PLD method.</figcaption>
+            </figure>
+            
+            <p><strong>PL Spectra of ZnO: Solvothermal vs PLD method</strong></p>
+            <p>ZnO band gap: ~3.3 eV</p>
+            <ol>
+                <li>Compare the PL spectra. Which method gives better optical quality?</li>
+                <li>Why does PLD-ZnO show one major emission, while solvothermal ZnO shows two?</li>
+            </ol>
+            <p><strong>Hint:</strong> Consider NBE emission and defect-related emission.</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>1. Comparison of PL Spectra and Optical Quality</h3>
+                    <p>Based on the provided PL spectra, the <strong>PLD (Pulsed Laser Deposition) method</strong> gives better optical quality.</p>
+                    <p><strong>Reasoning:</strong></p>
+                    <ul>
+                        <li>The PLD-ZnO spectrum (red curve) is dominated by a sharp, intense peak in the ultraviolet region (around 380 nm), which corresponds to Near Band Edge (NBE) emission. The intensity of defect-related emission (the broad band in the visible region) is nearly negligible.</li>
+                        <li>The solvothermal ZnO spectrum (blue curve) shows a strong NBE peak, but it is accompanied by a very broad and intense visible emission band (around 550 nm). A high ratio of NBE to deep-level emission indicates high crystalline quality and a low concentration of defects.</li>
+                    </ul>
+
+                    <h3>2. Difference in Emission Peaks</h3>
+                    <p>ZnO typically exhibits two main emission bands in photoluminescence:</p>
+                    <ul>
+                        <li><strong>Near Band Edge (NBE) Emission:</strong> This is the sharp UV peak seen in both samples at around 380 nm. The energy of this photon is approximately equal to the band gap of ZnO (\(\sim 3.3\) eV).
+                            \[
+                            \lambda \approx \frac{1240 \text{ eV}\cdot\text{nm}}{3.3 \text{ eV}} \approx 375 \text{ nm}
+                            \]
+                            This emission is due to the radiative recombination of free excitons.</li>
+                        <li><strong>Defect-Related (Deep-Level) Emission:</strong> This is the broad visible band seen prominently in the solvothermal sample at ~550 nm (green/yellow region). This emission originates from intrinsic defects in the crystal lattice, such as oxygen vacancies (\(V_O\)), zinc interstitials (\(Zn_i\)), or zinc vacancies (\(V_{Zn}\)).</li>
+                    </ul>
+                    
+                    <p><strong>Why the difference?</strong></p>
+                    <p>The <strong>PLD method</strong> generally produces highly crystalline, stoichiometric thin films with very few native defects. Therefore, the PL spectrum is dominated solely by the NBE emission. The <strong>solvothermal method</strong>, which involves chemical reactions at relatively low temperatures, often results in a higher density of surface defects and native point defects (like oxygen vacancies). These defects create localized energy levels within the band gap, leading to the strong, broad defect-related emission observed at ~550 nm.</p>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 3</p>
+            <p><strong>For CdS nanomaterials, how could you cause:</strong></p>
+            <ol>
+                <li>a blue shift in PL?</li>
+                <li>a red shift in PL?</li>
+                <li>PL spectral broadening?</li>
+            </ol>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>1. Causing a Blue Shift in PL</h3>
+                    <p>A blue shift means the emission shifts to a shorter wavelength (higher energy). For CdS nanomaterials, this can be achieved by:</p>
+                    <ul>
+                        <li><strong>Decreasing Particle Size (Quantum Confinement):</strong> CdS is a semiconductor. When the nanoparticle size is smaller than the Bohr exciton radius, quantum confinement effects become significant. Reducing the particle size increases the effective bandgap, shifting both absorption and near-band-edge (NBE) PL emission to higher energies (blue shift).</li>
+                        <li><strong>Alloying (e.g., Forming CdZnS):</strong> Introducing a wider bandgap material like Zinc (Zn) to form ternary alloys (Cd<sub>1-x</sub>Zn<sub>x</sub>S) increases the overall bandgap of the material, leading to a blue shift.</li>
+                        <li><strong>Surface Passivation:</strong> Surface defect states often cause lower-energy (red-shifted) emission. Passivating the surface (e.g., with organic ligands or a wider bandgap shell like ZnS) can eliminate these trap states, isolating the higher-energy intrinsic band-edge emission.</li>
+                        <li><strong>Improving Crystallinity:</strong> Annealing or optimizing synthesis conditions can reduce deep-level defect states (like sulfur vacancies), causing the emission to be dominated by the higher-energy NBE transition.</li>
+                    </ul>
+
+                    <h3>2. Causing a Red Shift in PL</h3>
+                    <p>A red shift means the emission shifts to a longer wavelength (lower energy). This can be caused by:</p>
+                    <ul>
+                        <li><strong>Increasing Particle Size:</strong> Growing the nanoparticles larger than the exciton Bohr radius causes the quantum confinement effect to diminish. The bandgap approaches the bulk value, resulting in a lower-energy (red-shifted) emission compared to smaller quantum dots.</li>
+                        <li><strong>Introducing Defects (Deep-Level Emission):</strong> Creating intrinsic defects such as sulfur vacancies (\(V_S\)) or cadmium interstitials (\(Cd_i\)) introduces localized energy levels within the bandgap. Radiative recombination through these mid-gap states emits photons with lower energy (visible/trap emission), shifting the PL peak to the red.</li>
+                        <li><strong>Alloying with Narrower Bandgap Materials:</strong> Incorporating elements like Selenium (Se) or Tellurium (Te) to form CdSe or CdSTe alloys decreases the overall bandgap, causing the emission to shift to longer wavelengths.</li>
+                        <li><strong>Aggregation/Ostwald Ripening:</strong> Over time or with specific treatments, nanoparticles may aggregate, effectively acting as larger particles and reducing quantum confinement.</li>
+                    </ul>
+
+                    <h3>3. Causing PL Spectral Broadening</h3>
+                    <p>Spectral broadening means the PL peak becomes wider, spanning a larger range of wavelengths. This occurs due to:</p>
+                    <ul>
+                        <li><strong>Size Distribution (Polydispersity):</strong> If the synthesized CdS nanoparticles have a wide range of sizes, the sample will emit a superposition of different wavelengths (due to varying degrees of quantum confinement). This inhomogeneous broadening is a very common cause in nanomaterials.</li>
+                        <li><strong>High Density of Defect States:</strong> A variety of different defect types (surface traps, vacancies, interstitials) with slightly different energy levels will contribute to a broad, multi-component emission band, typically seen in the visible region (trap emission).</li>
+                        <li><strong>Increased Temperature:</strong> Higher temperatures increase electron-phonon interactions (homogeneous broadening) and provide a wider thermal distribution of carriers within the bands, resulting in broader emission lines.</li>
+                        <li><strong>Strain and Structural Inhomogeneity:</strong> Variations in the crystal lattice or surface strain can alter local bandgap energies, causing the emission from different parts of the sample to vary slightly and broaden the overall peak.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 4</p>
+            <p>Compare and contrast Photoluminescence (PL) and Cathodoluminescence (CL) in terms of their working mechanisms, excitation sources, spatial resolution, and the type of information they provide about a material.</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>1. Photoluminescence (PL)</h3>
+                    <ul>
+                        <li><strong>Mechanism:</strong> "Light in &rarr; Light out". The material is excited with light (typically UV or visible), and it emits light (luminescence) as it relaxes.</li>
+                        <li><strong>Excitation Source:</strong> Photons (light).</li>
+                        <li><strong>Information Provided:</strong> 
+                            <ul>
+                                <li>Electronic structure and band gap.</li>
+                                <li>Defects and impurity levels.</li>
+                                <li>Recombination processes.</li>
+                                <li>Overall electronic properties (e.g., energy levels, trap states, recombination mechanisms).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Spatial Information:</strong> Average over the illuminated area (typically larger).</li>
+                    </ul>
+
+                    <h3>2. Cathodoluminescence (CL)</h3>
+                    <ul>
+                        <li><strong>Mechanism:</strong> "Electrons in &rarr; Light out". A focused high-energy electron beam strikes the sample, and the material emits light which is collected and analyzed.</li>
+                        <li><strong>Excitation Source:</strong> High-energy electrons.</li>
+                        <li><strong>Information Provided:</strong>
+                            <ul>
+                                <li>Morphology (when combined with electron microscopy).</li>
+                                <li>Localized electronic properties.</li>
+                                <li>Defects, impurities, and their spatial distribution.</li>
+                                <li>Variations in luminescence across the material (high spatial resolution).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Spatial Information:</strong> Highly localized (micron to nanometer scale).</li>
+                    </ul>
+
+                    <h3>3. Key Differences Summary</h3>
+                    <ul>
+                        <li><strong>Excitation Source:</strong> PL uses photons (light), whereas CL uses high-energy electrons.</li>
+                        <li><strong>Spatial Information:</strong> PL provides an average signal over a typically larger illuminated area, while CL provides highly localized information on the micron to nanometer scale.</li>
+                        <li><strong>Primary Utility:</strong> PL mainly reveals the overall electronic properties of the material. CL reveals morphology along with localized electronic properties and their spatial distribution.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 5</p>
+            
+            <figure style="text-align:center; display: flex; justify-content: space-around; flex-wrap: wrap;">
+                <div style="width: 45%; margin-bottom: 10px;">
+                    <img src="../img/uv-vis-spectra.png" alt="UV-visible spectra showing absorbance vs wavelength for aCdS and cCdS" style="width: 100%;">
+                    <figcaption><strong>UV-visible spectra</strong></figcaption>
+                </div>
+                <div style="width: 45%; margin-bottom: 10px;">
+                    <img src="../img/pl-spectra.png" alt="PL spectra showing PL intensity vs emission wavelength for aCdS and cCdS" style="width: 100%;">
+                    <figcaption><strong>PL spectra</strong></figcaption>
+                </div>
+            </figure>
+
+            <p>The band gap, \(E_g\) for cCdS and aCdS are 2.78 eV and 2.36 eV, respectively.</p>
+
+            <ul>
+                <li>Both samples are CdS. Why do their PL spectra look so different?</li>
+                <li>Calculate the photon energy for both CdS.</li>
+                <li>What type of emission?</li>
+                <li>If aCdS emits at 550–580 nm while cCdS emits at 470–490 nm, what does the red-shifted emission suggest?</li>
+                <li>Both samples are CdS. Why does changing the synthesis method change the PL?</li>
+            </ul>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>1. Why do their PL spectra look so different?</h3>
+                    <p>The two samples represent different structural forms of Cadmium Sulfide: <strong>cCdS</strong> (crystalline CdS) and <strong>aCdS</strong> (amorphous CdS).</p>
+                    <ul>
+                        <li><strong>cCdS:</strong> Due to its highly ordered crystalline structure, it has fewer intrinsic defects. Its PL spectrum is dominated by Near-Band-Edge (NBE) emission, which appears as relatively sharp peaks close to its band gap energy.</li>
+                        <li><strong>aCdS:</strong> Lacking long-range order, the amorphous structure contains a high density of dangling bonds and structural defects. These create a broad distribution of localized energy states within the bandgap. Consequently, the PL spectrum of aCdS is dominated by broad, deep-level defect emission, appearing very different from the crystalline sample.</li>
+                    </ul>
+
+                    <h3>2. Calculate the photon energy for both CdS</h3>
+                    <p>The photon energy \(E\) can be calculated using the relation \(E = \frac{hc}{\lambda} \approx \frac{1240 \text{ eV}\cdot\text{nm}}{\lambda (\text{nm})}\).</p>
+                    <ul>
+                        <li><strong>cCdS (Peaks at 470 nm and 490 nm):</strong>
+                            <br>\(E_{470} = \frac{1240}{470} \approx 2.64 \text{ eV}\)
+                            <br>\(E_{490} = \frac{1240}{490} \approx 2.53 \text{ eV}\)
+                        </li>
+                        <li><strong>aCdS (Peaks at 550 nm and 580 nm):</strong>
+                            <br>\(E_{550} = \frac{1240}{550} \approx 2.25 \text{ eV}\)
+                            <br>\(E_{580} = \frac{1240}{580} \approx 2.14 \text{ eV}\)
+                        </li>
+                    </ul>
+                    <p><em>Note:</em> These emission energies are lower than the respective bandgaps (2.78 eV for cCdS and 2.36 eV for aCdS) due to the Stokes shift.</p>
+
+                    <h3>3. What type of emission?</h3>
+                    <ul>
+                        <li><strong>cCdS (470–490 nm):</strong> This is <strong>Near-Band-Edge (NBE) emission</strong> (also known as excitonic emission). The emitted photon energy (2.53–2.64 eV) is slightly less than the bandgap (2.78 eV) and is characteristic of radiative recombination of free excitons or shallow donor-acceptor pairs in a highly crystalline material.</li>
+                        <li><strong>aCdS (550–580 nm):</strong> This is <strong>Deep-Level Emission (DLE)</strong> or defect-related emission. The photon energy (2.14–2.25 eV) is significantly lower than the bandgap (2.36 eV). This indicates that recombination is occurring through localized mid-gap defect states (such as sulfur vacancies or cadmium interstitials) rather than directly across the band edge.</li>
+                    </ul>
+
+                    <h3>4. What does the red-shifted emission suggest?</h3>
+                    <p>The red-shift from 470–490 nm (cCdS) to 550–580 nm (aCdS) indicates a transition to lower-energy radiative recombination pathways. This suggests:</p>
+                    <ul>
+                        <li>A higher density of <strong>deep trap states</strong> within the bandgap of aCdS.</li>
+                        <li>The emission mechanism has shifted from band-to-band (or shallow excitonic) recombination to <strong>recombination through defect centers</strong>.</li>
+                        <li>The amorphous nature of aCdS creates a broad distribution of localized tail states that extend deep into the forbidden gap, allowing for lower-energy transitions.</li>
+                    </ul>
+
+                    <h3>5. Why does changing the synthesis method change the PL?</h3>
+                    <p>The synthesis method dictates the <strong>crystallinity, particle size, morphology, and defect concentration</strong> of the material.</p>
+                    <ul>
+                        <li>The method producing <strong>cCdS</strong> likely involves conditions (e.g., higher temperature, suitable capping agents) that promote high crystallinity and fewer structural defects, resulting in clean band-edge emission.</li>
+                        <li>The method producing <strong>aCdS</strong> likely occurs under conditions (e.g., rapid precipitation at low temperatures) that result in an amorphous structure with abundant surface states and intrinsic defects (like vacancies). These defects act as non-radiative or low-energy radiative recombination centers, drastically altering the PL profile.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 6</p>
+            
+            <h3>CdS preparation</h3>
+            
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; margin-bottom: 20px;">
+                <div style="width: 48%;">
+                    <figure style="text-align:center;">
+                        <img src="../img/cds-synthesis-scheme.png" alt="Synthesis scheme for CdS QDs capped with MAA" style="width: 100%; max-width: 400px;">
+                        <figcaption><strong>Synthesis Scheme:</strong> Preparation of MAA-capped CdS QDs</figcaption>
+                    </figure>
+                    <figure style="text-align:center; margin-top: 15px;">
+                        <img src="../img/cds-optical-images.png" alt="Optical images of CdS QDs in vials showing color change from pale yellow to orange" style="width: 100%; max-width: 400px;">
+                        <figcaption><strong>Optical Images:</strong> Vials of CdS (I) to CdS (V) under ambient light</figcaption>
+                    </figure>
+                </div>
+                
+                <div style="width: 48%;">
+                    <figure style="text-align:center;">
+                        <img src="../img/cds-absorbance-spectra.png" alt="Absorbance spectra of CdS QDs (I to V)" style="width: 100%; max-width: 400px;">
+                        <figcaption><strong>Absorbance:</strong> UV-Vis spectra of CdS QDs (I to V)</figcaption>
+                    </figure>
+                    <figure style="text-align:center; margin-top: 15px;">
+                        <img src="../img/cds-pl-spectra.png" alt="PL spectra of CdS QDs (I to V) showing peak shifting" style="width: 100%; max-width: 400px;">
+                        <figcaption><strong>PL Spectra:</strong> Photoluminescence emission spectra of CdS QDs (I to V)</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <p><strong>Questions:</strong></p>
+            <ul>
+                <li>Arrange the CdS QDs in order of increasing size based on their PL spectra: CdS (I), CdS (II), CdS (III), CdS (IV), CdS (V).</li>
+                <li>Why did peak shifting happen?</li>
+            </ul>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>1. Order of Increasing Size</h3>
+                    <p>Based on the PL spectra provided, the order of increasing size is:</p>
+                    <p style="text-align: center; font-weight: bold; font-size: 1.1em;">CdS (V) &lt; CdS (IV) &lt; CdS (III) &lt; CdS (II) &lt; CdS (I)</p>
+                    
+                    <p><strong>Reasoning:</strong></p>
+                    <p>This behavior is governed by the <strong>Quantum Confinement Effect</strong>. In semiconductor quantum dots (QDs), when the particle size is smaller than the exciton Bohr radius, the energy levels become discrete.</p>
+                    <ul>
+                        <li><strong>Smaller particles</strong> confine the electrons and holes more tightly, which increases the kinetic energy of the charge carriers and leads to a larger effective bandgap. A larger bandgap means higher energy emission (shorter wavelength, blue-shifted).</li>
+                        <li><strong>Larger particles</strong> have less confinement, resulting in a smaller effective bandgap and lower energy emission (longer wavelength, red-shifted).</li>
+                    </ul>
+                    <p>Looking at the PL spectra (Figure c), sample <strong>CdS (V)</strong> has the highest emission energy peak (around 2.55 eV), indicating it has the smallest bandgap and therefore the <strong>smallest particle size</strong>. Conversely, <strong>CdS (I)</strong> has the lowest emission energy peak (around 2.15 eV), indicating the <strong>largest particle size</strong>.</p>
+
+                    <h3>2. Why did peak shifting happen?</h3>
+                    <p>The peak shifting (both in absorbance and PL) is a direct result of the <strong>Quantum Confinement Effect</strong> due to <strong>particle size variation</strong> during synthesis.</p>
+                    <ul>
+                        <li><strong>Growth Kinetics:</strong> During the synthesis (as shown in the scheme), as the reaction proceeds or as conditions (like time or MAA concentration) vary across samples I to V, the CdS nanoparticles grow to different sizes. Sample (I) likely grew the largest, while sample (V) remained the smallest.</li>
+                        <li><strong>Capping Agent Role:</strong> MAA (mercaptoacetic acid) acts as a capping ligand. It binds to the surface of the CdS QDs and controls their growth. Variations in how effectively the MAA caps the particles in different batches (I-V) lead to different final sizes.</li>
+                        <li><strong>Continuous Shift:</strong> As the particle size increases from sample V to sample I, the overlap of electron and hole wavefunctions changes, the energy gap between the Highest Occupied Molecular Orbital (HOMO) and Lowest Unoccupied Molecular Orbital (LUMO) decreases. This decrease in energy gap causes the absorption edge (Figure a) and emission peak (Figure c) to shift to lower energies (red shift), which corresponds to longer wavelengths.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem Statement</p>
+            
+            <p><strong>Why does AuNP absorb around ~520 nm?</strong></p>
+
+            <figure style="text-align:center;">
+                <img src="../img/aunp-synthesis-and-absorption.png" alt="Synthesis of gold nanoparticles from KAuCl4 and their absorption spectrum showing a peak at ~520 nm" width="600">
+                <figcaption><strong>Figure:</strong> Synthesis of AuNPs via reduction and their characteristic UV-Vis absorption spectrum.</figcaption>
+            </figure>
+            
+            <p>As shown in the figure, the chemical reduction of \(KAuCl_4\) (\(Au^{3+}\), yellow solution) to \(Au^0\) nanoparticles using a reducing agent results in a ruby red solution. The corresponding absorption spectrum exhibits a distinct peak at ~520–530 nm.</p>
+            
+            <p>Explain the physical phenomenon responsible for this specific absorption band and why it results in the observed color.</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>1. The Phenomenon: Localized Surface Plasmon Resonance (LSPR)</h3>
+                    <p>The strong absorption of gold nanoparticles (AuNPs) around 520 nm is due to a phenomenon called <strong>Localized Surface Plasmon Resonance (LSPR)</strong>.</p>
+                    <p>When light (an electromagnetic wave) interacts with a metal nanoparticle, the oscillating electric field of the light exerts a force on the free conduction electrons in the metal. This causes the electron cloud to oscillate collectively relative to the positively charged atomic lattice.</p>
+                    
+                    <h3>2. Why ~520 nm?</h3>
+                    <p>At a specific frequency (or wavelength) of incident light, the oscillation of the surface electron cloud is in resonance with the light's electric field. For spherical gold nanoparticles in an aqueous medium, this resonance condition is met in the green region of the visible spectrum, specifically around <strong>520 nm</strong>. </p>
+                    <p>At this wavelength, the nanoparticles strongly absorb and scatter the incident light. The exact position of this peak is highly dependent on the nanoparticle's size, shape, and the surrounding dielectric environment.</p>
+
+                    <h3>3. Connection to Observed Color</h3>
+                    <p>The ruby red color of the AuNP solution is a direct consequence of this absorption. </p>
+                    <ul>
+                        <li>Because the nanoparticles strongly absorb light at ~520 nm (green light), that light is removed from the transmitted or reflected spectrum.</li>
+                        <li>According to color theory, the complementary color of green is red. Therefore, the light that reaches our eyes is predominantly red, giving the colloidal solution its characteristic deep red color.</li>
+                    </ul>
+                    
+                    <p><em>Note:</em> The slide also mentions silver nanoparticles (AgNPs) exhibit a similar SPR band but at a shorter wavelength (~420 nm, blue region), which is why silver colloids typically appear yellow/orange. This highlights how the plasmon resonance frequency is material-dependent.</p>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 7</p>
+            
+            <h3>You prepared Au nanoparticles.....</h3>
+            
+            <figure style="text-align:center;">
+                <img src="../img/aunp-synthesis-xps.png" alt="Synthesis of gold nanoparticles and questions regarding their characterization using XPS" width="600">
+                <figcaption><strong>Figure:</strong> Synthesis of Au nanoparticles and characterization questions.</figcaption>
+            </figure>
+
+            <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+                <p><u>But....how do you know ?</u></p>
+                <ul>
+                    <li>Is all Au<sup>3+</sup> really reduced to Au<sup>0</sup> ?</li>
+                    <li>Is there any Au<sup>+</sup> or Au<sup>3+</sup> left ?</li>
+                    <li>Are there surface oxides or adsorbed species ?</li>
+                    <li>What is the chemical state of Au on the nanoparticle surface ?</li>
+                </ul>
+            </div>
+
+            <div style="border: 1px solid #ccc; padding: 10px;">
+                <p><u>What XPS can tell us.....</u></p>
+                <ul>
+                    <li>Which elements are present (Au, C, O, N...)</li>
+                    <li>Chemical/oxidation state (Au<sup>0</sup> vs Au<sup>+/3+</sup>)</li>
+                    <li>Surface composition (top few nanometers)</li>
+                </ul>
+            </div>
+
+            <p><strong>Question:</strong> Explain how X-ray Photoelectron Spectroscopy (XPS) can be used to answer the specific questions regarding the chemical state and surface composition of the synthesized gold nanoparticles.</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>Using XPS to Characterize Au Nanoparticles</h3>
+                    <p>While the color change from yellow to ruby red is a strong visual indicator that gold nanoparticles (AuNPs) have formed (due to Localized Surface Plasmon Resonance), it does not guarantee complete reduction or a clean surface. <strong>X-ray Photoelectron Spectroscopy (XPS)</strong> is the ideal tool to answer the questions raised in the problem statement.</p>
+
+                    <ul>
+                        <li><strong>Is all Au<sup>3+</sup> really reduced to Au<sup>0</sup>? / Is there any Au<sup>+</sup> or Au<sup>3+</sup> left?</strong>
+                            <p>XPS can precisely determine the oxidation state of gold by measuring the binding energy of core electrons (specifically the Au 4f<sub>7/2</sub> and 4f<sub>5/2</sub> doublet peaks).</p>
+                            <ul>
+                                <li>Metallic gold, <strong>Au<sup>0</sup></strong>, typically shows an Au 4f<sub>7/2</sub> binding energy around <strong>84.0 eV</strong>.</li>
+                                <li>Ionic gold species, such as <strong>Au<sup>+</sup></strong> or <strong>Au<sup>3+</sup></strong>, have shifted binding energies (e.g., Au<sup>3+</sup> in Au<sub>2</sub>O<sub>3</sub> is usually around 85.5–86.0 eV).</li>
+                            </ul>
+                            <p>By deconvoluting the XPS spectrum, one can see if there are higher binding energy shoulders indicating residual unreacted precursors or unreduced surface ions.</p>
+                        </li>
+
+                        <li><strong>Are there surface oxides or adsorbed species?</strong>
+                            <p>The elemental survey scan in XPS will reveal the presence of other elements. If oxygen (O 1s) is detected, it could indicate surface oxidation or the presence of capping agents (like citrate). Carbon (C 1s) is almost always present due to adventitious carbon or the capping ligands used during synthesis (e.g., the reducing agent).</p>
+                        </li>
+
+                        <li><strong>What is the chemical state of Au on the nanoparticle surface?</strong>
+                            <p>XPS is an inherently <strong>surface-sensitive</strong> technique. Because photoelectrons have a short inelastic mean free path, XPS primarily probes the top <strong>1 to 10 nanometers</strong> of the material. This makes it perfect for analyzing the outermost layer of the nanoparticles, where the surface atoms may have a different chemical state or coordination environment compared to the bulk atoms in the core.</p>
+                        </li>
+                    </ul>
+
+                    <p><strong>Conclusion:</strong> XPS provides the necessary elemental and chemical state information to verify the success of the synthesis, ensuring that the gold precursor has been fully reduced to metallic nanoparticles and allowing for the identification of any surface contaminants or stabilizing ligands.</p>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 8</p>
+            <p>A 1.20 g sample of calcium oxalate monohydrate (CaC<sub>2</sub>O<sub>4</sub>&middot;H<sub>2</sub>O) is partially decomposed on heating to give a residue of 0.62 g. Further heating to complete decomposition gave the final residue (CaO) weighs 0.46 g.</p>
+            
+            <p>(i) Calculate the theoretical weight of the final residue, CaO after complete decomposition.</p>
+            <p>(ii) Calculate the degree of decomposition (X) corresponding to the 0.62 g intermediate stage.</p>
+            <p>(iii) The percentage weight loss at that stage.</p>
+            
+            <p>Given: M (CaC<sub>2</sub>O<sub>4</sub>&middot;H<sub>2</sub>O) = 146.1 g mol<sup>-1</sup>, M(CaO) = 56.1 g mol<sup>-1</sup></p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>(i) Theoretical weight of the final residue (CaO)</h3>
+                    <p>The overall decomposition reaction is:</p>
+                    \[
+                    \text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O (s)} \xrightarrow{\Delta} \text{CaO (s)} + \text{CO (g)} + \text{CO}_2\text{(g)} + \text{H}_2\text{O (g)}
+                    \]
+                    
+                    <p><strong>Step 1: Calculate moles of initial sample</strong></p>
+                    \[
+                    \text{Moles of CaC}_2\text{O}_4\cdot\text{H}_2\text{O} = \frac{\text{Mass}}{\text{Molar Mass}} = \frac{1.20 \text{ g}}{146.1 \text{ g mol}^{-1}} \approx 0.008214 \text{ mol}
+                    \]
+
+                    <p><strong>Step 2: Calculate theoretical yield of CaO</strong></p>
+                    <p>From the stoichiometry of the reaction (1:1 ratio), the moles of CaO produced equal the moles of the starting hydrate.</p>
+                    \[
+                    \text{Moles of CaO} = 0.008214 \text{ mol}
+                    \]
+                    \[
+                    \text{Theoretical Mass of CaO} = \text{Moles} \times \text{Molar Mass} = 0.008214 \text{ mol} \times 56.1 \text{ g mol}^{-1}
+                    \]
+                    \[
+                    \text{Theoretical Mass of CaO} \approx 0.4608 \text{ g}
+                    \]
+                    <p class="answer"><strong>Answer:</strong> The theoretical weight of the final residue is approximately <strong>0.461 g</strong> (which matches the given experimental value of 0.46 g).</p>
+
+                    <hr>
+
+                    <h3>(ii) Degree of decomposition (X) at the intermediate stage</h3>
+                    <p>At the intermediate stage, the residue (0.62 g) consists of a mixture of unreacted starting material (\(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}\)) and the completely decomposed product (\(\text{CaO}\)).</p>
+                    
+                    <p>Let \(X\) be the fraction (degree) of the initial sample that has decomposed.</p>
+                    <ul>
+                        <li>Mass of decomposed sample = \(1.20 \cdot X\)</li>
+                        <li>Mass of unreacted sample = \(1.20 \cdot (1 - X)\)</li>
+                        <li>Mass of CaO formed from the decomposed portion = \((1.20 \cdot X) \times \left(\frac{56.1}{146.1}\right)\)</li>
+                    </ul>
+
+                    <p>The total mass of the residue is the sum of the unreacted sample and the formed CaO:</p>
+                    \[
+                    \text{Total Residue} = \text{Mass of unreacted hydrate} + \text{Mass of CaO formed}
+                    \]
+                    \[
+                    0.62 = 1.20(1 - X) + 1.20X \left(\frac{56.1}{146.1}\right)
+                    \]
+                    
+                    <p>Divide the entire equation by 1.20 to simplify:</p>
+                    \[
+                    \frac{0.62}{1.20} = 1 - X + X \left(\frac{56.1}{146.1}\right)
+                    \]
+                    \[
+                    0.5167 = 1 - X \left(1 - \frac{56.1}{146.1}\right)
+                    \]
+                    \[
+                    0.5167 = 1 - X \left(\frac{146.1 - 56.1}{146.1}\right)
+                    \]
+                    \[
+                    0.5167 = 1 - X \left(\frac{90.0}{146.1}\right)
+                    \]
+                    \[
+                    X \left(\frac{90.0}{146.1}\right) = 1 - 0.5167 = 0.4833
+                    \]
+                    \[
+                    X = 0.4833 \times \left(\frac{146.1}{90.0}\right)
+                    \]
+                    \[
+                    X \approx 0.7846
+                    \]
+                    <p class="answer"><strong>Answer:</strong> The degree of decomposition (X) is approximately <strong>0.785</strong> (or <strong>78.5%</strong>).</p>
+
+                    <hr>
+
+                    <h3>(iii) Percentage weight loss at that stage</h3>
+                    <p>The weight loss is the difference between the initial mass and the mass of the residue at the intermediate stage.</p>
+                    \[
+                    \text{Weight Loss} = \text{Initial Mass} - \text{Intermediate Residue Mass}
+                    \]
+                    \[
+                    \text{Weight Loss} = 1.20 \text{ g} - 0.62 \text{ g} = 0.58 \text{ g}
+                    \]
+                    
+                    <p>Calculate the percentage:</p>
+                    \[
+                    \text{Percentage Weight Loss} = \left( \frac{\text{Weight Loss}}{\text{Initial Mass}} \right) \times 100\%
+                    \]
+                    \[
+                    \text{Percentage Weight Loss} = \left( \frac{0.58}{1.20} \right) \times 100\% \approx 48.33\%
+                    \]
+                    <p class="answer"><strong>Answer:</strong> The percentage weight loss at that stage is <strong>48.33%</strong>.</p>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 9</p>
+            <p>GaN has band gap 3.40 eV and the luminescence spectrum shows a sharp peak at 365 nm and a broad emission around 550 nm.</p>
+            <p>(i) Identify each luminescence peak and justify your identification.</p>
+            <p>(ii) Explain the physical origin of each emission.</p>
+            <p>(iii) Comment on the quality of the GaN sample based on the given spectrum.</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>(i) Identification and Justification of Peaks</h3>
+                    <p>To identify the peaks, we can calculate the energy of the emitted photons using the relationship \(E (\text{eV}) = \frac{1240}{\lambda (\text{nm})}\):</p>
+                    <ul>
+                        <li><strong>Sharp peak at 365 nm:</strong>
+                            \[
+                            E = \frac{1240}{365 \text{ nm}} \approx 3.40 \text{ eV}
+                            \]
+                            <strong>Identification:</strong> This is the <strong>Near-Band-Edge (NBE) emission</strong>.
+                            <br><strong>Justification:</strong> The photon energy (3.40 eV) perfectly matches the band gap of the material. This indicates that the emission is due to direct recombination of electrons from the conduction band (or shallow excitonic states) to the valence band.
+                        </li>
+                        <li><strong>Broad emission around 550 nm:</strong>
+                            \[
+                            E = \frac{1240}{550 \text{ nm}} \approx 2.25 \text{ eV}
+                            \]
+                            <strong>Identification:</strong> This is a <strong>Deep-Level Emission (DLE)</strong> or <strong>defect-related emission</strong>.
+                            <br><strong>Justification:</strong> The photon energy (2.25 eV) is significantly lower than the band gap (3.40 eV). A broad peak at lower energy indicates that radiative recombination is occurring through localized energy states located deep within the forbidden band gap, rather than across the full band gap.
+                        </li>
+                    </ul>
+
+                    <h3>(ii) Physical Origin of Each Emission</h3>
+                    <ul>
+                        <li><strong>NBE Emission (365 nm):</strong> This originates from intrinsic, radiative band-to-band transitions or the decay of free excitons. It represents the fundamental optical transition of the perfect GaN crystal lattice.</li>
+                        <li><strong>DLE (550 nm):</strong> Commonly referred to as the "yellow luminescence" in GaN, this broad band originates from intrinsic point defects or impurities. The most widely accepted mechanism is a transition from the conduction band (or a shallow donor state) to a deep acceptor level. These deep acceptors are typically associated with gallium vacancies (\(V_{Ga}\)), carbon impurities substituting on nitrogen sites (\(C_N\)), or their complexes.</li>
+                    </ul>
+
+                    <h3>(iii) Quality of the GaN Sample</h3>
+                    <p>The sample is likely of <strong>moderate to poor optical quality</strong>.</p>
+                    <p><strong>Reasoning:</strong> In high-quality, pristine GaN, the luminescence spectrum should be completely dominated by the sharp NBE emission. The presence of a very broad, intense defect-related emission at 550 nm indicates a high concentration of deep-level defects and impurities in the crystal lattice. These defects act as non-radiative or sub-bandgap radiative recombination centers, which degrades the optoelectronic efficiency of the material.</p>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 10</p>
+            <p>3. Five CdS QD samples prepared with increasing mercapto acetic acid (MAA) concentration show the following PL maxima:</p>
+
+            <table style="border-collapse: collapse; margin: 15px 0; width: 50%; text-align: left;">
+                <thead>
+                    <tr style="background-color: #1e4e79; color: white;">
+                        <th style="padding: 8px; border: 1px solid #ccc;">Sample</th>
+                        <th style="padding: 8px; border: 1px solid #ccc;">PL maximum</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #e8f0f7;">
+                        <td style="padding: 8px; border: 1px solid #ccc;"><strong>CdS-I</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ccc;">568 nm</td>
+                    </tr>
+                    <tr style="background-color: #d0dce7;">
+                        <td style="padding: 8px; border: 1px solid #ccc;"><strong>CdS-II</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ccc;">508 nm</td>
+                    </tr>
+                    <tr style="background-color: #e8f0f7;">
+                        <td style="padding: 8px; border: 1px solid #ccc;"><strong>CdS-III</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ccc;">492 nm</td>
+                    </tr>
+                    <tr style="background-color: #d0dce7;">
+                        <td style="padding: 8px; border: 1px solid #ccc;"><strong>CdS-IV</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ccc;">484 nm</td>
+                    </tr>
+                    <tr style="background-color: #e8f0f7;">
+                        <td style="padding: 8px; border: 1px solid #ccc;"><strong>CdS-V</strong></td>
+                        <td style="padding: 8px; border: 1px solid #ccc;">480 nm</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>(a) Arrange the samples in order of increasing QD size.</p>
+            <p>(b) Is the PL shift a red shift or blue shift?</p>
+            <p>(c) Explain the shift using quantum confinement.</p>
+            <p>(d) What does the change in PL tell you about the electronic properties of the QDs?</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>(a) Arrange the samples in order of increasing QD size</h3>
+                    <p class="answer"><strong>CdS-V &lt; CdS-IV &lt; CdS-III &lt; CdS-II &lt; CdS-I</strong></p>
+                    <p><strong>Reasoning:</strong> Due to the quantum confinement effect, smaller quantum dots exhibit higher energy (shorter wavelength) emission, while larger quantum dots exhibit lower energy (longer wavelength) emission. Therefore, the sample with the shortest PL wavelength (480 nm, CdS-V) has the smallest size, and the one with the longest wavelength (568 nm, CdS-I) has the largest size.</p>
+
+                    <h3>(b) Is the PL shift a red shift or blue shift?</h3>
+                    <p>As the MAA concentration increases (from sample I to sample V), the PL maximum shifts from 568 nm to 480 nm. Since the wavelength is decreasing, this is a <strong>blue shift</strong>.</p>
+
+                    <h3>(c) Explain the shift using quantum confinement</h3>
+                    <p>Mercapto acetic acid (MAA) acts as a capping agent during the synthesis of the CdS quantum dots. Increasing the concentration of MAA restricts the growth of the nanoparticles, resulting in smaller particle sizes.</p>
+                    <p>According to the <strong>quantum confinement effect</strong>, when the size of a semiconductor particle becomes comparable to or smaller than its exciton Bohr radius, the energy levels become discrete. Confining the electron-hole pair to a smaller volume increases their kinetic energy, which effectively increases the bandgap energy of the material.</p>
+                    <p>Therefore, a higher MAA concentration leads to smaller QDs, stronger quantum confinement, a larger effective bandgap, and consequently, higher energy (shorter wavelength, blue-shifted) photon emission.</p>
+
+                    <h3>(d) What does the change in PL tell you about the electronic properties of the QDs?</h3>
+                    <p>The shift in the PL peak demonstrates that the <strong>electronic properties (specifically the effective bandgap) of CdS quantum dots are highly tunable</strong> and depend directly on their physical size. By simply changing the synthesis conditions (like capping agent concentration) to control particle size, one can precisely engineer the energy levels and optical emission of the material without changing its chemical composition.</p>
+
+                </div>
+            </details>
+        </div>
+
+        <hr>  
+    </div>
+</body>
+</html>

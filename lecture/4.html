@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Atomic Force Microscopy</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="3.html" rel="prev">\(\leftarrow\) TEM & HRTEM</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="5.html" rel="next">STM \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Atomic Force Microscopy</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>ATOMIC FORCE MICROSCOPY (AFM)</h3>
+
+        <p><strong>What is the "force" in AFM?</strong> It is the interaction force between the <strong>atoms in the tip</strong> and the <strong>atoms in the sample</strong>.</p>
+
+        <ul>
+        <li>The tip–sample interaction force can be <strong>attractive</strong> or <strong>repulsive</strong>, depending on how close the tip is to the surface.</li>
+        <li>These forces are extremely small, so AFM measures them <strong>indirectly</strong> using a flexible cantilever.</li>
+        </ul>
+
+        <h4>AFM PROBE</h4>
+
+        <p>The probe is the small sensing part that interacts with the sample.</p>
+
+        \[
+        \text{AFM probe} = \text{Cantilever} + \text{Sharp tip}
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/afm-probe.png" alt="AFM probe with cantilever and sharp tip above the sample" width="450">
+        <figcaption><strong>Fig 4.15</strong> AFM probe: cantilever and sharp tip.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Repulsion:</strong> the cantilever bends <strong>up</strong>, away from the sample.</li>
+        <li><strong>No force:</strong> the cantilever stays straight.</li>
+        <li><strong>Attraction:</strong> the cantilever bends <strong>down</strong>, towards the sample.</li>
+        </ul>
+
+        <h4>AFM CANTILEVER</h4>
+
+        <figure style="text-align:center;">
+        <img src="img/afm-cantilever-sem.png" alt="SEM images of an AFM cantilever and its pyramidal tip" width="450">
+        <figcaption><strong>Fig 4.16</strong> SEM images of a typical AFM cantilever and its pyramidal tip.</figcaption>
+        </figure>
+
+        <ul>
+        <li>The tip is extremely sharp, so it interacts with only a very small region of the sample.</li>
+        <li>Common tip shapes are <strong>pyramidal</strong> or <strong>conical</strong>.</li>
+        <li>The tip radius of curvature is usually in the nanometer range. A sharper tip gives better resolution.</li>
+        </ul>
+
+        <p><strong>Typical parameters:</strong></p>
+        <ul>
+        <li><strong>Force constant:</strong> 0.1 – 1 N/m</li>
+        <li><strong>Force range:</strong> nN (\(10^{-9}\) N) to \(\mu\)N (\(10^{-6}\) N) in air</li>
+        <li><strong>Probe material:</strong> \(\text{Si}_3\text{N}_4\), Si or CNTs</li>
+        <li><strong>Tip height:</strong> 3 – 25 \(\mu\)m</li>
+        <li><strong>Tip radius:</strong> 5 – 50 nm (&lt;10 nm for high-resolution imaging)</li>
+        <li><strong>Cantilever length:</strong> 100 – 500 \(\mu\)m</li>
+        <li><strong>Cantilever thickness:</strong> 0.5 – 10 \(\mu\)m</li>
+        </ul>
+
+        <h3>SAMPLE–TIP FORCE MEASUREMENT</h3>
+
+        <p>The force between the probe and the sample depends on two things: the <strong>spring constant</strong> (stiffness) of the cantilever and the <strong>distance</strong> between the probe and the sample surface.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/afm-force-distance.png" alt="Force versus probe distance curve showing attractive and repulsive regimes" width="450">
+        <figcaption><strong>Fig 4.17</strong> Force versus probe distance from the sample.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Far from the surface:</strong> the force is about zero, so there is no deflection.</li>
+        <li><strong>Attractive regime:</strong> as the tip comes closer, it is pulled towards the surface.</li>
+        <li><strong>Repulsive regime:</strong> at very small distances the tip is in hard contact with the surface, and the force rises steeply.</li>
+        </ul>
+
+        <h3>HOOKE'S LAW: FORCE FROM CANTILEVER DEFLECTION</h3>
+
+        <p>The cantilever acts like a spring. The tip–sample force \(F\) causes a deflection \(z\), and Hooke's law links the two:</p>
+
+        \[
+        F = -k\,z
+        \]
+
+        <ul>
+        <li>\(F\): tip–sample interaction force</li>
+        <li>\(k\): spring constant (stiffness) of the cantilever</li>
+        <li>\(z\): cantilever deflection (z-direction)</li>
+        </ul>
+
+        <p><strong>Note:</strong> the minus sign only means the restoring force of the spring acts opposite to the deflection. For the size of the force, we use \(|F| = k z\). A soft cantilever (small \(k\)) deflects more for the same force, so it is more sensitive to small forces.</p>
+
+        <p><strong>Example:</strong> a cantilever has \(k = 0.1\) N m\(^{-1}\) and deflects by \(z = 2\) nm \(= 2\times10^{-9}\) m. Find the tip–sample force.</p>
+
+        \[
+        F = k z = (0.1)(2\times10^{-9}) = 2\times10^{-10} \ \text{N} = 0.2 \ \text{nN}
+        \]
+
+        <h3>PRINCIPLE OF AFM</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/afm-principle.png" alt="AFM setup with laser, photodiode, feedback controller and piezo scanner" width="450">
+        <figcaption><strong>Fig 4.18</strong> Principle of AFM.</figcaption>
+        </figure>
+
+        <p><strong>Basic principle:</strong></p>
+        <ul>
+        <li>A sharp tip scans the sample surface and experiences tip–sample forces.</li>
+        <li>These forces cause a cantilever response, which is detected by a <strong>laser–photodiode</strong> system.</li>
+        <li>Feedback adjusts the relative Z-position, and the recorded Z movement gives the <strong>surface topography</strong>.</li>
+        </ul>
+
+        <p><strong>Main parts:</strong></p>
+        <ul>
+        <li><strong>Laser and photodiode:</strong> the laser is reflected off the back of the cantilever onto the photodiode. Even a tiny bending of the cantilever shifts the spot on the photodiode.</li>
+        <li><strong>Piezo scanner (X, Y, Z):</strong> moves the sample (or tip) in the XY plane for scanning and in Z for feedback.</li>
+        <li><strong>Feedback controller and computer:</strong> keep the cantilever response constant and convert the Z movement into an image.</li>
+        </ul>
+
+        <h3>AFM MEASUREMENT</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/afm-measurement.png" alt="From real sample to tip scanning to AFM image and height profile" width="450">
+        <figcaption><strong>Fig 4.19</strong> From real sample to AFM image and height profile.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Tip scanning:</strong> the tip moves over the sample and follows its surface, so the recorded path is the height profile.</li>
+        <li><strong>AFM image:</strong> the height at each point is shown as a colour scale, and it can also be shown as a 3D image.</li>
+        <li><strong>Height profile:</strong> the <strong>height (Z)</strong> is measured accurately. The <strong>lateral distance</strong> (width) is affected by the tip shape.</li>
+        </ul>
+
+        <p><strong>Tip broadening:</strong> a smaller tip gives less broadening, and a larger tip gives more broadening. Because of this, a particle looks wider than it really is, so use the <strong>height</strong>, not the width, to find the particle size.</p>
+
+        <h3>MODES OF AFM OPERATION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/afm-modes-force-curve.png" alt="Force versus probe-sample separation with the AFM modes marked" width="450">
+        <figcaption><strong>Fig 4.20</strong> AFM modes on the force versus probe–sample separation curve.</figcaption>
+        </figure>
+
+        <p>There are <strong>3 modes</strong> of AFM operation, and they differ in how close the tip is to the surface:</p>
+        <ul>
+        <li><strong>Contact mode:</strong> the tip is very close to the surface, in the <strong>repulsive</strong> region of the curve.</li>
+        <li><strong>Non-contact mode:</strong> the tip is far from the surface, in the <strong>attractive</strong> region. The cantilever oscillates above the surface without touching it.</li>
+        <li><strong>Tapping mode:</strong> the oscillating tip touches the surface only briefly in each cycle, so it lies between the other two.</li>
+        </ul>
+
+        <h3>CONTACT MODE AFM</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/afm-contact-mode.png" alt="Contact mode AFM setup and tip following a sample" width="450">
+        <figcaption><strong>Fig 4.21</strong> Contact mode AFM.</figcaption>
+        </figure>
+
+        <p><strong>Principle:</strong></p>
+        <ul>
+        <li>The tip <strong>continuously touches</strong> the surface.</li>
+        <li>Mainly the <strong>repulsive</strong> tip–sample force acts.</li>
+        <li>The force causes cantilever deflection.</li>
+        <li>The Z-movement is used for <strong>topography mapping</strong>.</li>
+        </ul>
+
+        <p><strong>Advantages:</strong></p>
+        <ul>
+        <li>Fast scanning.</li>
+        <li>Good for hard, smooth samples.</li>
+        <li>High lateral resolution.</li>
+        <li>Friction analysis is possible.</li>
+        </ul>
+
+        <p><strong>Disadvantages:</strong></p>
+        <ul>
+        <li>The contact can damage the sample.</li>
+        <li>Soft samples can be deformed.</li>
+        <li>Friction can distort the image.</li>
+        </ul>
+
+        <p><strong>Note:</strong> since the tip drags across the surface, contact mode is not suitable for soft samples such as biological material or loosely bound nanoparticles.</p>
+
+        <hr>
+    </div>
+</body>

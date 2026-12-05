@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Tranmission Electron Microscopy (TEM)</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="2.html" rel="prev">\(\leftarrow\) SEM & EDS</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="4.html" rel="next">AFM \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Tranmission Electron Microscopy (TEM)</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>1. INTRODUCTION TO TRANSMISSION ELECTRON MICROSCOPY (TEM)</h3>
+
+        <p><strong>Definition:</strong> Transmission Electron Microscopy (TEM) is an imaging and analytical technique in which a <strong>beam of high-energy electrons (\(e^-\))</strong> is transmitted through an <strong>ultra-thin specimen (\(< 100\text{ nm}\))</strong>. The beam interacts with the sample as it passes through, forming high-resolution internal images and crystallographic diffraction patterns.</p>
+
+        <p><strong>Discovery &amp; development:</strong></p>
+        <ul>
+        <li><strong>Max Knoll &amp; Ernst Ruska (1931):</strong> Built the first transmission electron microscope prototype in Berlin, demonstrating magnetic electron lenses and overcoming the diffraction limit of visible light.</li>
+        <li><strong>Ernst Ruska (1933):</strong> Constructed the first TEM capable of surpassing optical microscope resolution (awarded the 1986 Nobel Prize in Physics).</li>
+        <li><strong>Siemens (1939):</strong> Introduced the first commercial transmission electron microscope.</li>
+        </ul>
+
+        <p><strong>Wavelength &amp; resolution:</strong></p>
+        <ul>
+        <li>Accelerated at high voltages (<strong>80–300 kV</strong>), electrons have an extremely short de Broglie wavelength (\(\lambda \approx 0.002\text{–}0.004\text{ nm}\)).</li>
+        <li>Achieves atomic-scale spatial resolution of <strong>0.05–0.2 nm</strong> and magnifications from <strong>50× up to 1,000,000×+</strong>.</li>
+        </ul>
+
+        <p><strong>Types of transmitted signals &amp; operating modes:</strong></p>
+        <ol>
+        <li><strong>Bright-field (BF) imaging:</strong> Formed using only the <strong>direct (unscattered) transmitted beam</strong>; thicker or higher-atomic-number (\(Z\)) regions scatter electrons more strongly and appear <strong>dark</strong>, whereas thinner or lower-\(Z\) regions appear <strong>bright</strong>.</li>
+        <li><strong>Dark-field (DF) imaging:</strong> Formed by selecting a specific <strong>diffracted (scattered) electron beam</strong> with an aperture; crystalline regions satisfying Bragg's condition appear <strong>bright</strong> against a dark background.</li>
+        <li><strong>High-resolution TEM (HRTEM):</strong> Uses phase contrast from the interference of transmitted and diffracted beams to resolve <strong>individual atomic columns and crystal lattice fringes</strong>.</li>
+        <li><strong>Selected area electron diffraction (SAED):</strong> Projects the back focal plane of the objective lens onto the detector to produce <strong>spot or ring diffraction patterns</strong>, revealing crystal symmetry, interplanar spacing (\(d\)-spacing), and crystallinity.</li>
+        </ol>
+
+        <h3>2. WHAT IS TRANSMISSION ELECTRON MICROSCOPY (TEM)?</h3>
+
+        <p><strong>Definition:</strong> Unlike SEM, which scans surfaces, TEM illuminates an ultra-thin specimen with a broad, coherent high-energy electron beam under ultra-high vacuum. As electrons traverse the sample, they undergo elastic and inelastic scattering. The emerging transmitted beam is magnified by a series of electromagnetic lenses onto a fluorescent screen or digital camera.</p>
+
+        <p><strong>Sample preparation requirement:</strong></p>
+        <ul>
+        <li>Specimens must be <strong>electron-transparent</strong>, typically <strong>\(< 100\text{ nm}\) thick</strong> (and <strong>\(< 50\text{ nm}\)</strong> for HRTEM), so electrons pass through without excessive absorption or multiple scattering.</li>
+        <li>Nanoparticles and liquid dispersions are drop-cast onto <strong>carbon-coated copper or gold TEM grids</strong> (3 mm diameter).</li>
+        <li>Bulk solids require thinning by mechanical polishing, <strong>ion milling</strong>, <strong>electropolishing</strong> (for metals), <strong>ultramicrotomy</strong> (for polymers and biological tissues), or <strong>focused ion beam (FIB)</strong> lift-out.</li>
+        </ul>
+
+        <p><strong>Core principle:</strong> Image contrast arises from local variations in <strong>electron scattering</strong> (mass–thickness contrast and Bragg diffraction contrast) and <strong>electron wave phase shifts</strong> (phase contrast) as the beam traverses regions of differing thickness, density, atomic number (\(Z\)), and crystal orientation.</p>
+
+        <h4>Why TEM is performed (applications)</h4>
+        <ul>
+        <li>Examine internal nanostructure, core–shell architectures, hollow particles, and exact particle size and shape.</li>
+        <li>Resolve atomic lattice fringes, interplanar \(d\)-spacings, grain boundaries, dislocations, and stacking faults via HRTEM.</li>
+        <li>Determine crystal structure, phase identity, and single-crystalline, polycrystalline, or amorphous nature using SAED.</li>
+        <li>Characterize thin-film interfaces, quantum dots, catalysts, and biological macromolecules/viruses (cryo-TEM).</li>
+        </ul>
+
+        <h3>3. INSTRUMENTATION &amp; PROCEDURE</h3>
+
+        <p>TEM is carried out in a vertical <strong>transmission electron microscope</strong> column operating under <strong>high to ultra-high vacuum</strong> (\(10^{-7}\text{ to }10^{-9}\text{ Torr}\)), consisting of four main sections:</p>
+        <ol>
+        <li><strong>Electron gun (source)</strong></li>
+        <li><strong>Condenser lens system &amp; apertures</strong></li>
+        <li><strong>Specimen stage &amp; objective lens system</strong></li>
+        <li><strong>Intermediate &amp; projector lenses + vacuum system</strong></li>
+        </ol>
+
+        <h4>A. Electron gun (electron source)</h4>
+
+        <p><strong>Mechanism:</strong> Generates a coherent electron beam at the top of the column and accelerates it downward using high accelerating voltages (<strong>80–300 kV</strong> for standard TEM; up to 1 MV for high-voltage TEM).</p>
+
+        <p><strong>Types of electron sources:</strong></p>
+        <ol>
+        <li><strong>Thermionic emitters:</strong> A heated <strong>tungsten (\(W\)) filament</strong> or <strong>lanthanum hexaboride (\(\text{LaB}_6\)) crystal</strong> releases electrons thermally.</li>
+        <li><strong>Field emission gun (FEG):</strong> Extracts electrons from a sharp tungsten tip by quantum tunneling under a strong electric field, delivering the high brightness and spatial coherence required for HRTEM and EELS.</li>
+        </ol>
+
+        <h4>B. Condenser lens system &amp; apertures</h4>
+        <ul>
+        <li><strong>Condenser lenses (C1, C2):</strong> Electromagnetic coils that collect electrons from the gun and regulate beam spot size, beam current, and illumination convergence (parallel illumination for imaging/SAED vs. focused probe for STEM/EDS) on the specimen.</li>
+        <li><strong>Condenser aperture:</strong> A thin metal disc with micron-sized holes that limits the angular spread of the illuminating beam, minimizing spherical aberration and preventing beam damage.</li>
+        </ul>
+
+        <h4>C. Specimen stage &amp; objective lens system</h4>
+        <ul>
+        <li><strong>Specimen holder / goniometer stage:</strong> Inserts the 3 mm TEM grid directly into the pole-piece gap of the objective lens; provides high-precision \(X, Y, Z\) translation and double-axis tilting (\(\alpha, \beta\)) to align specific crystal zone axes with the beam.</li>
+        <li><strong>Objective lens:</strong> The most critical imaging lens in the column; focuses electrons emerging from the underside of the specimen to form the <strong>first intermediate image</strong> (image plane) and the <strong>diffraction pattern</strong> (back focal plane).</li>
+        </ul>
+
+        <p><strong>Objective &amp; selected area (SAED) apertures:</strong></p>
+        <ul>
+        <li><strong>Objective aperture:</strong> Inserted in the back focal plane to select either the central unscattered beam (bright-field) or a specific diffracted beam (dark-field).</li>
+        <li><strong>SAED aperture:</strong> Inserted in the image plane to isolate a sub-micron region of the sample so its electron diffraction pattern can be recorded selectively.</li>
+        </ul>
+
+        <h4>D. Intermediate &amp; projector lenses + vacuum system</h4>
+        <ul>
+        <li><strong>Intermediate lens:</strong> Switches the microscope between <strong>imaging mode</strong> (focusing on the objective image plane) and <strong>diffraction mode</strong> (focusing on the objective back focal plane).</li>
+        <li><strong>Projector lens:</strong> Further magnifies the final image or diffraction pattern and projects it onto the viewing screen or camera at the bottom of the column.</li>
+        <li><strong>High-vacuum system:</strong> Ion pumps, turbomolecular pumps, and liquid-nitrogen cold traps (anti-contaminators) prevent air molecules from scattering the electron beam and minimize hydrocarbon contamination on the specimen.</li>
+        </ul>
+
+        <h3>4. DETECTORS &amp; SIGNAL RECORDING SYSTEMS</h3>
+
+        <p>Transmitted electrons and secondary analytical signals are recorded at the base of the column and around the specimen chamber.</p>
+
+        <h4>1. Fluorescent viewing screen</h4>
+        <p><strong>Working:</strong> A metal plate coated with a <strong>phosphor (zinc sulfide) scintillator</strong> at the bottom of the projection chamber converts impinging high-energy electrons into visible green light. It is used for real-time sample navigation, alignment, and focusing through a leaded-glass viewing window.</p>
+
+        <h4>2. Digital imaging cameras (CCD, CMOS &amp; direct electron detectors)</h4>
+        <ul>
+        <li><strong>Indirect scintillator cameras (CCD / CMOS):</strong> A phosphor or YAG scintillator converts transmitted electrons into photons, which travel via fiber-optic coupling to a <strong>charge-coupled device (CCD)</strong> or <strong>complementary metal-oxide-semiconductor (CMOS)</strong> sensor.</li>
+        <li><strong>Direct electron detectors (DED):</strong> Monolithic active pixel sensors (MAPS) detect incoming electrons directly without a scintillator, offering higher signal-to-noise ratio, faster frame rates, and single-electron sensitivity (critical for HRTEM and cryo-TEM).</li>
+        </ul>
+
+        <h4>3. Analytical spectroscopy detectors (EELS &amp; EDS)</h4>
+        <ul>
+        <li><strong>Electron energy-loss spectroscopy (EELS):</strong> A magnetic prism spectrometer mounted below the projector lens separates transmitted electrons by the kinetic energy lost during inelastic scattering, revealing elemental composition, oxidation states, chemical bonding, and electronic band structure at atomic resolution.</li>
+        <li><strong>Energy-dispersive X-ray spectroscopy (EDS / EDX):</strong> A silicon drift detector (SDD) positioned near the specimen collects characteristic X-rays generated by the beam for localized elemental analysis and 2D elemental mapping.</li>
+        </ul>
+
+        <hr>
+    </div>
+</body>

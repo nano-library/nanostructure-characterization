@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Auger Electron Spectroscopy</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="6.html" rel="prev">\(\leftarrow\) XPS</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="8.html" rel="next">TGA \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Auger Electron Spectroscopy</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>AUGER ELECTRON SPECTROSCOPY (AES)</h3>
+
+        <p><strong>Auger Electron Spectroscopy (AES)</strong> is a surface-sensitive analytical technique used to determine the elemental composition, and in some cases the chemical state, of the top few atomic layers (typically <strong>1–5 nm</strong>) of a solid material.</p>
+
+        <p>It relies on the <strong>Auger effect</strong>, a three-electron non-radiative relaxation process named after the French physicist Pierre Auger.</p>
+
+        <h4>How the Auger process works</h4>
+        <ol>
+        <li><strong>Core-level ionization (a):</strong> A focused, high-energy primary electron beam (typically 3–25 keV) strikes the sample and knocks out an inner-shell (core) electron, such as a \(1s\) (\(K\)-shell) electron, leaving behind an unstable core hole.</li>
+        <li><strong>Relaxation (b):</strong> To restore stability, an electron from a higher energy level (e.g., \(2s\) or \(L_1\)) drops down to fill the inner vacancy.</li>
+        <li><strong>Auger emission (b &amp; c):</strong> Instead of releasing this transition energy as an X-ray photon (as in EDS/EDX), the energy is transferred radiationlessly to a third electron in an outer shell (e.g., \(2p\) or \(L_{2,3}\)), ejecting it from the atom as an <strong>Auger electron</strong>.</li>
+        </ol>
+
+        <p>The kinetic energy (\(E_{\text{Auger}}\)) of the ejected electron depends only on the atomic energy levels of the parent atom, not on the energy of the incoming electron beam:</p>
+        \[
+        E_{KL_1L_{2,3}} \approx E_K - E_{L_1} - E_{L_{2,3}}^{*} - \phi
+        \]
+        <p>where \(\phi\) is the spectrometer work function and \(E_{L_{2,3}}^{*}\) accounts for the doubly ionized final state.</p>
+
+        <p>Every element except hydrogen and helium (which lack at least three electrons) has a unique set of atomic energy levels, so the kinetic energies of the emitted Auger electrons act as an <strong>elemental fingerprint</strong>.</p>
+
+        <h3>KEY CHARACTERISTICS &amp; CAPABILITIES</h3>
+
+        <ul>
+        <li><strong>Extreme surface sensitivity:</strong> Auger electrons have relatively low kinetic energies (typically 50–2,000 eV), giving them a very short inelastic mean free path. Only electrons originating within the top <strong>2–10 atomic layers</strong> escape without energy loss and produce sharp spectral peaks.</li>
+        <li><strong>High spatial resolution:</strong> The excitation source is a finely focused electron beam (unlike the broad X-ray beams used in XPS), so AES can map elemental distributions down to <strong>10–20 nm</strong> in scanning Auger microscopy (SAM) mode.</li>
+        <li><strong>Depth profiling:</strong> Pairing AES with an ion sputtering gun (usually \(\text{Ar}^+\) ions) allows layer-by-layer etching to measure elemental composition versus depth in thin films and interfaces.</li>
+        <li><strong>Ultra-high vacuum (UHV) requirement:</strong> Experiments run at \(\sim 10^{-9}\) to \(10^{-10}\) Torr to prevent residual gas molecules from contaminating the surface and to let low-energy electrons reach the detector unimpeded.</li>
+        </ul>
+
+        <h3>AES vs. XPS vs. EDS</h3>
+
+        <table>
+        <thead>
+            <tr>
+            <th>Feature</th>
+            <th>AES</th>
+            <th>XPS (ESCA)</th>
+            <th>EDS / EDX</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td><strong>Excitation source</strong></td>
+            <td>Electrons (keV)</td>
+            <td>X-rays (keV)</td>
+            <td>Electrons (keV)</td>
+            </tr>
+            <tr>
+            <td><strong>Detected signal</strong></td>
+            <td>Auger electrons</td>
+            <td>Photoelectrons</td>
+            <td>Characteristic X-rays</td>
+            </tr>
+            <tr>
+            <td><strong>Information depth</strong></td>
+            <td>~1–5 nm</td>
+            <td>~2–10 nm</td>
+            <td>~0.5–2 µm (bulk-sensitive)</td>
+            </tr>
+            <tr>
+            <td><strong>Spatial resolution</strong></td>
+            <td>~10–20 nm</td>
+            <td>~5–10 µm</td>
+            <td>~0.5–1 µm</td>
+            </tr>
+            <tr>
+            <td><strong>Light element detection</strong></td>
+            <td>Excellent down to Li (\(Z=3\))</td>
+            <td>Excellent down to Li (\(Z=3\))</td>
+            <td>Poor below Na (\(Z=11\))</td>
+            </tr>
+            <tr>
+            <td><strong>Chemical state info</strong></td>
+            <td>Limited (peak shifts/shapes)</td>
+            <td>High (oxidation states, bonding)</td>
+            <td>None</td>
+            </tr>
+        </tbody>
+        </table>
+
+        <h3>COMMON APPLICATIONS</h3>
+        <ul>
+        <li><strong>Nanomaterials &amp; core–shell structures:</strong> Verifying surface functionalization, shell thickness, or surface segregation in nanoparticles.</li>
+        <li><strong>Semiconductor &amp; thin-film analysis:</strong> Detecting nanoscale contaminants, interfacial diffusion, and gate oxide integrity.</li>
+        <li><strong>Metallurgy &amp; corrosion:</strong> Analyzing grain boundary embrittlement and ultra-thin passive oxide films.</li>
+        </ul>
+
+        <hr>
+    </div>
+</body>

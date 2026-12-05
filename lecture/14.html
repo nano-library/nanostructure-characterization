@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dynamic Light Scattering</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="13.html" rel="prev">\(\leftarrow\) Quantum Yield and FRET</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="15.html" rel="next">SPR \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Dynamic Light Scattering</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>DYNAMIC LIGHT SCATTERING (DLS)</h3>
+
+        <p>DLS is a <strong>non-destructive</strong> technique for measuring the size of particles in a suspension or solution. It is also known as <strong>Photon Correlation Spectroscopy (PCS)</strong> or <strong>Quasi-Elastic Light Scattering (QELS)</strong>.</p>
+
+        <ul>
+        <li><strong>Principle:</strong> analyses fluctuations in scattered light intensity caused by the <strong>Brownian motion</strong> of particles.</li>
+        <li><strong>Measures:</strong> diffusion coefficient, hydrodynamic size and size distribution.</li>
+        <li><strong>Applications:</strong> study of colloidal systems and polymers.</li>
+        </ul>
+
+        <h3>HYDRODYNAMIC SIZE</h3>
+
+        <p>In a solvent, a particle moves together with a layer of solvent molecules attached to it or moving with it.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/hydrodynamic-size.png" alt="Particle core and surrounding solvent layer" width="350">
+        <figcaption><strong>Fig 4.60</strong> Actual size and hydrodynamic size.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Actual (geometric) size:</strong> physical size of the particle core.</li>
+        <li><strong>Hydrodynamic size:</strong> effective size including the solvent layer that moves with the particle. This is what DLS measures.</li>
+        <li>It is usually larger than, or at least equal to, the core size.</li>
+        <li>It is affected by ionic strength, surface structure, shape and solvation.</li>
+        </ul>
+        \[
+            d_H = 2R_h
+        \]
+
+        <h3>TYNDALL EFFECT</h3>
+
+        <p>When light passes through a colloid, its path becomes visible because the particles scatter light.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/tyndall-effect.png" alt="Light beam through a solution, colloid and suspension" width="500">
+        <figcaption><strong>Fig 4.61</strong> Tyndall effect.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>True solution</strong> (salt in water): beam not visible or very faint.</li>
+        <li><strong>Colloid</strong> (milk, diluted): beam visible.</li>
+        <li><strong>Suspension</strong> (flour in water): beam strongly visible.</li>
+        </ul>
+        <p>The Tyndall effect is an observed phenomenon, not a scattering theory.</p>
+
+        <h3>RAYLEIGH SCATTERING</h3>
+
+        <p>When particles are much smaller than the wavelength of light \((d \ll \lambda)\), they scatter light in many directions.</p>
+        \[
+        I \propto r^6, \qquad I \propto \frac{1}{\lambda^4}, \qquad I \propto N
+        \]
+        <p>Here \(r\) is the particle radius and \(N\) is the number concentration.</p>
+
+        <ul>
+        <li><strong>Blue sky:</strong> air molecules scatter shorter (blue) wavelengths much more strongly than longer (red) ones.</li>
+        <li>Because \(I \propto r^6\), a few large particles or aggregates can dominate a DLS signal.</li>
+        </ul>
+
+        <h3>LINK BETWEEN SCATTERING AND BROWNIAN MOTION</h3>
+
+        <p><strong>Brownian motion</strong> is the random movement of particles in a liquid due to collisions with solvent molecules.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/scattering-brownian-motion.png" alt="Rayleigh scattering, Brownian motion and their link in DLS" width="500">
+        <figcaption><strong>Fig 4.62</strong> From Brownian motion to DLS.</figcaption>
+        </figure>
+
+        <p><strong>Brownian motion → fluctuating scattered intensity → analysis → diffusion coefficient \((D)\) → particle size</strong></p>
+
+        <ul>
+        <li><strong>Small particles:</strong> diffuse faster, so the intensity fluctuates rapidly.</li>
+        <li><strong>Large particles:</strong> diffuse slower, so the intensity fluctuates slowly.</li>
+        </ul>
+
+        <h3>CALCULATION OF HYDRODYNAMIC DIAMETER</h3>
+
+        <p>The rate of Brownian motion is described by the <strong>translational diffusion coefficient</strong> \((D)\). It is converted into size using the <strong>Stokes-Einstein equation</strong>:</p>
+        \[
+        D = \frac{k_B T}{3 \pi \eta d_H} \qquad \text{or} \qquad d_H = \frac{k_B T}{3 \pi \eta D}
+        \]
+        <ul>
+        <li>\(D\): translational diffusion coefficient.</li>
+        <li>\(k_B\): Boltzmann constant.</li>
+        <li>\(T\): absolute temperature.</li>
+        <li>\(\eta\): viscosity of the liquid.</li>
+        <li>\(d_H\): hydrodynamic diameter.</li>
+        </ul>
+        <p>The equation assumes non-interacting spheres, so for other shapes \(d_H\) is the diameter of a sphere with the same \(D\).</p>
+
+        <h3>WORKING OF DLS</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dls-working.png" alt="DLS setup from laser to particle size distribution" width="500">
+        <figcaption><strong>Fig 4.63</strong> Working of DLS.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Laser:</strong> illuminates the sample with monochromatic, coherent light.</li>
+        <li><strong>Cuvette:</strong> holds the dilute sample.</li>
+        <li><strong>Detector:</strong> a photon counting device (avalanche photodiode) records the scattered intensity.</li>
+        <li><strong>Correlator:</strong> converts the intensity fluctuations into a correlation function.</li>
+        <li><strong>Analysis software:</strong> obtains \(D\) from the decay and calculates the size distribution.</li>
+        </ul>
+
+        <p><strong>Scattered light → intensity fluctuations → correlation function → diffusion coefficient → particle size distribution</strong></p>
+
+        <h3>INTENSITY FLUCTUATION AND BROWNIAN MOTION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dls-small-large-particles.png" alt="Intensity fluctuations from small and large particles" width="450">
+        <figcaption><strong>Fig 4.64</strong> Fluctuations from small and large particles.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Small particles:</strong> move faster, giving rapid intensity fluctuations.</li>
+        <li><strong>Large particles:</strong> move slower, giving slow intensity fluctuations.</li>
+        </ul>
+
+        <h3>CONSTRUCTIVE AND DESTRUCTIVE INTERFERENCE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dls-interference.png" alt="Constructive and destructive interference of scattered waves" width="450">
+        <figcaption><strong>Fig 4.65</strong> Interference of scattered light.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Constructive interference:</strong> scattered waves arrive in phase and reinforce each other, giving higher intensity.</li>
+        <li><strong>Destructive interference:</strong> waves arrive out of phase and cancel partly or fully, giving lower intensity.</li>
+        </ul>
+        <p>As particles move, the path differences and phases change, so the detected intensity fluctuates.</p>
+
+        <h3>CORRELATION</h3>
+
+        <p>Correlation compares the intensity signal at time \(t\) with the same signal after a <strong>delay time</strong> \(\tau\).</p>
+
+        <figure style="text-align:center;">
+        <img src="img/dls-correlation-delay.png" alt="Loss of correlation with increasing delay time for small and large particles" width="450">
+        <figcaption><strong>Fig 4.66</strong> Correlation with increasing delay time. Source: Malvern Panalytical.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>\(\tau = 0\):</strong> the signals overlap completely, so correlation is maximum.</li>
+        <li><strong>\(\tau = 1, 2, 3\):</strong> the shift increases and correlation decreases.</li>
+        <li><strong>Very large \(\tau\):</strong> the signals are unrelated and the correlation coefficient approaches zero.</li>
+        <li><strong>Small particles</strong> lose correlation faster than <strong>large particles</strong>.</li>
+        </ul>
+
+        <h4>CORRELATION FUNCTION AND DECAY RATE</h4>
+        \[
+        g^{(2)}(\tau) = \frac{\langle I(t)\, I(t+\tau) \rangle}{\langle I(t) \rangle^2}
+        \]
+        <p>For particles of a single size:</p>
+        \[
+        g^{(2)}(\tau) = 1 + \beta \, e^{-2\Gamma\tau}, \qquad \Gamma = D q^2
+        \]
+        \[
+        q = \frac{4 \pi n}{\lambda_0} \sin\left(\frac{\theta}{2}\right)
+        \]
+        <p>Here \(\Gamma\) is the decay rate, \(\beta\) an instrument coherence factor, \(q\) the scattering vector, \(n\) the refractive index of the solvent, \(\lambda_0\) the laser wavelength in vacuum and \(\theta\) the scattering angle. The plotted correlation coefficient corresponds to \(g^{(2)}(\tau) - 1\).</p>
+
+        <figure style="text-align:center;">
+        <img src="img/dls-decay-rate.png" alt="Correlation function decay for big and small particles" width="450">
+        <figcaption><strong>Fig 4.67</strong> Decay of correlation for big and small particles.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Big particles:</strong> slow diffusion, slow decay and longer correlation.</li>
+        <li><strong>Small particles:</strong> fast diffusion, fast decay and shorter correlation.</li>
+        </ul>
+
+        <h3>CALCULATION OF DIFFUSION COEFFICIENT</h3>
+
+        <p>For <strong>monodisperse</strong> Brownian particles (all of the same size), \(D\) is obtained from the decay of the autocorrelation function.</p>
+
+        <h4>STEP 1: FIT THE CORRELATION FUNCTION</h4>
+        <p>The <strong>Siegert relation</strong> links the intensity and electric-field autocorrelation functions:</p>
+        \[
+        g^{(2)}(\tau) = 1 + \beta \, |g^{(1)}(\tau)|^2
+        \]
+        <p>For monodisperse particles, \(|g^{(1)}(\tau)| = e^{-\Gamma\tau}\), so:</p>
+        \[
+        g^{(2)}(\tau) = 1 + \beta \, e^{-2\Gamma\tau}
+        \]
+        <p>Fitting the measured curve gives the decay rate \(\Gamma\).</p>
+
+        <figure style="text-align:center;">
+        <img src="img/dls-autocorrelation-fit.png" alt="Fit of the intensity autocorrelation function against delay time" width="350">
+        <figcaption><strong>Fig 4.68</strong> Fitting the autocorrelation function.</figcaption>
+        </figure>
+
+        <h4>STEP 2: CALCULATE THE SCATTERING VECTOR</h4>
+        \[
+        q = \frac{4 \pi n}{\lambda} \sin\left(\frac{\theta}{2}\right)
+        \]
+
+        <h4>STEP 3: CALCULATE D</h4>
+        \[
+        \Gamma = D q^2 \quad \Rightarrow \quad D = \frac{\Gamma}{q^2}
+        \]
+
+        <h4>SYMBOLS</h4>
+        <ul>
+        <li>\(g^{(2)}(\tau)\): normalized intensity autocorrelation function.</li>
+        <li>\(g^{(1)}(\tau)\): normalized electric-field autocorrelation function.</li>
+        <li>\(\beta\): coherence factor \((0 < \beta \leq 1)\).</li>
+        <li>\(\tau\): delay time (s).</li>
+        <li>\(\Gamma\): decay rate \((\text{s}^{-1})\).</li>
+        <li>\(q\): scattering vector \((\text{m}^{-1})\).</li>
+        <li>\(n\): refractive index of the medium.</li>
+        <li>\(\lambda\): laser wavelength in vacuum.</li>
+        <li>\(\theta\): scattering angle.</li>
+        <li>\(D\): translational diffusion coefficient \((\text{m}^2\,\text{s}^{-1})\).</li>
+        </ul>
+
+        <h3>CALCULATION OF HYDRODYNAMIC DIAMETER</h3>
+
+        <p>The diffusion coefficient obtained above is converted into size using the <strong>Stokes-Einstein equation</strong>:</p>
+        \[
+        d_H = \frac{k_B T}{3 \pi \eta D}
+        \]
+        <p>Here \(k_B\) is the Boltzmann constant, \(T\) the absolute temperature and \(\eta\) the viscosity of the liquid. A smaller \(D\) means a larger \(d_H\).</p>
+
+        <h3>WORKING PRINCIPLE OF DLS</h3>
+        <ol>
+        <li>A laser beam is passed through a suspension.</li>
+        <li>Moving particles scatter the laser light.</li>
+        <li>A detector measures the time-dependent intensity fluctuations.</li>
+        <li>The fluctuations are analysed using <strong>autocorrelation</strong> to obtain \(D\).</li>
+        <li>The particle size is calculated using the Stokes-Einstein equation.</li>
+        </ol>
+
+        <p><strong>Note:</strong> real samples are often <strong>polydisperse</strong>, so a single exponential is not enough. Methods such as cumulant analysis give an average size and the <strong>polydispersity index (PDI)</strong>.</p>
+
+        <h3>POLYDISPERSITY INDEX (PDI)</h3>
+
+        <p>PDI tells us whether the particles are of nearly the same size or a mixture of different sizes.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/monodisperse-polydisperse.png" alt="Uniform particles and mixtures of different sizes" width="450">
+        <figcaption><strong>Fig 4.69</strong> Uniform and mixed particle sizes.</figcaption>
+        </figure>
+
+        <p>PDI is a <strong>dimensionless</strong> number indicating how broad or narrow the particle size distribution is.</p>
+        \[
+        \text{PDI} = \left( \frac{\sigma}{d} \right)^2
+        \]
+        <p>Here \(\sigma\) is the standard deviation (width) of the size distribution and \(d\) is the mean particle size.</p>
+
+        <ul>
+        <li><strong>Lower PDI:</strong> more uniform particle sizes.</li>
+        <li><strong>Higher PDI:</strong> more variation in particle sizes.</li>
+        </ul>
+
+        <h4>EXAMPLE</h4>
+        <figure style="text-align:center;">
+        <img src="img/dls-pdi-report.png" alt="DLS report showing size distribution by intensity and PDI" width="450">
+        <figcaption><strong>Fig 4.70</strong> DLS size distribution report. Source: Malvern Panalytical.</figcaption>
+        </figure>
+
+        <p>For peak 1, \(d \approx 9.3\) nm and \(\sigma \approx 4.4\) nm:</p>
+        \[
+        \text{PDI}_{\text{peak 1}} = \left( \frac{4.4}{9.3} \right)^2 \approx 0.22
+        \]
+        <p>The reported overall PDI is <strong>0.321</strong>. It describes the whole sample, which also has a second peak near 686 nm.</p>
+
+        <h3>PDI VALUES AND THEIR MEANING</h3>
+
+        <h4>LOW PDI (0.0–0.1)</h4>
+        <ul>
+        <li>Particles are nearly the same size (monodisperse system).</li>
+        <li>Good uniformity, ideal for applications such as drug delivery.</li>
+        </ul>
+
+        <h4>MODERATE PDI (0.1–0.4)</h4>
+        <ul>
+        <li>Some variation in size (moderately polydisperse system).</li>
+        <li>Common in many systems.</li>
+        </ul>
+
+        <h4>HIGH PDI (&gt; 0.4)</h4>
+        <ul>
+        <li>Wide range of sizes (highly polydisperse system).</li>
+        <li>May indicate aggregation, contamination or poor synthesis.</li>
+        </ul>
+
+        <h3>FACTORS INFLUENCING PDI</h3>
+        <ul>
+        <li><strong>Aggregation:</strong> clumping widens the size range and raises PDI.</li>
+        <li><strong>Sample purity:</strong> dust and other contaminants add size variability.</li>
+        <li><strong>Synthesis quality:</strong> poorly optimized synthesis can give a broad distribution.</li>
+        <li><strong>Measurement conditions:</strong> temperature changes or inconsistent sampling can affect the distribution and PDI.</li>
+        </ul>
+
+        <h3>APPLICATIONS OF DLS</h3>
+        <ul>
+        <li>Nanoparticle size analysis.</li>
+        <li>Drug delivery systems.</li>
+        <li>Protein aggregation studies.</li>
+        <li>Colloids and emulsions.</li>
+        <li>Polymer nanoparticles.</li>
+        <li>Quality control of nanomaterials.</li>
+        </ul>
+
+        <h3>ADVANTAGES OF DLS</h3>
+        <ul>
+        <li>Fast and non-destructive.</li>
+        <li>Simple sample preparation.</li>
+        <li>Measures particles in the liquid state.</li>
+        </ul>
+
+        <h3>LIMITATIONS OF DLS</h3>
+        <ul>
+        <li>Does not give the actual (core) size of the particle.</li>
+        <li>Does not provide information about particle shape.</li>
+        <li>Assumes particles are spherical.</li>
+        <li>Sensitive to dust and aggregates.</li>
+        <li>Less accurate for highly polydisperse samples.</li>
+        </ul>
+
+        <h3>ZETA POTENTIAL MEASUREMENT</h3>
+
+        <p>Zeta potential helps predict whether nanoparticles will remain dispersed or tend to aggregate and sediment over time.</p>
+
+        <h3>COLLOIDAL STABILITY AND AGGREGATION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/colloidal-stability-aggregation.png" alt="Routes from stable dispersion to phase separation" width="450">
+        <figcaption><strong>Fig 4.71</strong> Colloidal stability and aggregation.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Stable dispersion:</strong> particles are well dispersed because repulsion exceeds attraction.</li>
+        <li><strong>Flocculation:</strong> particles form loose, weakly bound flocs, usually reversibly.</li>
+        <li><strong>Coagulation:</strong> particles form strong, compact aggregates.</li>
+        <li><strong>Sedimentation:</strong> particles or aggregates settle under gravity.</li>
+        <li><strong>Phase separation:</strong> a clear supernatant forms above the settled particles.</li>
+        </ul>
+
+        <h3>SURFACE CHARGES OF A PARTICLE</h3>
+
+        <p>A charged particle in a liquid attracts oppositely charged ions (counter-ions), forming an <strong>electrical double layer</strong>.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/particle-surface-charges.png" alt="Stern layer, slipping plane and diffuse layer around a particle" width="450">
+        <figcaption><strong>Fig 4.72</strong> Ion layers around a negatively charged particle.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Stern layer:</strong> counter-ions tightly bound to the surface.</li>
+        <li><strong>Diffuse layer:</strong> loosely bound ions, whose distribution approaches that of the bulk with distance.</li>
+        <li><strong>Slipping plane:</strong> boundary within which ions and liquid move with the particle.</li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/zeta-potential-profile.png" alt="Variation of potential with distance from the particle surface" width="350">
+        <figcaption><strong>Fig 4.73</strong> Potential versus distance from the particle surface.</figcaption>
+        </figure>
+
+        <p>The magnitude of the potential decreases from the <strong>surface potential</strong> to the <strong>Stern potential</strong>, then to the <strong>zeta potential</strong>, and approaches zero in the bulk.</p>
+
+        <h3>ZETA POTENTIAL</h3>
+
+        <p>Zeta potential \((\zeta)\) is the electrostatic potential at the <strong>slipping plane</strong>, relative to the bulk liquid.</p>
+        <ul>
+        <li>It indicates whether particles tend to remain dispersed or aggregate.</li>
+        <li>It is a property of the <strong>particle-solvent system</strong>, not of the particle alone.</li>
+        <li>It depends on pH, ion concentration, ion type and other solution conditions.</li>
+        </ul>
+
+        <h3>PRINCIPLE OF ZETA POTENTIAL MEASUREMENT</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/zeta-potential-measurement.png" alt="Laser Doppler electrophoresis setup" width="500">
+        <figcaption><strong>Fig 4.74</strong> Measurement by laser Doppler electrophoresis.</figcaption>
+        </figure>
+
+        <ul>
+        <li>An electric field moves charged particles towards the oppositely charged electrode (<strong>electrophoresis</strong>).</li>
+        <li>A laser illuminates the moving particles.</li>
+        <li>Their motion causes a <strong>Doppler shift</strong> in the scattered light.</li>
+        <li>The shift is detected by comparison with a reference beam.</li>
+        </ul>
+
+        <h3>CALCULATION OF ZETA POTENTIAL</h3>
+
+        <p>The Doppler shift \((\Delta f)\) gives the particle velocity \((v)\):</p>
+        \[
+        \frac{\Delta f}{f} \propto \frac{n_0 v}{c}
+        \]
+        <p>The <strong>electrophoretic mobility</strong> is the velocity per unit electric field:</p>
+        \[
+        \mu_E = \frac{v}{E}
+        \]
+        <p><strong>Smoluchowski's equation</strong> then gives the zeta potential:</p>
+        \[
+        \zeta = \frac{\eta \, \mu_E}{\varepsilon_r \, \varepsilon_0}
+        \]
+        <ul>
+        <li>\(f\): incident light frequency; \(c\): speed of light in vacuum.</li>
+        <li>\(n_0\): refractive index of the solvent.</li>
+        <li>\(E\): applied electric field.</li>
+        <li>\(\eta\): viscosity of the solution.</li>
+        <li>\(\varepsilon_r\): dielectric constant of the solvent; \(\varepsilon_0\): vacuum permittivity.</li>
+        </ul>
+        <p>This equation applies when the double layer is thin compared with the particle radius. For a thick double layer, the <strong>Hückel approximation</strong> is used:</p>
+        \[
+        \zeta = \frac{3 \eta \, \mu_E}{2 \varepsilon_r \, \varepsilon_0}
+        \]
+
+        <h3>ZETA POTENTIAL AND PARTICLE STABILITY</h3>
+
+        <ul>
+        <li><strong>High \(|\zeta|\):</strong> strong repulsion, stable dispersion.</li>
+        <li><strong>Low \(|\zeta|\):</strong> weak repulsion, aggregation and an unstable dispersion.</li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/stable-unstable-colloid.png" alt="Stable and unstable colloids" width="300">
+        <figcaption><strong>Fig 4.75</strong> Stable and unstable colloids.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>\(|\zeta|\) = 0–10 mV:</strong> highly unstable (rapid coagulation or flocculation).</li>
+        <li><strong>\(|\zeta|\) = 10–20 mV:</strong> limited stability.</li>
+        <li><strong>\(|\zeta|\) = 20–30 mV:</strong> moderately stable.</li>
+        <li><strong>\(|\zeta|\) &gt; 30 mV:</strong> highly stable.</li>
+        </ul>
+        <p>These ranges are guidelines. Polymer coatings can stabilize particles sterically even at low \(|\zeta|\).</p>
+
+        <h3>EFFECT OF pH ON ZETA POTENTIAL</h3>
+
+        <p>pH changes the surface charge through ionization or deionization of surface functional groups.</p>
+
+        <figure style="text-align:center;">
+        <img src="img/zeta-potential-ph.png" alt="Zeta potential against pH showing the isoelectric point" width="400">
+        <figcaption><strong>Fig 4.76</strong> Effect of pH on zeta potential.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Low pH:</strong> positive surface charge dominates, so \(\zeta\) is positive.</li>
+        <li><strong>High pH:</strong> negative surface charge dominates, so \(\zeta\) is negative.</li>
+        <li><strong>Isoelectric point (pI):</strong> pH at which \(\zeta = 0\) (about 6 in this example). Aggregation is most likely near this point.</li>
+        </ul>
+
+        <h3>IMPORTANCE OF ZETA POTENTIAL</h3>
+        <ul>
+        <li>Indicates the stability of particles in a colloidal system.</li>
+        <li>Helps optimize emulsions in drug formulations.</li>
+        <li>Detects surface functionalization through changes in \(\zeta\).</li>
+        <li>Helps study the effect of pH on colloidal stability.</li>
+        <li>Useful in manufacturing paints, pigments and cosmetics.</li>
+        </ul>
+
+        <hr>
+    </div>  
+</body>

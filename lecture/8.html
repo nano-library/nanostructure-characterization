@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Thermogravimetric Analysis (TGA)</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="7.html" rel="prev">\(\leftarrow\) Auger Electron Spectroscopy</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="9.html" rel="next">DTA \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Thermogravimetric Analysis (TGA)</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>WHAT IS THERMAL ANALYSIS?</h3>
+
+        <p>Thermal analysis is a group of techniques that monitor changes in a material as it is subjected to a <strong>controlled temperature programme</strong>.</p>
+
+        <p><strong>Thermal events:</strong> evaporation, dehydration, decomposition, chemical reaction and phase transition.</p>
+
+        <ul>
+        <li><strong>TGA (Thermogravimetric Analysis):</strong> measures mass change.</li>
+        <li><strong>DTA (Differential Thermal Analysis):</strong> measures temperature difference.</li>
+        <li><strong>DSC (Differential Scanning Calorimetry):</strong> measures heat flow.</li>
+        </ul>
+
+        <h3>THERMOGRAVIMETRIC ANALYSIS (TGA)</h3>
+
+        <p>The sample is heated or cooled at a controlled rate in a controlled atmosphere, and its mass is recorded as a function of temperature or time.</p>
+        <p>Mass changes reflect <strong>thermal stability</strong>, <strong>chemical decomposition</strong> or <strong>physical changes involving mass</strong>, such as evaporation.</p>
+
+        <h3>TGA: QUANTITATIVE ANALYSIS</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-quantitative-curve.png" alt="TGA curve showing initial mass, mass at temperature T and final mass" width="450">
+        <figcaption><strong>Fig 4.77</strong> Quantities on a TGA curve.</figcaption>
+        </figure>
+
+        <ul>
+        <li>\(W_0\) (or \(W_i\)): initial mass before heating.</li>
+        <li>\(W_T\): mass at temperature \(T\).</li>
+        <li>\(W_f\): final mass after the process.</li>
+        <li>\(T_i\): onset temperature.</li>
+        <li>\(T_f\): completion temperature.</li>
+        </ul>
+
+        <p><strong>Mass loss at \(T\) and total mass loss:</strong></p>
+        \[
+        \Delta W_T = W_0 - W_T, \qquad \Delta W = W_0 - W_f
+        \]
+
+        <p><strong>Weight loss (%) at \(T\):</strong></p>
+        \[
+        \text{Weight loss}_T \,(\%) = \frac{W_0 - W_T}{W_0} \times 100
+        \]
+
+        <p><strong>Total weight loss (%):</strong></p>
+        \[
+        \text{Total weight loss} \,(\%) = \frac{W_0 - W_f}{W_0} \times 100
+        \]
+
+        <p><strong>Residue (%):</strong></p>
+        \[
+        \text{Residue} \,(\%) = \frac{W_f}{W_0} \times 100
+        \]
+
+        <p><strong>Degree of decomposition (0 to 1):</strong></p>
+        \[
+        x = \frac{W_0 - W_T}{W_0 - W_f}
+        \]
+
+        <h3>TGA MEASUREMENT PRINCIPLE</h3>
+
+        <p>The sample is heated while its mass is continuously monitored.</p>
+
+        <ul>
+        <li><strong>Microbalance:</strong> continuously measures the sample mass.</li>
+        <li><strong>Sample holder (pan or crucible):</strong> holds the sample.</li>
+        <li><strong>Furnace:</strong> provides controlled heating.</li>
+        </ul>
+
+        <h3>TGA INSTRUMENTATION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-instrumentation.png" alt="Block diagram of a TGA instrument" width="500">
+        <figcaption><strong>Fig 4.78</strong> TGA instrumentation.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Balance and balance controller:</strong> record the mass.</li>
+        <li><strong>Gas-tight enclosure and gas inlet:</strong> maintain the atmosphere (air, oxygen, nitrogen, etc.).</li>
+        <li><strong>Temperature programmer:</strong> controls the heater power.</li>
+        <li><strong>Temperature sensors:</strong> measure sample and furnace temperatures.</li>
+        <li><strong>Computer:</strong> records and displays the data.</li>
+        </ul>
+        <p>About 5–6 mg of sample is enough, and temperatures up to 1000–1600 °C are possible, depending on the instrument.</p>
+
+        <h3>TGA MEASUREMENT CONDITIONS</h3>
+        <ul>
+        <li><strong>Temperature range:</strong> e.g., room temperature to 800 or 1000 °C.</li>
+        <li><strong>Heating rate:</strong> e.g., 5–20 °C/min.</li>
+        <li><strong>Atmosphere:</strong> \(\text{N}_2\), Ar, air or \(\text{O}_2\).</li>
+        <li><strong>Gas flow rate:</strong> controlled purge gas.</li>
+        <li><strong>Sample mass:</strong> typically a few mg.</li>
+        <li><strong>Sample holder:</strong> \(\text{Al}_2\text{O}_3\), Pt or another suitable pan.</li>
+        </ul>
+
+        <h3>WHAT CAN HAPPEN TO THE MASS DURING HEATING?</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-mass-change-types.png" alt="TGA curves showing mass loss, no mass change and mass gain" width="500">
+        <figcaption><strong>Fig 4.79</strong> Mass loss, no mass change and mass gain.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Mass loss:</strong> evaporation, desorption, dehydration, decomposition or volatilization.</li>
+        <li><strong>No mass change:</strong> no mass-changing process occurs in this temperature range. Melting or other phase transitions may still occur.</li>
+        <li><strong>Mass gain:</strong> the sample reacts with or adsorbs gas from the atmosphere, e.g., oxidation.</li>
+        </ul>
+
+        <h3>HOW TO READ A TGA CURVE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-reading-curve.png" alt="TGA curve with stable regions, onset, completion and two mass loss events" width="450">
+        <figcaption><strong>Fig 4.80</strong> Features of a TGA curve.</figcaption>
+        </figure>
+
+        <ul>
+        <li>Identify the <strong>stable regions</strong> (plateaus) and <strong>mass-loss regions</strong> (steps).</li>
+        <li>Determine the <strong>onset</strong> and <strong>completion</strong> temperatures of each event.</li>
+        <li>Each step corresponds to one or more physical or chemical changes.</li>
+        <li>The <strong>derivative curve (DTG)</strong>, \(dm/dT\), helps separate overlapping steps. Its peak marks the temperature of maximum rate of mass change.</li>
+        </ul>
+
+        <h3>CLASSIFICATION OF TGA CURVES</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-curve-classification.png" alt="Seven types of TGA curves" width="450">
+        <figcaption><strong>Fig 4.81</strong> Classification of TGA curves.</figcaption>
+        </figure>
+
+        <ol>
+        <li>No mass change; thermally stable in the studied range.</li>
+        <li>Dehydration or desorption.</li>
+        <li>Single-stage decomposition.</li>
+        <li>Multi-stage decomposition with stable intermediates.</li>
+        <li>Multi-stage decomposition without well-defined intermediates.</li>
+        <li>Mass increase, e.g., oxidation.</li>
+        <li>Mass increase followed by decomposition of the product at higher temperature.</li>
+        </ol>
+
+        <h3>FACTORS AFFECTING TGA</h3>
+
+        <p>The TGA curve depends on both the material and the experimental conditions.</p>
+        <ul>
+        <li><strong>Heating rate:</strong> a higher rate shifts events to higher apparent temperatures.</li>
+        <li><strong>Atmosphere:</strong> inert and oxidizing gases can give different mass changes.</li>
+        <li><strong>Gas flow rate:</strong> affects removal of volatile products.</li>
+        <li><strong>Sample mass:</strong> influences heat and mass transfer.</li>
+        <li><strong>Sample geometry:</strong> particle size and packing affect heat and mass transfer.</li>
+        </ul>
+
+        <h3>EFFECT OF HEATING RATE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-heating-rate.png" alt="TGA curves at heating rates from 5 to 40 degrees Celsius per minute" width="400">
+        <figcaption><strong>Fig 4.82</strong> Effect of heating rate on decomposition.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Thermal lag:</strong> the sample temperature lags behind the programmed temperature.</li>
+        <li><strong>Kinetic effect:</strong> decomposition needs time to proceed, so at faster rates it appears at higher temperatures.</li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-heating-rate-drug.png" alt="TGA curves of a compound at 10 to 25 degrees Celsius per minute" width="350">
+        <figcaption><strong>Fig 4.83</strong> Shift in decomposition with heating rate.</figcaption>
+        </figure>
+
+        <p>The apparent decomposition temperature increases as the heating rate rises from 10 to 25 °C/min.</p>
+        <p><em>Source: Drug Development and Industrial Pharmacy, 26(10), 1077–1083 (2000); Polymers and Polymer Composites, 26, 7, 400–407.</em></p>
+
+        <h3>EFFECT OF SAMPLE SIZE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-sample-size.png" alt="Heat transfer and TGA curves for small and large samples" width="450">
+        <figcaption><strong>Fig 4.84</strong> Effect of sample size. Source: Red Thermo.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Small sample:</strong> short heat-transfer distance, quick thermal equilibrium and a lower apparent decomposition temperature.</li>
+        <li><strong>Large sample:</strong> longer distance, slower equilibrium and a higher apparent decomposition temperature.</li>
+        <li>In large samples, evolved gases also escape more slowly.</li>
+        </ul>
+
+        <h3>EFFECT OF ATMOSPHERE</h3>
+        \[
+        \text{CaCO}_3(s) \rightleftharpoons \text{CaO}(s) + \text{CO}_2(g)
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/tga-caco3-atmosphere.png" alt="Decomposition of calcium carbonate in different atmospheres" width="400">
+        <figcaption><strong>Fig 4.85</strong> Effect of atmosphere on CaCO₃ decomposition (schematic).</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Vacuum or inert gas:</strong> \(\text{CO}_2\) is removed, favouring the forward reaction at a lower temperature.</li>
+        <li><strong>Air or \(\text{O}_2\):</strong> \(\text{O}_2\) does not take part in the reaction.</li>
+        <li><strong>\(\text{CO}_2\):</strong> favours the reverse reaction, so decomposition needs a higher temperature.</li>
+        </ul>
+
+        <p>The theoretical mass loss is:</p>
+        \[
+        \frac{M_{\text{CO}_2}}{M_{\text{CaCO}_3}} \times 100 = \frac{44.01}{100.09} \times 100 \approx 44\%
+        \]
+        <p><em>Source: Thermochimica Acta, 18, 1, 1977, 15–19.</em></p>    
+
+        <h3>TGA OF BLUE COPPER SULPHATE PENTAHYDRATE</h3>
+        \[
+        \text{CuSO}_4 \cdot 5\text{H}_2\text{O} \xrightarrow{\Delta} \text{CuSO}_4 + 5\text{H}_2\text{O} \uparrow
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/tga-cuso4-pentahydrate.png" alt="Three-step dehydration of copper sulphate pentahydrate" width="400">
+        <figcaption><strong>Fig 4.86</strong> TGA of \(\text{CuSO}_4 \cdot 5\text{H}_2\text{O}\).</figcaption>
+        </figure>
+
+        <h4>MECHANISM OF DEHYDRATION</h4>
+        <p><strong>Step 1</strong> (from ≈ 55 °C, loss ≈ 14.43%):</p>
+        \[
+        \text{CuSO}_4 \cdot 5\text{H}_2\text{O} \rightarrow \text{CuSO}_4 \cdot 3\text{H}_2\text{O} + 2\text{H}_2\text{O} \uparrow
+        \]
+        <p><strong>Step 2</strong> (from ≈ 110 °C, loss ≈ 14.43%):</p>
+        \[
+        \text{CuSO}_4 \cdot 3\text{H}_2\text{O} \rightarrow \text{CuSO}_4 \cdot \text{H}_2\text{O} + 2\text{H}_2\text{O} \uparrow
+        \]
+        <p><strong>Step 3</strong> (from ≈ 215 °C, loss ≈ 7.21%):</p>
+        \[
+        \text{CuSO}_4 \cdot \text{H}_2\text{O} \rightarrow \text{CuSO}_4 + \text{H}_2\text{O} \uparrow
+        \]
+        <p>The total loss is about 36.07%, leaving about <strong>63.93%</strong> as anhydrous \(\text{CuSO}_4\).</p>
+        <p><em>Source: Engineering Science and Technology, an International Journal 17 (2014) 39–44.</em></p>
+
+        <h3>TGA OF CALCIUM OXALATE MONOHYDRATE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-calcium-oxalate.png" alt="TGA of calcium oxalate monohydrate in nitrogen and oxygen" width="450">
+        <figcaption><strong>Fig 4.87</strong> TG curves in \(\text{N}_2\) (solid) and \(\text{O}_2\) (dotted).</figcaption>
+        </figure>
+
+        <h4>THREE-STEP DECOMPOSITION</h4>
+        <p><strong>Step 1:</strong> dehydration (theoretical loss 12.3%).</p>
+        \[
+        \text{CaC}_2\text{O}_4 \cdot \text{H}_2\text{O}(s) \rightarrow \text{CaC}_2\text{O}_4(s) + \text{H}_2\text{O}(g)
+        \]
+        <p><strong>Step 2:</strong> loss of CO (19.2% of the initial mass).</p>
+        \[
+        \text{CaC}_2\text{O}_4(s) \rightarrow \text{CaCO}_3(s) + \text{CO}(g)
+        \]
+        <p><strong>Step 3:</strong> loss of \(\text{CO}_2\) (30.1% of the initial mass).</p>
+        \[
+        \text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)
+        \]
+        <p>The theoretical residue of CaO is 38.4%.</p>
+        <p>In \(\text{O}_2\), the second step occurs earlier because the released CO is oxidized. This is exothermic and raises the local sample temperature.</p>
+
+        <h3>COMPARISON OF POLYMER DEGRADATION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-polymer-degradation.png" alt="TGA curves of CPVC, latex and LDPE" width="450">
+        <figcaption><strong>Fig 4.88</strong> Degradation of CPVC, latex and LDPE.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>CPVC (Chlorinated Polyvinyl Chloride):</strong> lowest onset temperature, so it is the least thermally stable. It leaves the largest residue (≈ 30%).</li>
+        <li><strong>Latex (natural rubber):</strong> intermediate decomposition temperature.</li>
+        <li><strong>LDPE (Low-Density Polyethylene):</strong> highest onset temperature, so it is the most thermally stable of the three.</li>
+        </ul>
+        <p><em>Source: J. Forensic Sci., May 2004, Vol. 49, No. 3, Paper ID JFS2003252.</em></p>
+
+        <h3>WEIGHT INCREASE IN TGA: OXIDATION</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-copper-oxidation.png" alt="Mass gain during oxidation of copper samples" width="400">
+        <figcaption><strong>Fig 4.89</strong> Mass gain due to oxidation of copper.</figcaption>
+        </figure>
+
+        <p>Copper reacts with oxygen on heating. Oxygen becomes part of the solid, so the measured mass increases.</p>
+        \[
+        2\text{Cu} + \text{O}_2 \rightarrow 2\text{CuO}
+        \]
+        <p>Complete oxidation of pure Cu to CuO would give about <strong>125 wt%</strong>. The observed final values are 119–123 wt%.</p>
+        <p><em>Source: Scientific Reports 2017, 7:45150. DOI: 10.1038/srep45150.</em></p>
+
+        <h3>TGA OF COPPER ACETATE IN \(\text{N}_2\) ATMOSPHERE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-copper-acetate.png" alt="TGA of copper acetate, oleic acid and their mixture in nitrogen" width="450">
+        <figcaption><strong>Fig 4.90</strong> (a) Copper acetate with oleic acid, (b) pure copper acetate, (c) pure oleic acid.</figcaption>
+        </figure>
+
+        <p>For pure \(\text{Cu(CH}_3\text{COO)}_2 \cdot \text{H}_2\text{O}\) (curve b):</p>
+        \[
+        \text{Cu(CH}_3\text{COO)}_2 \cdot \text{H}_2\text{O} \rightarrow \text{Cu(CH}_3\text{COO)}_2 \rightarrow \text{Cu}_2\text{O} \rightarrow \text{Cu}
+        \]
+        <ul>
+        <li>Water is lost first (≈ 9%).</li>
+        <li>The anhydrous salt begins to decompose near 533 K.</li>
+        <li>Reduction of \(\text{Cu}_2\text{O}\) to Cu is marked near 583 K.</li>
+        <li>The final residue (≈ 32%) agrees with the value expected for Cu.</li>
+        </ul>
+        <p>No mass gain from oxidation is seen because the measurement was done in <strong>inert nitrogen</strong>.</p>
+        <p><em>Source: Scientific Reports 5:16061. DOI: 10.1038/srep16061.</em></p>
+
+        <h3>DERIVATIVE THERMOGRAVIMETRY (DTG)</h3>
+
+        <ul>
+        <li><strong>TGA:</strong> mass (%) against temperature; shows <em>how much</em> mass remains.</li>
+        <li><strong>DTG:</strong> \(dm/dT\) against temperature; shows <em>how fast</em> the mass is changing.</li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-dtg-single-step.png" alt="TGA curve and corresponding DTG peak" width="450">
+        <figcaption><strong>Fig 4.91</strong> TGA and DTG curves.</figcaption>
+        </figure>
+
+        <ul>
+        <li>The <strong>peak temperature</strong> \((T_p)\) is the temperature of maximum rate of mass loss. It is the steepest point of the TGA step.</li>
+        <li>The area of a DTG peak gives the mass lost in that step:</li>
+        </ul>
+        \[
+        \Delta m = \left| \int_{T_1}^{T_2} \frac{dm}{dT} \, dT \right|
+        \]
+
+        <h4>MULTI-STEP DECOMPOSITION</h4>
+        <figure style="text-align:center;">
+        <img src="img/tga-dtg-multistep.png" alt="Three TGA steps and three DTG peaks" width="450">
+        <figcaption><strong>Fig 4.92</strong> Three-step TGA and DTG curves.</figcaption>
+        </figure>
+
+        <p>Each mass-loss step \((\Delta m_1, \Delta m_2, \Delta m_3)\) gives a corresponding DTG peak.</p>
+
+        <h3>TGA-DTG OF CALCIUM OXALATE MONOHYDRATE</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/tga-dtg-calcium-oxalate.png" alt="TGA and DTG curves of calcium oxalate monohydrate" width="500">
+        <figcaption><strong>Fig 4.93</strong> TGA-DTG of calcium oxalate monohydrate.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Peak 1</strong> (≈ 180 °C): loss of water of crystallization.</li>
+        <li><strong>Peak 2</strong> (≈ 515 °C): formation of \(\text{CaCO}_3\) with release of CO.</li>
+        <li><strong>Peak 3</strong> (≈ 780 °C): formation of CaO with release of \(\text{CO}_2\).</li>
+        </ul>
+        <p><em>Ref: Acta Polytechnica 61(4): 511–515 (2021).</em></p>
+
+        <h3>PEAK IDENTIFICATION BY DTG</h3>
+
+        <figure style="text-align:center;">
+        <img src="img/dtg-peak-identification.png" alt="TGA and DTG curves of two samples" width="450">
+        <figcaption><strong>Fig 4.94</strong> TGA and \(-dm/dT\) curves of samples 1 and 2.</figcaption>
+        </figure>
+
+        <ul>
+        <li><strong>Sample 1:</strong> onset 269 °C, main peak 301 °C.</li>
+        <li><strong>Sample 2:</strong> onset 195 °C, peaks at 255 °C and 338 °C.</li>
+        <li>The weak second step of sample 2 is much clearer in DTG than in TGA.</li>
+        <li>Here \(-dm/dT\) is plotted, so mass-loss peaks point upward.</li>
+        </ul>
+        <p><em>Source: DOI: 10.26434/chemrxiv-2023-7njqc.</em></p>
+
+        <h3>EXPECTED TGA CURVES: NAPHTHALENE, ICE AND CANDLE WAX</h3>
+
+        <ul>
+        <li><strong>Naphthalene:</strong> sublimes readily, so mass loss starts below its melting point (≈ 80 °C). Melted naphthalene continues to evaporate, giving one step to nearly zero residue.</li>
+        <li><strong>Ice:</strong> starting below 0 °C, melting causes no mass step. The water then evaporates, giving one step to nearly zero mass, typically by about 100 °C. Some loss by sublimation can occur before melting.</li>
+        <li><strong>Candle (paraffin) wax:</strong> melting (≈ 50–70 °C) causes no mass change. Evaporation and/or decomposition occurs at roughly 200–400 °C, with little residue. In air, oxidation can alter the curve.</li>
+        </ul>
+        <p>Exact temperatures depend on heating rate, sample mass, pan and gas flow.</p>
+
+        <h3>LIMITATIONS OF TGA</h3>
+        <ul>
+        <li><strong>Only measures mass change:</strong> cannot detect melting, crystallization, deformation or other transitions without mass change.</li>
+        <li><strong>Lacks chemical specificity:</strong> cannot identify the released substance. Coupling with FTIR or mass spectrometry is needed.</li>
+        <li><strong>Rate-dependent results:</strong> decomposition temperature depends on heating rate and sample size.</li>
+        <li><strong>Overlapping events:</strong> simultaneous mass gain and loss, or multiple reactions, are difficult to separate.</li>
+        <li><strong>No enthalpy information:</strong> cannot tell whether a process is endothermic or exothermic.</li>
+        </ul>
+
+        <hr>
+        </div>
+</body>

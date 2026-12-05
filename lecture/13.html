@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Quantum Yield and FRET</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn prev" href="12.html" rel="prev">\(\leftarrow\) Cathodoluminescence</a>
+
+            <a class="nav-btn home" href="../index.html">Contents</a>
+
+            <a class="nav-btn next" href="14.html" rel="next">DLS \(\rightarrow\)</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Quantum Yield and FRET</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+        <h3>QUANTUM YIELD</h3>
+
+        <p>The <strong>fluorescence quantum yield (\(\Phi\))</strong> quantifies the efficiency of photon emission, defined as the fraction of absorbed photons that result in emitted fluorescence photons (\(0 \le \Phi \le 1\)):</p>
+
+        \[
+        \Phi = \frac{N_{\text{Photons Emitted}}}{N_{\text{Photons Absorbed}}}
+        \]
+
+        <p>In a <strong>steady-state fluorescence measurement</strong>, the sample is continuously illuminated, so we measure <em>photon rates</em> (photons per unit time) rather than the total number of photons:</p>
+
+        \[
+        \Phi = \frac{\text{rate of photon emission}}{\text{rate of photon absorption}}
+        \]
+
+        <p><strong>Kinetic Derivation of Quantum Yield:</strong></p>
+
+        <ul>
+        <li>
+            <strong>Excitation and relaxation pathway (\(N_{\text{abs}} \rightarrow N^* \rightarrow N_{\text{em}}\)):</strong> Absorbed photons populate the excited electronic state (\(N^*\)), which then relaxes back to the ground state through two competing pathways: <em>radiative decay</em> (photon emission, rate constant \(k_r\)) and <em>non-radiative decay</em> (heat/vibrational relaxation, rate constant \(k_{nr}\)).
+        </li>
+        <li>
+            <strong>Steady-state rate balance:</strong> At steady state, the rate of excitation equals the total rate of de-excitation:
+            \[
+            R_{\text{abs}} = R_{\text{rad}} + R_{\text{nonrad}}
+            \]
+        </li>
+        <li>
+            <strong>Decay rates:</strong> Both relaxation rates are proportional to the excited-state population \(N^*\):
+            \[
+            R_{\text{rad}} = k_r N^*
+            \]
+            \[
+            R_{\text{nonrad}} = k_{nr} N^*
+            \]
+        </li>
+        <li>
+            <strong>Rate-constant expression:</strong> Substituting these rates into the steady-state definition cancels \(N^*\), expressing \(\Phi\) purely in terms of competing rate constants:
+            \[
+            \Phi = \frac{k_r}{k_r + k_{nr}}
+            \]
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+            <img src="img/quantum-yield-diagram.png" alt="Energy level diagram illustrating excitation, radiative decay kr, and non-radiative decay knr" width="350">
+            <figcaption><strong>Fig.</strong> Competing radiative (\(k_r\)) and non-radiative (\(k_{nr}\)) relaxation pathways following photon absorption.</figcaption>
+        </figure>
+
+        <h3>PLQY CALCULATION BY RELATIVE METHOD</h3>
+
+        <p>Instead of directly counting absolute photons with an integrating sphere, the <strong>relative photoluminescence quantum yield (\(\Phi_x\))</strong> of an unknown sample is determined by comparing its absorption and emission properties against a well-characterized reference standard (\(\Phi_{st}\)) under identical excitation conditions:</p>
+
+        \[
+        \Phi_x = \Phi_{st} \cdot \left( \frac{A_{st}}{A_x} \right) \cdot \left( \frac{F_x}{F_{st}} \right) \cdot \left( \frac{n_x^2}{n_{st}^2} \right)
+        \]
+
+        <p><strong>Parameters and Physical Meaning:</strong></p>
+
+        <ul>
+        <li>
+            <strong>\(\Phi_x\) and \(\Phi_{st}\):</strong> Quantum yields of the sample and the reference standard, respectively.
+        </li>
+        <li>
+            <strong>\(A_x\) and \(A_{st}\):</strong> Absorbance (optical density) of the sample and standard measured at the excitation wavelength. The ratio \(\frac{A_{st}}{A_x}\) normalizes the detected luminescence to the fraction of incident light actually absorbed (absorbance is typically kept below \(0.1\) to prevent inner-filter and reabsorption errors).
+        </li>
+        <li>
+            <strong>\(F_x\) and \(F_{st}\):</strong> Integrated PL emission intensity (total area under the corrected emission spectrum) of the sample and standard, representing total emitted photon flux.
+        </li>
+        <li>
+            <strong>\(n_x\) and \(n_{st}\):</strong> Refractive indices of the sample medium (solvent) and standard medium, which correct for differences in optical refraction and light-collection geometry at the sample–air interface.
+        </li>
+        </ul>
+
+        <p><em>Note:</em> If the sample and standard are measured in the <strong>same solvent</strong>, their refractive indices are equal (\(n_x = n_{st}\)), so the refractive-index correction term \(\left(\frac{n_x^2}{n_{st}^2}\right)\) reduces to \(1\) and can be omitted.</p>
+
+        <p>To determine the relative photoluminescence quantum yield (\(\Phi_{\text{sample}}\)) experimentally, an unknown sample is measured side-by-side against a well-characterized reference standard (such as anthracene) using the following workflow:</p>
+
+        <ol>
+        <li>
+            <strong>Solution Preparation:</strong> Prepare a series of dilute solutions for both the reference standard and the unknown sample in suitable solvents.
+        </li>
+        <li>
+            <strong>Spectroscopic Measurement (at the same excitation wavelength \(\lambda\)):</strong>
+            <ul>
+            <li>
+                <em>Absorbance:</em> Record the UV-Vis absorption spectrum of each dilution using a <strong>UV-Vis spectrophotometer</strong>. Keep the absorbance at the excitation wavelength low (\(\text{Abs} < 0.1\)) to ensure a linear response and prevent inner-filter effects or self-absorption.
+            </li>
+            <li>
+                <em>Fluorescence:</em> Measure the emission spectrum of the exact same solutions using a <strong>spectrofluorometer</strong> under identical instrument settings (excitation wavelength, slit widths, and detector gain).
+            </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Data Analysis:</strong> Integrate the area under each corrected fluorescence emission spectrum to obtain the total integrated PL intensity (\(I_{\text{PL}}\)), then compute \(\Phi_{\text{sample}}\) by comparing the sample and standard responses.
+        </li>
+        </ol>
+
+        <h4>IMPROVING ACCURACY: THE GRADIENT (SLOPE) METHOD</h4>
+
+        <p>Rather than relying on a single concentration—which is susceptible to random measurement error, background noise, or concentration quenching—a <strong>series of dilutions</strong> is measured for both the sample and the reference. Plotting the integrated fluorescence intensity (area) against absorbance yields a straight line through the origin, and the <strong>gradient (slope, \(m\))</strong> is used in the relative quantum yield equation:</p>
+
+        \[
+        \Phi_s = \Phi_r \frac{m_s}{m_r} \left( \frac{n_s}{n_r} \right)^2
+        \]
+
+        <ul>
+        <li>
+            <strong>\(\Phi_s\) and \(\Phi_r\):</strong> Photoluminescence quantum yields of the sample (\(s\)) and reference standard (\(r\)), respectively.
+        </li>
+        <li>
+            <strong>\(m_s\) and \(m_r\):</strong> Linear slopes (gradients) obtained from plotting integrated fluorescence intensity (area under the emission curve) versus absorbance for the sample and reference dilution series.
+        </li>
+        <li>
+            <strong>\(n_s\) and \(n_r\):</strong> Refractive indices of the sample and reference solvents (this correction factor equals \(1\) if both are dissolved in the same solvent).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+            <img src="img/plqy-comparative-workflow.png" alt="Colored flowchart of relative PLQY measurement workflow" width="450">
+            <figcaption><strong>Fig.</strong> General experimental workflow for relative PLQY measurement using a reference standard (e.g., anthracene).</figcaption>
+        </figure>
+
+        <figure style="text-align:center;">
+            <img src="img/plqy-relative-method-workflow.png" alt="Grayscale flowchart of PLQY measurement by the dilution-slope method" width="350">
+            <figcaption><strong>Fig.</strong> Experimental workflow for measuring relative PLQY using a dilution series and the intensity-versus-absorbance slope method.</figcaption>
+        </figure>
+
+        <h3>PLQY MEASUREMENT BY DIRECT (ABSOLUTE) METHOD</h3>
+
+        <p>Unlike the comparative method, the <strong>direct (absolute) method</strong> determines photoluminescence quantum yield without needing a known reference standard. Instead, it uses an <strong>integrating sphere</strong> to collect all light emitted by the sample across all directions (\(4\pi\) steradians).</p>
+
+        <p><strong>Typical PLQY Setup Components:</strong></p>
+
+        <ul>
+        <li>
+            <strong>Laser and Focusing Lens:</strong> Directs a monochromatic excitation beam through a small entrance port onto the sample inside the sphere.
+        </li>
+        <li>
+            <strong>Integrating Sphere (with Sample in Cuvette):</strong> A hollow spherical chamber coated internally with a highly reflective, diffuse white material. Repeated diffuse reflections randomize the direction of both scattered excitation light and emitted fluorescence, eliminating errors from angular emission anisotropy or sample scattering.
+        </li>
+        <li>
+            <strong>Optical Fiber and Spectrometer:</strong> Samples the spatially homogenized light inside the sphere and records the full intensity spectrum spanning both the excitation laser line and the red-shifted luminescence band.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/plqy-integrating-sphere-setup.png" alt="Typical absolute PLQY setup with laser, lens, integrating sphere, optical fiber, and spectrometer" width="450">
+        <figcaption><strong>Fig.</strong> Typical absolute PLQY experimental setup using an integrating sphere (<em>Ref: Ossila &amp; Jasco</em>).</figcaption>
+        </figure>
+
+        <h4>SPECTRAL ANALYSIS AND QUANTUM YIELD CALCULATION</h4>
+
+        <p>Two spectral measurements are recorded under identical conditions—one with a blank reference (e.g., pure solvent) and one with the sample—to obtain three integrated spectral areas:</p>
+
+        <ul>
+        <li>
+            <strong>\(S_0\) (Area of incident light):</strong> Integrated area under the excitation peak for the blank reference, representing the total number of incident excitation photons.
+        </li>
+        <li>
+            <strong>\(S_1\) (Area of scattered light of sample):</strong> Integrated area under the reduced excitation peak with the sample present, representing the number of excitation photons <em>not absorbed</em> by the sample.
+        </li>
+        <li>
+            <strong>\(S_2\) (Area of luminescence):</strong> Integrated area under the sample's emission spectrum, representing the total number of emitted fluorescence photons.
+        </li>
+        </ul>
+
+        <p>Because the difference \((S_0 - S_1)\) corresponds to the total number of <strong>photons absorbed</strong> by the sample, the internal quantum yield is given directly by:</p>
+
+        \[
+        \text{Internal quantum yield (\%)} = \frac{S_2}{S_0 - S_1} \times 100
+        \]
+
+        <figure style="text-align:center;">
+        <img src="img/plqy-direct-method-spectra.png" alt="Intensity vs wavelength spectra showing integrated areas S0, S1, and S2" width="400">
+        <figcaption><strong>Fig.</strong> Comparison of blank (blue) and sample (red) spectra illustrating incident (\(S_0\)), unabsorbed (\(S_1\)), and emitted (\(S_2\)) photon areas.</figcaption>
+        </figure>
+
+        <h3>FRET: FÖRSTER RESONANCE ENERGY TRANSFER</h3>
+
+        <p><strong>FRET</strong> is a <em>non-radiative</em>, long-range dipole–dipole energy transfer process in which an electronically excited <strong>donor fluorophore (D)</strong> transfers its excitation energy directly to a nearby ground-state <strong>acceptor fluorophore (A)</strong> without emitting an intermediate photon:</p>
+
+        \[
+        \text{Light } (h\nu) \rightarrow \text{Donor} \rightarrow \text{FRET} \rightarrow \text{Acceptor} \rightarrow \text{Emission } (h\nu')
+        \]
+
+        <p><strong>Three-Step Mechanism:</strong></p>
+
+        <ol>
+        <li>
+            <strong>Donor excitation:</strong> The donor absorbs an incident photon (\(h\nu\)) and is promoted to an excited electronic state.
+        </li>
+        <li>
+            <strong>Energy transfer (FRET):</strong> When the acceptor is within distance \(R\), coulombic dipole–dipole coupling transfers excitation energy non-radiatively from the donor to the acceptor, returning the donor to its ground state.
+        </li>
+        <li>
+            <strong>Acceptor emission:</strong> The newly excited acceptor relaxes radiatively by emitting a lower-energy (red-shifted) photon (\(h\nu'\)).
+        </li>
+        </ol>
+
+        <p><strong>Conditions for FRET:</strong></p>
+
+        <ul>
+        <li>
+            <strong>Spectral overlap:</strong> The emission spectrum of the donor must overlap with the absorption spectrum of the acceptor so that their electronic transitions are in resonance.
+        </li>
+        <li>
+            <strong>Close proximity:</strong> The donor and acceptor must be separated by a nanoscale distance (typically \(\sim 1\text{–}10\text{ nm}\)), as energy transfer efficiency drops sharply with separation (\(E \propto R^{-6}\)).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-mechanism.png" alt="Three-step schematic of Förster Resonance Energy Transfer between donor and acceptor" width="450">
+        <figcaption><strong>Fig.</strong> Schematic of donor excitation, non-radiative FRET across distance \(R\), and red-shifted acceptor emission.</figcaption>
+        </figure>
+
+        <h4>ENERGY TRANSFER EXAMPLE: QUANTUM DOT DONOR–ACCEPTOR PAIR</h4>
+
+        <p>A mixture of two differently sized quantum dots (QDs) illustrates how spectral overlap enables FRET-driven emission shifting:</p>
+
+        <ul>
+        <li>
+            <strong>QD-1 (Donor):</strong> Absorbs UV light at \(365\text{ nm}\) and, when isolated, emits green light at \(550\text{ nm}\).
+        </li>
+        <li>
+            <strong>QD-2 (Acceptor):</strong> Absorbs green light at \(550\text{ nm}\)—matching the emission band of QD-1—and emits red light at \(680\text{ nm}\).
+        </li>
+        <li>
+            <strong>Mixture (QD-1 + QD-2):</strong> Exciting the mixture at \(365\text{ nm}\) selectively excites QD-1. Instead of radiating at \(550\text{ nm}\), QD-1 transfers its energy non-radiatively via FRET to nearby QD-2, producing red emission at \(680\text{ nm}\):
+            \[
+            365\text{ nm excitation} \rightarrow \text{QD-1 excited} \rightarrow \text{FRET} \rightarrow \text{QD-2 excited} \rightarrow 680\text{ nm emission}
+            \]
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-qd-spectral-overlap.png" alt="Absorption and emission spectra of QD-1 donor, QD-2 acceptor, and their FRET mixture" width="450">
+        <figcaption><strong>Fig.</strong> Spectral overlap between QD-1 emission (\(550\text{ nm}\)) and QD-2 absorption (\(550\text{ nm}\)) enabling \(365\text{ nm} \rightarrow 680\text{ nm}\) FRET emission.</figcaption>
+        </figure>
+
+        <h4>JABLONSKI DIAGRAM OF FRET</h4>
+
+        <p>A Jablonski energy-level diagram illustrates the coupled electronic and vibrational transitions that occur between a <strong>donor</strong> and an <strong>acceptor</strong> during Förster Resonance Energy Transfer:</p>
+
+        <ul>
+        <li>
+            <strong>Donor Absorption and Vibrational Relaxation:</strong> The donor absorbs an incident photon and is promoted to a higher vibrational level of its excited electronic state (\(S_1\)), then rapidly undergoes non-radiative <em>vibrational relaxation</em> (orange dashed arrow) to the lowest vibrational level of \(S_1\).
+        </li>
+        <li>
+            <strong>Resonant Non-Radiative Energy Transfer (FRET):</strong> Instead of decaying via donor fluorescence (green solid arrow), the donor undergoes a non-radiative downward transition (green dashed arrow) that is resonantly coupled to an upward transition in the acceptor (horizontal dashed lines). Because the transition energy released by the donor matches the energy gap needed to excite the acceptor, energy transfers non-radiatively without emitting a photon.
+        </li>
+        <li>
+            <strong>Acceptor Relaxation and Red-Shifted Fluorescence:</strong> Once promoted to a higher vibrational level of its excited state, the acceptor undergoes rapid vibrational relaxation to its lowest excited state and decays either by emitting lower-energy, red-shifted <em>fluorescence</em> (red solid arrow) or through non-radiative relaxation (red dashed arrow).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-jablonski-diagram.png" alt="Jablonski energy-level diagram showing donor absorption, vibrational relaxation, non-radiative FRET coupling, and acceptor fluorescence" width="500">
+        <figcaption><strong>Fig.</strong> Jablonski diagram illustrating resonant energy-level matching and non-radiative energy transfer (FRET) from an excited donor to an acceptor.</figcaption>
+        </figure>
+
+        <h4>FRET EFFICIENCY AND SPECTRAL OVERLAP</h4>
+
+        <p>Because Förster Resonance Energy Transfer relies on resonant dipole–dipole coupling, the efficiency of energy transfer depends directly on the <strong>spectral overlap integral (\(J(\lambda)\))</strong>—the overlapping region between the <em>donor emission spectrum</em> and the <em>acceptor excitation (absorption) spectrum</em>:</p>
+
+        <ul>
+        <li>
+            <strong>No overlap (No FRET):</strong> The donor emission and acceptor excitation spectra are completely separated in wavelength. Because none of the donor's relaxation transitions match the acceptor's excitation energy, no resonant coupling occurs and FRET efficiency is zero.
+        </li>
+        <li>
+            <strong>Small overlap (Low FRET efficiency):</strong> Only the low-energy tail of the donor emission overlaps with the high-energy edge of the acceptor excitation band. Weak spectral resonance leads to a small Förster radius (\(R_0\)) and low energy-transfer efficiency.
+        </li>
+        <li>
+            <strong>More overlap (High FRET efficiency):</strong> Substantial overlap between the donor emission and acceptor excitation spectra maximizes the fraction of resonantly coupled transitions, increasing \(R_0\) and producing high FRET efficiency.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-spectral-overlap-efficiency.png" alt="Comparison of no overlap, small overlap, and large spectral overlap between donor emission and acceptor excitation" width="500">
+        <figcaption><strong>Fig.</strong> Effect of spectral overlap between donor emission and acceptor excitation spectra on FRET efficiency.</figcaption>
+        </figure>
+
+        <h4>FEATURES OF FRET</h4>
+
+        <p>When Förster Resonance Energy Transfer occurs between a donor–acceptor pair, the non-radiative transfer pathway alters the photophysical behavior of both fluorophores in four characteristic ways:</p>
+
+        <ul>
+        <li>
+            <strong>Donor emission decreases:</strong> Non-radiative energy transfer to the acceptor competes directly with the donor's own fluorescence, quenching the donor's emission intensity.
+        </li>
+        <li>
+            <strong>Donor excited-state lifetime decreases:</strong> FRET introduces an additional decay channel (with transfer rate constant \(k_{\text{FRET}}\)), increasing the total depopulation rate of the donor's excited state and shortening its average lifetime:
+            \[
+            \tau_D' = \frac{1}{k_r + k_{nr} + k_{\text{FRET}}} < \tau_D
+            \]
+        </li>
+        <li>
+            <strong>Acceptor emission increases:</strong> The acceptor receives excitation energy directly from the donor even at excitation wavelengths where the acceptor barely absorbs, producing enhanced acceptor fluorescence known as <em>sensitized emission</em>.
+        </li>
+        <li>
+            <strong>Donor quantum yield decreases:</strong> Because a portion of the donor's excitation energy is diverted non-radiatively to the acceptor rather than emitted as donor photons, the donor's effective quantum yield drops:
+            \[
+            \Phi_D' = \frac{k_r}{k_r + k_{nr} + k_{\text{FRET}}} < \Phi_D
+            \]
+        </li>
+        </ul>
+
+        <h4>INTRA- AND INTERMOLECULAR FRET</h4>
+
+        <p>Depending on how the donor (e.g., cyan fluorescent protein, <strong>CFP</strong>) and acceptor (e.g., yellow fluorescent protein, <strong>YFP</strong>) are arranged, FRET sensors operate via two distinct structural mechanisms:</p>
+
+        <ul>
+        <li>
+            <strong>Intramolecular FRET:</strong> Both the donor (CFP) and acceptor (YFP) are tethered to different domains of the <em>same</em> single-chain macromolecule. A conformational change (such as folding or domain closure) brings the two fluorophores into close proximity, switching on energy transfer from CFP to YFP.
+        </li>
+        <li>
+            <strong>Intermolecular FRET:</strong> The donor (CFP) and acceptor (YFP) are attached to <em>two separate</em> molecules. When the two molecules remain dissociated in solution, no FRET occurs and only CFP emits; upon molecular binding or complex formation, CFP and YFP come close enough for FRET to occur.
+        </li>
+        </ul>
+
+        <p><em>Note:</em> In the slide schematic below, the text labels on the right are swapped relative to the cartoons—the top cartoon illustrates two separate molecules associating (intermolecular), whereas the bottom cartoon shows a single linked molecule folding together (intramolecular).</p>
+
+        <figure style="text-align:center;">
+        <img src="img/intra-intermolecular-fret.png" alt="Schematic comparing intramolecular and intermolecular FRET using CFP and YFP" width="450">
+        <figcaption><strong>Fig.</strong> Comparison of intermolecular binding and intramolecular conformational-change FRET mechanisms using a CFP–YFP donor–acceptor pair.</figcaption>
+        </figure>
+
+        <h4>FRET FOR BIOSENSING</h4>
+
+        <p>FRET-based biosensors convert molecular recognition events—such as <strong>metal ion sensing</strong> or small-molecule detection—into ratiometric optical color shifts using target-responsive biomolecules like <strong>DNA aptamers</strong>:</p>
+
+        <ul>
+        <li>
+            <strong>Unbound state (FRET OFF):</strong> In the absence of the target molecule, the flexible single-stranded DNA aptamer adopts an extended conformation, keeping the donor (green) and acceptor (magenta) separated beyond the Förster radius. Exciting the donor at \(\lambda_{\text{ex}}\) produces only direct green donor emission (\(\lambda_{\text{em}}\)).
+        </li>
+        <li>
+            <strong>Target-bound state (FRET ON):</strong> Binding of the target molecule induces the DNA aptamer to fold into a compact stem-loop (hairpin) structure, bringing the donor and acceptor into close proximity. Excitation at \(\lambda_{\text{ex}}\) now triggers non-radiative FRET to the acceptor, yielding red-shifted acceptor fluorescence (\(\lambda_{\text{em}}\)).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-dna-aptamer-biosensor.png" alt="DNA aptamer-based FRET biosensor for target molecule and metal ion detection" width="450">
+        <figcaption><strong>Fig.</strong> Operating principle of a DNA aptamer FRET biosensor switching from donor emission to acceptor emission upon target binding.</figcaption>
+        </figure>
+
+        <h4>LIGHT-HARVESTING SYSTEM USING FRET</h4>
+
+        <p>Artificial <strong>light-harvesting systems (LHS)</strong> mimic natural photosynthesis by capturing short-wavelength light across a dense assembly of donor chromophores and funneling the excitation energy via FRET to a smaller number of acceptor emitters:</p>
+
+        <ul>
+        <li>
+            <strong>Donor Aggregate Formation (AIE in \(\text{H}_2\text{O}\)):</strong> The platinum metallacage <strong>2b</strong> (\(\text{Pt}_8\text{L}_2\)) undergoes <em>aggregation-induced emission (AIE)</em> in water to form well-ordered supramolecular nanoparticles that absorb UV light at \(345\text{ nm}\) and emit bright green luminescence at \(540\text{ nm}\).
+        </li>
+        <li>
+            <strong>Supramolecular FRET Pair (2b + RhB):</strong> Incorporating the organic dye <strong>Rhodamine-B (RhB)</strong> as an energy acceptor creates a co-assembled <strong>2b + RhB</strong> light-harvesting system. Under \(345\text{ nm}\) excitation, aggregated <strong>2b</strong> donors transfer energy non-radiatively via FRET to RhB acceptors, shifting the output emission to orange-red at \(610\text{ nm}\) (<em>Ref: Chem. Sci., 2021, 12, 5319–5329</em>).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-light-harvesting-system.png" alt="Supramolecular light-harvesting system formed by AIE aggregate 2b and Rhodamine-B via FRET" width="480">
+        <figcaption><strong>Fig.</strong> Formation of an artificial light-harvesting system via water-induced aggregation of metallacage <strong>2b</strong> followed by FRET to Rhodamine-B (RhB).</figcaption>
+        </figure>
+
+        <h4>PL SPECTRAL CHANGES IN THE 2b + RhB FRET SYSTEM</h4>
+
+        <p>Photoluminescence spectroscopy and chromaticity measurements confirm efficient, tunable energy transfer from the aggregated <strong>2b</strong> donor to the <strong>RhB</strong> acceptor:</p>
+
+        <ul>
+        <li>
+            <strong>Spectral Overlap (a):</strong> The normalized emission band of <strong>2b</strong> (peaking near \(530\text{–}540\text{ nm}\)) overlaps strongly with the absorption spectrum of <strong>RhB</strong> (peaking near \(540\text{–}550\text{ nm}\)), providing ideal resonance conditions for FRET.
+        </li>
+        <li>
+            <strong>PL Spectral Titration (b):</strong> Gradually increasing the RhB acceptor concentration (curves <strong>A</strong> \(\rightarrow\) <strong>I</strong>) progressively quenches the donor emission peak at \(540\text{ nm}\) while enhancing the sensitized acceptor emission peak at \(610\text{ nm}\). Under UV illumination, the solution luminescence shifts visibly from green (A) to yellow (E) to orange-red (I).
+        </li>
+        <li>
+            <strong>Intensity vs. Acceptor Concentration (c):</strong> Plotting peak emission intensities against RhB concentration (up to \(2.0 \times 10^{-6}\text{ M}\)) highlights the inverse correlation between donor quenching (\(540\text{ nm}\)) and acceptor sensitization (\(610\text{ nm}\)).
+        </li>
+        <li>
+            <strong>CIE Chromaticity Tuning (d):</strong> Adjusting the donor-to-acceptor molar ratio continuously tunes the emission color coordinates across the CIE diagram from green \((0.37, 0.59)\) for pure <strong>2b</strong> (A), through yellow \((0.42, 0.46)\) at \(10:1\) (E), to orange-red \((0.51, 0.38)\) at \(5:1\) (I).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-lhs-pl-spectral-changes.png" alt="Four-panel plot showing spectral overlap, PL titration, intensity trends, and CIE coordinates of 2b + RhB" width="500">
+        <figcaption><strong>Fig.</strong> (a) Spectral overlap between <strong>2b</strong> emission and RhB absorption, (b) PL spectral evolution with increasing RhB, (c) emission intensity trends at \(540\text{ nm}\) and \(610\text{ nm}\), and (d) CIE 1931 chromaticity coordinates.</figcaption>
+        </figure>
+
+        <h4>CHANGES IN LIFETIME DUE TO FRET</h4>
+
+        <p>Time-resolved fluorescence lifetime measurements provide direct evidence of Förster Resonance Energy Transfer. Because FRET introduces an additional non-radiative decay pathway (\(k_{\text{FRET}}\)) that depopulates the donor's excited state, the donor relaxes back to the ground state faster and its average excited-state lifetime (\(\tau_{\text{av}}\)) decreases:</p>
+
+        \[
+        \tau_{DA} = \frac{1}{k_r + k_{nr} + k_{\text{FRET}}} < \tau_D = \frac{1}{k_r + k_{nr}}
+        \]
+
+        <ul>
+        <li>
+            <strong>Donor alone (\(\tau_{\text{av}} = 1.83\text{ ns}\)):</strong> Exhibits a slower fluorescence intensity decay governed solely by its intrinsic radiative (\(k_r\)) and non-radiative (\(k_{nr}\)) relaxation rates.
+        </li>
+        <li>
+            <strong>Donor + Acceptor (\(\tau_{\text{av}} = 1.20\text{ ns}\)):</strong> Shows a noticeably steeper decay curve on the semi-logarithmic plot (\(\log(\text{Count})\) vs. time), confirming that energy transfer to the acceptor accelerates donor de-excitation.
+        </li>
+        <li>
+            <strong>Quantifying FRET efficiency (\(E\)):</strong> Because fluorescence lifetime is insensitive to local fluorophore concentration and excitation intensity fluctuations, comparing lifetimes with and without the acceptor directly yields the FRET efficiency:
+            \[
+            E = 1 - \frac{\tau_{DA}}{\tau_D}
+            \]
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-donor-lifetime-decay.png" alt="Time-resolved fluorescence decay curves comparing Donor alone and Donor + Acceptor" width="400">
+        <figcaption><strong>Fig.</strong> Fluorescence decay curves showing the reduction in average donor lifetime from \(\tau_{\text{av}} = 1.83\text{ ns}\) to \(\tau_{\text{av}} = 1.20\text{ ns}\) in the presence of an acceptor due to FRET.</figcaption>
+        </figure>
+
+        <h4>LIGHT-HARVESTING DONOR-ACCEPTOR ASSEMBLIES</h4>
+
+        <p>To bridge wide energy gaps and achieve a large effective Stokes shift without losing spectral overlap, multiple chromophores with sequentially decreasing bandgap energies can be arranged into a <strong>multi-step FRET cascade</strong>. Instead of a single donor-to-acceptor jump, excitation energy is funneled step-by-step across intermediate relay molecules to a terminal red emitter:</p>
+
+        \[
+        \text{UV Light } (\sim 360\text{ nm}) \rightarrow \mathbf{N} \xrightarrow{\text{FRET}} \mathbf{D} \xrightarrow{\text{FRET}} \mathbf{A} \xrightarrow{\text{FRET}} \mathbf{R} \rightarrow \text{Red Emission } (\sim 600\text{–}620\text{ nm})
+        \]
+
+        <ul>
+        <li>
+            <strong>Anthracene (N) — <em>Donor 1 (Primary Antenna):</em></strong> Absorbs high-energy UV excitation at \(\sim 360\text{ nm}\) and transfers its excitation energy non-radiatively to Donor 2.
+        </li>
+        <li>
+            <strong>Donor (D) — <em>Donor 2 (Blue Relay):</em></strong> A blue-emitting oligo(phenylenevinylene) (OPV) derivative functionalized with long alkyl chains (\(-\text{OC}_{16}\text{H}_{33}\)) and terminal hydroxyl groups (\(\lambda_{\text{em}} \sim 420\text{–}450\text{ nm}\)). Its absorption overlaps with anthracene emission, while its own emission overlaps with the absorption of the next unit.
+        </li>
+        <li>
+            <strong>Acceptor (A) — <em>Donor 3 / Intermediate Acceptor (Green Relay):</em></strong> A green-emitting OPV derivative (\(\lambda_{\text{em}} \sim 520\text{–}550\text{ nm}\)) that acts as both an energy acceptor from <strong>D</strong> and an energy donor to <strong>R</strong>, bridging the spectral gap between blue and red chromophores.
+        </li>
+        <li>
+            <strong>Rhodamine 6G (R) — <em>Final Acceptor / Emitter:</em></strong> Serves as the lowest-energy trap in the supramolecular assembly, collecting the cascaded excitation energy and radiating intense red light at \(\sim 600\text{–}620\text{ nm}\) (<em>Ref: Chem. Eur. J., 2012, 18, 15875–15885</em>).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-multi-step-cascade-assembly.png" alt="Sequential multi-step FRET cascade from Anthracene (N) through D and A to Rhodamine 6G (R)" width="500">
+        <figcaption><strong>Fig.</strong> Multi-step FRET light-harvesting cascade (\(N \rightarrow D \rightarrow A \rightarrow R\)) converting \(360\text{ nm}\) UV excitation into \(600\text{–}620\text{ nm}\) red emission.</figcaption>
+        </figure>
+
+        <h4>SEQUENTIAL ARTIFICIAL LIGHT HARVESTING AND NEAR-WHITE LIGHT EMISSION</h4>
+
+        <p>By coupling an aggregation-induced emission (AIE) supramolecular donor with three sequential organic dye acceptors, excitation energy captured at a single UV wavelength (\(\lambda_{\text{ex}} = 357\text{ nm}\)) can be funneled across a three-step FRET cascade or balanced across all emitters to generate <strong>near-white light</strong>:</p>
+
+        \[
+        \text{MC}_1 \ (477\text{ nm}) \xrightarrow{\text{FRET}} \text{ESY} \ (551\text{ nm}) \xrightarrow{\text{FRET}} \text{SR101} \ (606\text{ nm}) \xrightarrow{\text{FRET}} \text{Cy5} \ (673\text{ nm})
+        \]
+
+        <ul>
+        <li>
+            <strong>Primary Donor Assembly (\(\text{MC}_1\)):</strong> The tetracationic silver metallacage \(\text{MC}_1\) (with four \(\text{SbF}_6^-\) counterions) undergoes AIE self-assembly in a \(90\%\ \text{H}_2\text{O}/\text{DMF}\) mixture to form emissive nanoparticles. Under \(357\text{ nm}\) excitation, the \(\text{MC}_1\) assembly emits cyan-blue light at \(\lambda_{\text{em}} = 477\text{ nm}\).
+        </li>
+        <li>
+            <strong>First FRET Step — Acceptor I (\(\text{ESY}\)):</strong> Loading <em>Eosin Y</em> (\(\text{ESY}\)) into the \(\text{MC}_1\) nanoparticles initiates energy transfer from \(\text{MC}_1\) to \(\text{ESY}\), shifting the emission band to green at \(\lambda_{\text{em}} = 551\text{ nm}\).
+        </li>
+        <li>
+            <strong>Second FRET Step — Acceptor II (\(\text{SR101}\)):</strong> Incorporating <em>Sulforhodamine 101</em> (\(\text{SR101}\)) extends the cascade (\(\text{MC}_1 \rightarrow \text{ESY} \rightarrow \text{SR101}\)), producing orange-red emission at \(\lambda_{\text{em}} = 606\text{ nm}\).
+        </li>
+        <li>
+            <strong>Third FRET Step — Acceptor III (\(\text{Cy5}\)):</strong> Adding the far-red dye <em>Cyanine 5</em> (\(\text{Cy5}\)) completes the sequential three-step energy transfer (\(\text{MC}_1 \rightarrow \text{ESY} \rightarrow \text{SR101} \rightarrow \text{Cy5}\)), yielding deep-red luminescence at \(\lambda_{\text{em}} = 673\text{ nm}\).
+        </li>
+        <li>
+            <strong>Near-White Light Generation:</strong> Fine-tuning the molar ratios of the three acceptors allows partial energy transfer at each stage, combining blue (\(477\text{ nm}\)), green (\(551\text{ nm}\)), and red (\(606\text{–}673\text{ nm}\)) emissions simultaneously to achieve near-white light with CIE 1931 coordinates of \((0.318, 0.327)\).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/fret-sequential-white-light-emission.png" alt="Sequential three-step FRET cascade from MC1 metallacage through ESY, SR101, and Cy5 achieving near-white light emission" width="500">
+        <figcaption><strong>Fig.</strong> Sequential artificial light-harvesting cascade (\(\text{MC}_1 \rightarrow \text{ESY} \rightarrow \text{SR101} \rightarrow \text{Cy5}\)) and CIE 1931 chromaticity diagram showing near-white light emission at \((0.318, 0.327)\) (<em>Ref: JACS Au, 2026, 6 (7), 3843–3851</em>).</figcaption>
+        </figure>
+
+        <h3>SYNTHESIS OF CdS IN TWO DIFFERENT METHODS</h3>
+
+        <p>Cadmium sulfide (\(\text{CdS}\)) nanoparticles can be synthesized via solvent-free mechanochemical routes. Modifying the precursor chemistry and capping environment during milling alters nucleation, particle size, and surface defect states, which are subsequently evaluated using photoluminescence (PL) spectroscopy.</p>
+
+        <h4>1. aCdS — SIMPLE ACETATE ROUTE</h4>
+
+        <p>In the <strong>simple acetate route (\(\text{aCdS}\))</strong>, hydrated cadmium acetate and hydrated sodium sulfide react directly via solid-state mechanochemical metathesis:</p>
+
+        \[
+        \text{Cd(CH}_3\text{COO)}_2 \cdot 2\text{H}_2\text{O} + \text{Na}_2\text{S} \cdot 9\text{H}_2\text{O} \rightarrow \text{CdS} + 2\text{CH}_3\text{COONa} + 11\text{H}_2\text{O}
+        \]
+
+        <ul>
+        <li>
+            <strong>Direct mechanochemical formation:</strong> Mechanical grinding initiates a rapid ion-exchange reaction between \(\text{Cd}^{2+}\) and \(\text{S}^{2-}\), releasing water of crystallization and sodium acetate (\(\text{CH}_3\text{COONa}\)) as byproducts without external organic capping ligands.
+        </li>
+        </ul>
+
+        <h4>2. cCdS — COMBINED MECHANOSYNTHESIS ROUTE</h4>
+
+        <p>In the <strong>combined mechanosynthesis route (\(\text{cCdS}\))</strong>, cadmium acetate is ball-milled with a dual sulfur source alongside citric acid:</p>
+
+        \[
+        \text{Cd(CH}_3\text{COO)}_2 + \text{Na}_2\text{S} + \text{Na}_2\text{S}_2\text{O}_3 + \text{C}_6\text{H}_8\text{O}_7 \xrightarrow{\text{milling}} \text{CdS}
+        \]
+
+        <ul>
+        <li>
+            <strong>Combined sulfide + thiosulfate + citric acid:</strong> Sodium sulfide (\(\text{Na}_2\text{S}\)) and sodium thiosulfate (\(\text{Na}_2\text{S}_2\text{O}_3\)) jointly supply sulfur during high-energy milling, while citric acid (\(\text{C}_6\text{H}_8\text{O}_7\)) acts as a chelating and surface-capping agent to regulate nanoparticle growth and passivate surface trap states.
+        </li>
+        </ul>
+
+        <p><strong>Optical Comparison:</strong> After preparation, the optical and defect-related emission properties of \(\text{aCdS}\) and \(\text{cCdS}\) are analyzed and compared using <strong>PL spectra</strong>.</p>
+
+        <h3>CdS PREPARATION AND THE REASON FOR PEAK SHIFTING</h3>
+
+        <p>Water-soluble <strong>cadmium sulfide quantum dots (CdS QDs)</strong> can be synthesized via an aqueous wet-chemical route using <strong>mercaptoacetic acid (MAA)</strong> as a surface-capping ligand to control particle growth and colloidal stability:</p>
+
+        <ol>
+        <li>
+            <strong>Cadmium Precursor (\(\text{CdCl}_2\text{ (aq)}\)):</strong> Aqueous cadmium chloride dissociates to provide free \(\text{Cd}^{2+}\) ions in solution.
+        </li>
+        <li>
+            <strong>Addition of MAA:</strong> Mercaptoacetic acid (\(\text{HS-CH}_2\text{-COOH}\)) is added as a bifunctional capping ligand containing both a thiol (\(-\text{SH}\)) and a carboxyl (\(-\text{COOH}\)) group.
+        </li>
+        <li>
+            <strong>Addition of \(\text{NH}_3\):</strong> Ammonia raises the solution pH, deprotonating the thiol group into a thiolate (\(-\text{S}^-\)) that binds strongly to surface \(\text{Cd}^{2+}\) atoms, while converting the carboxyl group into negatively charged carboxylate (\(-\text{COO}^-\)) tails that stabilize the QDs in water via electrostatic repulsion.
+        </li>
+        <li>
+            <strong>Addition of \(\text{Na}_2\text{S}\) (\(\text{S}^{2-}\) source):</strong> Sodium sulfide supplies sulfide ions that react with \(\text{Cd}^{2+}\) to nucleate and grow MAA-capped CdS QDs.
+        </li>
+        </ol>
+
+        <h4>WHAT HAPPENS AS MAA CONCENTRATION INCREASES?</h4>
+
+        <p>Increasing the concentration of the MAA capping agent systematically shifts the photoluminescence (PL) emission peak toward higher energy through the <strong>quantum confinement effect</strong>:</p>
+
+        <ul>
+        <li>
+            <strong>More MAA \(\rightarrow\) Stronger surface capping:</strong> A higher concentration of MAA ligands rapidly passivates dangling bonds on nascent CdS nuclei, restricting further monomer addition and suppressing particle growth.
+        </li>
+        <li>
+            <strong>Smaller CdS QDs:</strong> Because crystal growth is arrested earlier, the resulting CdS nanoparticles have a smaller average diameter.
+        </li>
+        <li>
+            <strong>Quantum confinement increases (\(E_g \uparrow\)):</strong> As the QD radius becomes smaller than the exciton Bohr radius, electrons and holes are confined within a tighter potential well, pushing the conduction band (CB) higher and valence band (VB) lower and widening the effective band gap (\(E_g\)).
+        </li>
+        <li>
+            <strong>Band gap increases \(\rightarrow\) PL blue shifts:</strong> Recombination across a larger band gap releases higher-energy photons (\(E = h\nu\)), causing the PL emission peak to shift toward higher energy (shorter wavelengths, i.e., a <em>blue shift</em>).
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/cds-maa-capping-blue-shift.png" alt="Aqueous synthesis of MAA-capped CdS QDs and quantum confinement mechanism causing PL blue shift" width="500">
+        <figcaption><strong>Fig.</strong> Aqueous preparation of MAA-capped CdS QDs (top) and the size-dependent quantum confinement mechanism responsible for the PL blue shift at higher MAA concentrations (bottom).</figcaption>
+        </figure>
+
+        <h3>AGGREGATION-INDUCED EMISSION (AIE)</h3>
+
+        <p><strong>Aggregation-induced emission (AIE)</strong> is a photophysical phenomenon—opposite to conventional aggregation-caused quenching (ACQ)—in which certain organic luminogens are <em>weakly emissive</em> when molecularly dispersed in dilute solution, but become <em>strongly emissive</em> when aggregated or in the solid state.</p>
+
+        <ul>
+        <li>
+            <strong>In dilute solution (No emission):</strong> Individual propeller-shaped molecules have ample free volume to undergo active intramolecular rotation and vibration. Following photoexcitation, these low-frequency molecular motions provide rapid non-radiative relaxation channels (\(k_{nr} \gg k_r\)), dissipating excited-state energy as <strong>heat loss</strong> rather than photons.
+        </li>
+        <li>
+            <strong>In aggregate / concentrated solution (Strong emission):</strong> Close molecular packing and physical constraints suppress intramolecular rotation and vibration—a mechanism known as <em>Restriction of Intramolecular Motions (RIM)</em>. With non-radiative decay pathways blocked (\(k_{nr} \downarrow\)), radiative decay dominates (\(k_r\)), resulting in intense fluorescence.
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/aggregation-induced-emission-mechanism.png" alt="Comparison of non-emissive dilute solution and strongly emissive aggregated state in AIE" width="500">
+        <figcaption><strong>Fig.</strong> Mechanism of aggregation-induced emission (AIE): free intramolecular rotation/vibration causes non-radiative heat loss in dilute solution, whereas restricted molecular motion in aggregates promotes bright radiative emission.</figcaption>
+        </figure>
+
+        <h4>AIE EXAMPLES: ACQ VS. AIE LUMINOGENS</h4>
+
+        <p>Comparing planar polycyclic aromatic luminogens against twisted, propeller-shaped luminogens demonstrates the structural origin of <strong>aggregation-caused quenching (ACQ)</strong> versus <strong>aggregation-induced emission (AIE)</strong> as the poor-solvent (water) fraction increases[cite: 25]:</p>
+
+        <ul>
+        <li>
+            <strong>Perylene &amp; Porphyrin (ACQ — \(\pi\text{–}\pi\) stacking):</strong> Planar, rigid aromatic molecules cannot freely rotate or vibrate in dilute solution (\(0\text{–}70\%\) water fraction), so they emit strongly when molecularly dispersed. At high concentration or high water fraction (\(80\text{–}90\%\)), they pack face-to-face via strong intermolecular \(\pi\text{–}\pi\) stacking, forming non-emissive aggregates that quench fluorescence.
+        </li>
+        <li>
+            <strong>HPS &amp; TPE (AIE — RIR/RIM):</strong> Propeller-shaped luminogens such as <em>hexaphenylsilole (HPS)</em> and <em>tetraphenylethylene (TPE)</em> undergo rapid intramolecular rotation and vibration of their phenyl rings in good solvents (\(0\text{–}60\%\) water fraction), dissipating excited-state energy non-radiatively. Upon aggregation at higher water fractions (\(70\text{–}90\%\)), <strong>Restriction of Intramolecular Rotation/Motion (RIR/RIM)</strong> blocks non-radiative relaxation and switches on bright emission[cite: 25].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/aie-vs-acq-examples.png" alt="Comparison of ACQ in Perylene and Porphyrin versus AIE in HPS and TPE across water fractions" width="500">
+        <figcaption><strong>Fig.</strong> Contrast between ACQ luminogens (Perylene, Porphyrin) quenched by \(\pi\text{–}\pi\) stacking and AIE luminogens (HPS, TPE) activated by RIR/RIM upon aggregation[cite: 25].</figcaption>
+        </figure>
+
+        <h4>AIE IN IMAGING: LATENT FINGERPRINT (LFP) DETECTION</h4>
+
+        <p>A photostable <strong>Iridium(III) complex</strong> incorporating phenyl and carbazole groups enables high-resolution, background-free visualization of <strong>latent fingerprints (LFPs)</strong> through selective aggregation on sweat and sebaceous ridges[cite: 26]:</p>
+
+        \[
+        \text{Fingerprint residue} \rightarrow \text{AIEgen accumulation} \rightarrow \text{Aggregation} \rightarrow \text{RIM} \rightarrow k_{nr} \downarrow \rightarrow \text{PL/RTP} \uparrow
+        \]
+
+        <ul>
+        <li>
+            <strong>Selective Ridge Accumulation:</strong> The Ir(III) AIEgen preferentially binds to and accumulates within the organic lipid/sweat secretions of fingerprint ridges rather than the bare substrate.
+        </li>
+        <li>
+            <strong>RIM-Driven Turn-On Luminescence:</strong> Local molecular crowding induces aggregation and activates <em>Restriction of Intramolecular Motion (RIM)</em>, suppressing the non-radiative decay rate (\(k_{nr} \downarrow\)) and strongly enhancing both photoluminescence (PL) and room-temperature phosphorescence (RTP) for sharp ridge-detail imaging[cite: 26].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/aie-iridium-latent-fingerprint.png" alt="Photostable Iridium(III) AIE complex imaging latent fingerprint ridges" width="450">
+        <figcaption><strong>Fig.</strong> High-resolution imaging of latent fingerprints (LFPs) using a photostable phenyl–carbazole Iridium(III) AIE complex[cite: 26].</figcaption>
+        </figure>
+
+        <h4>AIE IN IMAGING: PECTIN-TARGETED PLANT BIOIMAGING</h4>
+
+        <p>Cationic <strong>Iridium(III) AIE probes</strong> provide high-contrast fluorescence imaging in botanical tissues by pairing biomolecular targeting with aggregation-triggered emission[cite: 27]:</p>
+
+        <ul>
+        <li>
+            <strong>Targeting Pectin:</strong> Electrostatic attraction between the positively charged Ir(III) complex and negatively charged galacturonate groups in cell-wall <em>pectin</em> drives localized accumulation in plant roots and vascular walls.
+        </li>
+        <li>
+            <strong>Aggregation-Induced Emission:</strong> Wherever the AIE-active compound concentrates on pectin-rich regions, self-aggregation restricts intramolecular motion and turns on bright red luminescence.
+        </li>
+        <li>
+            <strong>Low Autofluorescence Interference:</strong> Because unbound probe molecules in surrounding media remain virtually non-emissive and the red Ir(III) emission is spectrally separated from native plant pigments, background autofluorescence is minimized[cite: 27].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/aie-pectin-plant-imaging.png" alt="Cationic Iridium(III) AIE complex targeting pectin in plant roots with red fluorescence images" width="450">
+        <figcaption><strong>Fig.</strong> Pectin-targeted plant tissue imaging using an AIE-active cationic Iridium(III) complex that lights up exclusively upon local accumulation[cite: 27].</figcaption>
+        </figure>
+
+        <h4>AIE IN IMAGING &amp; SENSING: OXYGEN SENSOR AND 3D HYPOXIA IMAGING</h4>
+
+        <p>An <strong>Iridium(III) AIE complex (\(\text{IrNPh}_2\))</strong> combines aggregation-induced green emission with oxygen-sensitive phosphorescence quenching to map hypoxia inside 3D multicellular spheroids[cite: 28]:</p>
+
+        <ul>
+        <li>
+            <strong>AIE Turn-On in Aqueous Media:</strong> Increasing the water fraction (\(\%W\) from \(0\%\) to \(90\%\)) induces nano-aggregation of \(\text{IrNPh}_2\), switching on bright green luminescence (\(\lambda_{\text{em}} \approx 515\text{–}550\text{ nm}\)).
+        </li>
+        <li>
+            <strong>Oxygen Sensing via Photoinduced Electron Transfer:</strong> Under nitrogen (\(\text{N}_2\)), aggregated \(\text{IrNPh}_2\) exhibits intense green emission; in the presence of molecular oxygen (\(\text{O}_2\)), excited \(\text{IrNPh}_2^*\) transfers an electron to \(\text{O}_2\) to generate superoxide radical anions (\(\text{O}_2^{\bullet -}\)), quenching the luminescence (confirmed by EPR spectroscopy):
+            \[
+            \text{IrNPh}_2^* + \text{O}_2 \rightarrow \text{IrNPh}_2 + \text{O}_2^{\bullet -}
+            \]
+        </li>
+        <li>
+            <strong>3D Confocal Fluorescence Microscopy:</strong> In normoxic 2D cell monolayers, ambient \(\text{O}_2\) quenches the probe. Inside 3D multicellular spheroids (\(10\text{–}100\ \mu\text{m}\)), limited oxygen diffusion creates a hypoxic interior where \(\text{O}_2\) quenching is suppressed, selectively illuminating the hypoxic 3D core[cite: 28].
+        </li>
+        </ul>
+
+        <figure style="text-align:center;">
+        <img src="img/aie-irnph2-oxygen-sensor-3d.png" alt="IrNPh2 AIE water fraction vials, oxygen quenching spectra, electron transfer EPR mechanism, and 3D confocal spheroid imaging" width="500">
+        <figcaption><strong>Fig.</strong> AIE behavior of \(\text{IrNPh}_2\), photoinduced electron-transfer oxygen quenching (\(\text{O}_2^{\bullet -}\) generation), and 3D confocal fluorescence imaging of hypoxic spheroids[cite: 28].</figcaption>
+        </figure>
+
+        <hr>
+    </div>
+</body>

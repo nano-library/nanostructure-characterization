@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Problem Sheet 2</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.MathJax = {
+            options: { enableMenu: false }
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+    <div id="navigation">
+        <nav class="concept-nav" aria-label="Concept navigation">
+            <a class="nav-btn home" href="../index.html">Contents</a>
+        </nav>
+    </div>
+    <div id="title">
+        <h2>Problem Sheet 2</h2>
+        <hr>
+    </div>
+    <div id="chapter">
+
+        <div class="problem">
+            <p class="problem-tag">Problem 1</p>
+            
+            <p>(a) Describe the basic principle of Dynamic Light Scattering (DLS) for particle size determination in solution.</p>
+            <p>(b) Why is the particle size determined by DLS usually larger than that determined by SEM, TEM, or AFM?</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>(a) Basic Principle of Dynamic Light Scattering (DLS)</h3>
+                    <p>Dynamic Light Scattering (DLS), also known as Photon Correlation Spectroscopy, determines particle size by measuring the <strong>Brownian motion</strong> of particles suspended in a liquid.</p>
+                    <ul>
+                        <li><strong>Scattering and Fluctuation:</strong> A monochromatic laser beam is directed into the solution. As the particles move randomly due to Brownian motion, the distance between them changes, causing the intensity of the scattered light to fluctuate over time.</li>
+                        <li><strong>Correlation:</strong> A digital correlator analyzes these intensity fluctuations. Small particles move quickly, causing rapid fluctuations, while large particles move slowly, causing slower fluctuations. This is mathematically analyzed using an autocorrelation function.</li>
+                        <li><strong>Diffusion Coefficient:</strong> The rate of fluctuation is used to calculate the translational diffusion coefficient (\(D\)) of the particles.</li>
+                        <li><strong>Stokes-Einstein Equation:</strong> The hydrodynamic size (diameter, \(d\)) is then calculated using the Stokes-Einstein relationship:
+                            \[
+                            d = \frac{k_B T}{3 \pi \eta D}
+                            \]
+                            where \(k_B\) is the Boltzmann constant, \(T\) is the absolute temperature, and \(\eta\) is the dynamic viscosity of the solvent.
+                        </li>
+                    </ul>
+
+                    <h3>(b) Why DLS Size is Usually Larger than SEM, TEM, or AFM</h3>
+                    <p>The discrepancy arises primarily because DLS and microscopic techniques measure fundamentally different sizes:</p>
+                    <ul>
+                        <li><strong>Hydrodynamic Diameter vs. Dry Size (Core Size):</strong> DLS measures the <strong>hydrodynamic diameter</strong>. This is the size of the solid particle core <em>plus</em> any attached solvent molecules, adsorbed ions, or capping agents (like surfactants or polymers) that form a solvation/electrical double layer around the particle in solution. SEM, TEM, and AFM measure the <strong>dry, physical size</strong> of the bare particle in a vacuum or on a surface, without the surrounding fluid layer.</li>
+                        <li><strong>State of the Sample:</strong> DLS measures particles suspended in a liquid, where they may swell or slightly agglomerate. Microscopy measures particles in a dry state (or in a high vacuum for TEM), which often causes capping layers to collapse and the particles to shrink.</li>
+                        <li><strong>Intensity Weighting and Agglomeration:</strong> DLS is an ensemble technique that calculates size based on the intensity of scattered light. Because larger particles scatter light much more strongly than smaller ones (intensity \(\propto d^6\)), the presence of even a tiny amount of agglomerated particles can heavily skew the DLS average size upwards. Microscopy, by contrast, allows you to visualize and measure individual particles, explicitly revealing agglomerates.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+        
+        <div class="problem">
+            <p class="problem-tag">Problem 2</p>
+            
+            <p>(a) What is photoluminescence (PL) in a semiconductor? Explain the basic mechanism of PL emission using a suitable diagram.</p>
+            <p>(b) A semiconductor sample exhibits two PL emission peaks at 375 nm (strong and sharp) and 550 nm (weak and broad). Explain the possible origins of the two emission peaks. Calculate the approximate photon energy corresponding to the 375 nm emission and explain why this value may not represent the true band gap of the material.</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>Part (a): Photoluminescence and Mechanism</h3>
+                    <p><strong>What is Photoluminescence (PL)?</strong></p>
+                    <p>Photoluminescence is the process in which a material absorbs photons (light) and subsequently re-emits photons. In semiconductors, this occurs when electrons are excited from the valence band to the conduction band by incident light with energy greater than or equal to the band gap.</p>
+                    
+                    <p><strong>Basic Mechanism:</strong></p>
+                    <ol>
+                        <li><strong>Absorption:</strong> Incident photons with energy \(h\nu \ge E_g\) are absorbed, exciting electrons from the valence band to the conduction band, creating electron-hole pairs.</li>
+                        <li><strong>Thermalization/Relaxation:</strong> The excited carriers quickly lose excess energy as heat (phonons) and relax to the lowest energy levels of the conduction band (electrons) and the highest levels of the valence band (holes).</li>
+                        <li><strong>Radiative Recombination:</strong> The electron and hole recombine, releasing energy in the form of a photon (luminescence). The energy of the emitted photon is approximately equal to the band gap energy (\(h\nu \approx E_g\)).</li>
+                    </ol>
+                    
+                    <div style="text-align: center; margin: 20px 0; font-family: monospace; line-height: 1.5;">
+                        <div style="display: inline-block; text-align: left;">
+                            <div style="position: relative; height: 180px; width: 350px; border-left: 2px solid black; border-bottom: 2px solid black; padding-left: 20px;">
+                                
+                                <!-- Conduction Band -->
+                                <div style="position: absolute; top: 20px; left: 20px; right: 20px; border-top: 3px solid black; text-align: center; margin-top: -1px;">
+                                    <span style="position: relative; top: -15px;">Conduction Band</span>
+                                </div>
+                                
+                                <!-- Valence Band -->
+                                <div style="position: absolute; bottom: 20px; left: 20px; right: 20px; border-top: 3px solid black; text-align: center; margin-top: -1px;">
+                                    <span style="position: relative; top: -15px;">Valence Band</span>
+                                </div>
+
+                                <!-- Arrows -->
+                                <!-- Absorption -->
+                                <div style="position: absolute; bottom: 25px; left: 60px; height: 110px; border-left: 2px solid red;">
+                                    <div style="position: absolute; top: -5px; left: -5px; width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 8px solid red;"></div>
+                                    <span style="position: absolute; left: -35px; top: 40px; font-size: 12px; color: red;">Absorption</span>
+                                </div>
+                                
+                                <!-- Emission -->
+                                <div style="position: absolute; bottom: 25px; left: 200px; height: 110px; border-left: 2px solid blue;">
+                                    <div style="position: absolute; bottom: -5px; left: -5px; width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 8px solid blue;"></div>
+                                    <span style="position: absolute; right: -35px; top: 40px; font-size: 12px; color: blue;">Emission</span>
+                                </div>
+                                
+                                <!-- Thermal Relaxation -->
+                                <div style="position: absolute; bottom: 130px; left: 60px; width: 140px; border-bottom: 2px dashed orange;">
+                                    <div style="position: absolute; right: -5px; top: -5px; width: 0; height: 0; border-top: 4px solid transparent; border-bottom: 4px solid transparent; border-left: 8px solid orange;"></div>
+                                    <span style="position: absolute; left: 30px; top: -20px; font-size: 12px; color: orange;">Thermalization</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <p style="text-align: center;"><em>Conceptual Band Diagram for PL</em></p>
+
+                    <h3>Part (b): Analysis of Emission Peaks</h3>
+                    
+                    <p><strong>1. Origins of the Peaks:</strong></p>
+                    <ul>
+                        <li><strong>375 nm Peak (Strong and Sharp):</strong> This is the <strong>Near-Band-Edge (NBE)</strong> emission. The sharpness and high intensity indicate high crystalline quality and direct band-to-band recombination (or excitonic recombination).</li>
+                        <li><strong>550 nm Peak (Weak and Broad):</strong> This is a <strong>Deep-Level Emission (DLE)</strong> or defect-related emission. The broad shape suggests recombination through a distribution of localized defect states (such as vacancies, interstitials, or impurities) located deep within the band gap.</li>
+                    </ul>
+
+                    <p><strong>2. Calculation of Photon Energy:</strong></p>
+                    <p>Using the relation \(E = \frac{hc}{\lambda} \approx \frac{1240 \text{ eV}\cdot\text{nm}}{\lambda (\text{nm})}\):</p>
+                    \[
+                    E_{375} = \frac{1240}{375} \approx 3.31 \text{ eV}
+                    \]
+
+                    <p><strong>3. Why this value may not represent the true band gap:</strong></p>
+                    <p>The calculated energy (3.31 eV) is slightly less than the true band gap energy for several reasons:</p>
+                    <ul>
+                        <li><strong>Exciton Binding Energy:</strong> The 375 nm peak often corresponds to the recombination of an <em>exciton</em> (a bound electron-hole pair) rather than free carriers. The emitted photon has energy \(E = E_g - E_b\), where \(E_b\) is the exciton binding energy.</li>
+                        <li><strong>Stokes Shift:</strong> Even for free carrier recombination, the emission occurs after carriers have thermally relaxed to the lowest energy states of the bands, causing a slight redshift relative to the absorption edge.</li>
+                        <li><strong>Temperature Effects:</strong> PL spectra are often measured at room temperature. At non-zero temperatures, the band gap is slightly smaller than the value at absolute zero due to thermal expansion and electron-phonon interactions.</li>
+                        <li><strong>Band Tail States:</strong> In samples with some disorder or impurity concentration, the density of states extends into the forbidden gap (Urbach tails), slightly lowering the effective transition energy.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 3</p>
+            
+            <p>(a) A quantum dot sample exhibits a blue shift in its photoluminescence emission as its particle size decreases. Explain the origin of this size-dependent shift in terms of quantum confinement.</p>
+            <p>(b) What is cathodoluminescence? State the excitation source used in cathodoluminescence and mention one key difference between cathodoluminescence and photoluminescence.</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>Part (a): Size-Dependent Shift and Quantum Confinement</h3>
+                    <p>The blue shift (shift to shorter wavelength, higher energy) as particle size decreases is a direct consequence of the <strong>quantum confinement effect</strong>.</p>
+                    <ul>
+                        <li><strong>Continuous to Discrete States:</strong> In bulk semiconductors, the energy bands are continuous. However, when a semiconductor particle's size becomes smaller than its <em>exciton Bohr radius</em> (typically in the nanometer range for quantum dots), the electron-hole pairs become spatially confined.</li>
+                        <li><strong>Particle in a Box Model:</strong> This spatial confinement restricts the possible energy states of the charge carriers, making them discrete rather than continuous, similar to a "particle in a box" quantum mechanical model.</li>
+                        <li><strong>Energy Increase:</strong> The confinement energy is inversely proportional to the square of the particle size (\(E \propto 1/d^2\)). As the particle size decreases, the confinement becomes stronger, which increases the kinetic energy of the confined electrons and holes.</li>
+                        <li><strong>Effective Band Gap:</strong> This increase in carrier kinetic energy effectively increases the overall energy gap between the highest occupied and lowest unoccupied states (the effective band gap). When electron-hole recombination occurs, the emitted photon has higher energy. Higher energy corresponds to a shorter wavelength, producing the observed <strong>blue shift</strong>.</li>
+                    </ul>
+
+                    <h3>Part (b): Cathodoluminescence</h3>
+                    <p><strong>What is Cathodoluminescence?</strong></p>
+                    <p>Cathodoluminescence (CL) is the optical and electromagnetic phenomenon in which electrons impacting a luminescent material (such as a semiconductor or phosphor) cause the emission of photons (light).</p>
+                    
+                    <p><strong>Excitation Source:</strong></p>
+                    <p>The excitation source used in cathodoluminescence is a <strong>focused high-energy electron beam</strong>.</p>
+
+                    <p><strong>Key Difference from Photoluminescence:</strong></p>
+                    <p>One key difference is the excitation source and the resulting spatial resolution:</p>
+                    <ul>
+                        <li><strong>Excitation:</strong> PL uses photons (light) as the excitation source, while CL uses high-energy electrons.</li>
+                        <li><strong>Spatial Resolution:</strong> Because CL uses a focused electron beam (often inside an electron microscope), it can provide highly localized information on the <strong>micron to nanometer scale</strong>, allowing for spatial mapping of emission. PL typically excites a much larger, macroscopic area (limited by the laser spot size, usually microns to millimeters) and gives an average signal over that area.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 4</p>
+            <p>A 1.20 g sample of calcium oxalate monohydrate (CaC<sub>2</sub>O<sub>4</sub>&middot;H<sub>2</sub>O) is partially decomposed on heating to give a residue of 0.62 g. Further heating to complete decomposition gave the final residue (CaO) weighs 0.46 g.</p>
+            <p>(i) Calculate the theoretical weight of the final residue, CaO after complete decomposition.</p>
+            <p>(ii) Calculate the degree of decomposition (X) corresponding to the 0.62 g intermediate stage.</p>
+            <p>(iii) The percentage weight loss at that stage.</p>
+            <p>Given: M (CaC<sub>2</sub>O<sub>4</sub>&middot;H<sub>2</sub>O) = 146.1 g mol<sup>-1</sup>, M(CaO) = 56.1 g mol<sup>-1</sup></p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>(i) Theoretical weight of the final residue (CaO)</h3>
+                    <p>The complete decomposition reaction is:</p>
+                    \[
+                    \text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O (s)} \xrightarrow{\Delta} \text{CaO (s)} + \text{CO (g)} + \text{CO}_2\text{(g)} + \text{H}_2\text{O (g)}
+                    \]
+                    
+                    <p><strong>Step 1: Calculate moles of the initial sample</strong></p>
+                    \[
+                    \text{Moles of CaC}_2\text{O}_4\cdot\text{H}_2\text{O} = \frac{\text{Mass}}{\text{Molar Mass}} = \frac{1.20 \text{ g}}{146.1 \text{ g mol}^{-1}} \approx 0.008214 \text{ mol}
+                    \]
+
+                    <p><strong>Step 2: Calculate theoretical yield of CaO</strong></p>
+                    <p>From the stoichiometry of the reaction (1:1 ratio), the moles of CaO produced equal the moles of the starting hydrate.</p>
+                    \[
+                    \text{Moles of CaO} = 0.008214 \text{ mol}
+                    \]
+                    \[
+                    \text{Theoretical Mass of CaO} = \text{Moles} \times \text{Molar Mass} = 0.008214 \text{ mol} \times 56.1 \text{ g mol}^{-1}
+                    \]
+                    \[
+                    \text{Theoretical Mass of CaO} \approx 0.4608 \text{ g}
+                    \]
+                    <p class="answer"><strong>Answer:</strong> The theoretical weight of the final residue is approximately <strong>0.461 g</strong> (which matches the given experimental value of 0.46 g).</p>
+
+                    <hr>
+
+                    <h3>(ii) Degree of decomposition (X) at the intermediate stage</h3>
+                    <p>At the intermediate stage, the residue (0.62 g) consists of a mixture of unreacted starting material (\(\text{CaC}_2\text{O}_4\cdot\text{H}_2\text{O}\)) and the completely decomposed product (\(\text{CaO}\)).</p>
+                    
+                    <p>Let \(X\) be the fraction (degree) of the initial sample that has decomposed.</p>
+                    <ul>
+                        <li>Mass of decomposed sample = \(1.20 \cdot X\)</li>
+                        <li>Mass of unreacted sample = \(1.20 \cdot (1 - X)\)</li>
+                        <li>Mass of CaO formed from the decomposed portion = \((1.20 \cdot X) \times \left(\frac{56.1}{146.1}\right)\)</li>
+                    </ul>
+
+                    <p>The total mass of the residue is the sum of the unreacted sample and the formed CaO:</p>
+                    \[
+                    \text{Total Residue} = \text{Mass of unreacted hydrate} + \text{Mass of CaO formed}
+                    \]
+                    \[
+                    0.62 = 1.20(1 - X) + 1.20X \left(\frac{56.1}{146.1}\right)
+                    \]
+                    
+                    <p>Divide the entire equation by 1.20 to simplify:</p>
+                    \[
+                    \frac{0.62}{1.20} = 1 - X + X \left(\frac{56.1}{146.1}\right)
+                    \]
+                    \[
+                    0.5167 = 1 - X \left(1 - \frac{56.1}{146.1}\right)
+                    \]
+                    \[
+                    0.5167 = 1 - X \left(\frac{146.1 - 56.1}{146.1}\right)
+                    \]
+                    \[
+                    0.5167 = 1 - X \left(\frac{90.0}{146.1}\right)
+                    \]
+                    \[
+                    X \left(\frac{90.0}{146.1}\right) = 1 - 0.5167 = 0.4833
+                    \]
+                    \[
+                    X = 0.4833 \times \left(\frac{146.1}{90.0}\right)
+                    \]
+                    \[
+                    X \approx 0.7846
+                    \]
+                    <p class="answer"><strong>Answer:</strong> The degree of decomposition (X) is approximately <strong>0.785</strong> (or <strong>78.5%</strong>).</p>
+
+                    <hr>
+
+                    <h3>(iii) Percentage weight loss at that stage</h3>
+                    <p>The weight loss is the difference between the initial mass and the mass of the residue at the intermediate stage.</p>
+                    \[
+                    \text{Weight Loss} = \text{Initial Mass} - \text{Intermediate Residue Mass}
+                    \]
+                    \[
+                    \text{Weight Loss} = 1.20 \text{ g} - 0.62 \text{ g} = 0.58 \text{ g}
+                    \]
+                    
+                    <p>Calculate the percentage:</p>
+                    \[
+                    \text{Percentage Weight Loss} = \left( \frac{\text{Weight Loss}}{\text{Initial Mass}} \right) \times 100\%
+                    \]
+                    \[
+                    \text{Percentage Weight Loss} = \left( \frac{0.58}{1.20} \right) \times 100\% \approx 48.33\%
+                    \]
+                    <p class="answer"><strong>Answer:</strong> The percentage weight loss at that stage is <strong>48.33%</strong>.</p>
+
+                </div>
+            </details>
+        </div>
+
+        <div class="problem">
+            <p class="problem-tag">Problem 5</p>
+            
+            <p>(a) What are the basic differences between thermogravimetric analysis (TGA) and differential thermal analysis (DTA)?</p>
+            <p>(b) A polymeric material is heated under a controlled temperature program. The thermal analysis shows an endothermic event with a little mass loss at 75 °C, an exothermic event without mass loss at 125 °C, an endothermic event without mass loss at 150 °C, and a significant mass loss at higher temperature (325 °C) accompanied by an exothermic event. Plot the thermal event (both TGA and DTA), Identify and explain the possible thermal processes responsible for these observations.</p>
+
+            <details class="solution">
+                <summary>Solution</summary>
+                <div class="solution-body">
+                    
+                    <h3>(a) Basic Differences Between TGA and DTA</h3>
+                    <table style="border-collapse: collapse; width: 100%; text-align: left; margin-bottom: 20px;">
+                        <thead>
+                            <tr style="background-color: #f2f2f2;">
+                                <th style="border: 1px solid #ccc; padding: 8px;">Feature</th>
+                                <th style="border: 1px solid #ccc; padding: 8px;">Thermogravimetric Analysis (TGA)</th>
+                                <th style="border: 1px solid #ccc; padding: 8px;">Differential Thermal Analysis (DTA)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="border: 1px solid #ccc; padding: 8px;"><strong>Property Measured</strong></td>
+                                <td style="border: 1px solid #ccc; padding: 8px;">Change in <strong>mass</strong> (weight) of the sample.</td>
+                                <td style="border: 1px solid #ccc; padding: 8px;">Temperature difference (\(\Delta T\)) between the sample and an inert reference.</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #ccc; padding: 8px;"><strong>Detects</strong></td>
+                                <td style="border: 1px solid #ccc; padding: 8px;">Decomposition, evaporation, desorption, oxidation (if mass changes).</td>
+                                <td style="border: 1px solid #ccc; padding: 8px;">Physical and chemical changes involving heat (melting, crystallization, phase transitions, glass transitions).</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #ccc; padding: 8px;"><strong>Output</strong></td>
+                                <td style="border: 1px solid #ccc; padding: 8px;">Mass vs. Temperature (or time) curve.</td>
+                                <td style="border: 1px solid #ccc; padding: 8px;">\(\Delta T\) vs. Temperature curve (endothermic peaks point down/up depending on convention, exothermic point the opposite).</td>
+                            </tr>
+                            <tr>
+                                <td style="border: 1px solid #ccc; padding: 8px;"><strong>Information Missing</strong></td>
+                                <td style="border: 1px solid #ccc; padding: 8px;">Cannot detect phase changes or melting if no mass is lost.</td>
+                                <td style="border: 1px solid #ccc; padding: 8px;">Cannot directly quantify mass loss (unless coupled with TGA).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3>(b) Thermal Event Plot and Explanation</h3>
+                    
+                    <p><strong>Plot Description (Conceptual):</strong></p>
+                    <p>Since a graphical plot cannot be drawn here, the expected curves are described as follows (assuming standard convention: endothermic peaks point downwards, exothermic peaks point upwards):</p>
+                    <ul>
+                        <li><strong>TGA Curve (Mass vs. Temp):</strong> Starts at 100% mass. Shows a very slight drop at 75 °C. Remains flat (plateau) through 125 °C and 150 °C. Shows a massive, steep drop starting at 325 °C.</li>
+                        <li><strong>DTA Curve (Heat Flow vs. Temp):</strong> Shows a sharp downward peak (endotherm) at 75 °C. Shows an upward peak (exotherm) at 125 °C. Shows a downward peak (endotherm) at 150 °C. Shows a large upward peak (exotherm) corresponding exactly with the mass loss at 325 °C.</li>
+                    </ul>
+
+                    <p><strong>Identification and Explanation of Processes:</strong></p>
+                    <ul>
+                        <li><strong>Event at 75 °C (Endothermic + Little Mass Loss):</strong>
+                            <br><em>Process:</em> <strong>Evaporation of residual solvent/moisture</strong> or desolvation.
+                            <br><em>Explanation:</em> The polymer contains volatile impurities (like water or solvent). Heating causes them to vaporize. This requires energy (endothermic), and the escape of gas results in a small mass loss.</li>
+                        
+                        <li><strong>Event at 125 °C (Exothermic + No Mass Loss):</strong>
+                            <br><em>Process:</em> <strong>Cold crystallization</strong> or a solid-state structural phase transition.
+                            <br><em>Explanation:</em> If the polymer was rapidly cooled (quenched), its chains might be trapped in a disordered state. Upon heating, they gain enough mobility to rearrange into a crystalline lattice, releasing heat (exothermic). Because no molecules are lost, there is no mass change.</li>
+                        
+                        <li><strong>Event at 150 °C (Endothermic + No Mass Loss):</strong>
+                            <br><em>Process:</em> <strong>Melting (\(T_m\))?</strong> or a phase transition.
+                            <br><em>Explanation:</em> The crystalline regions formed at 125 °C (or existing previously) melt. Melting is a physical change that absorbs heat (endothermic) to break the crystalline lattice, but it does not change the chemical composition or mass.</li>
+                        
+                        <li><strong>Event at 325 °C (Significant Mass Loss + Exothermic):</strong>
+                            <br><em>Process:</em> <strong>Thermal degradation / Oxidative decomposition</strong>.
+                            <br><em>Explanation:</em> At high temperatures, the covalent bonds of the polymer backbone break down. The massive mass loss is due to the formation of volatile degradation products (gases). The exothermic nature suggests that the degradation is accompanied by oxidation (if run in air) or involves highly exothermic bond-breaking/forming processes typical of polymer chain scission and combustion.</li>
+                    </ul>
+
+                </div>
+            </details>
+        </div>
+
+        <hr>  
+    </div>
+</body>
+</html>
